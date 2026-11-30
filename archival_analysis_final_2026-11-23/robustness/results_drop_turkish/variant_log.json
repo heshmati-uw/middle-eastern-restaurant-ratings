@@ -1,0 +1,13 @@
+{
+  "variant": "drop_turkish",
+  "source": "archival_analysis_final_2026-11-23 (GitHub clone, 2026-11-30)",
+  "dropped": {
+    "first category Turkish": 293
+  },
+  "dropped_by_group": {
+    "wpme": 0,
+    "me_national": 293,
+    "me_original": 0
+  },
+  "note": "Run in a cloud session with numpy/pandas and a local stand-in for scipy t and F tails; no figures drawn. Unchanged folder reproduced committed exhibits to within 1e-11."
+}
