@@ -1,0 +1,19 @@
+{
+  "note": "Patterns run on review text after lowercasing, mapping dotless i to i, stripping accents (so patlıcan -> patlican, beğendi -> begendi, hünkâr -> hunkar) and turning hyphens and underscores into spaces. Native-script patterns run on the lowercased text before accents are stripped. 'core' is the list from Mana's note of 25 Nov; 'extended' is optional. Plain 'eggplant' and 'eggplant dip' are left out as too generic, as in the October dish dictionary.",
+  "baba_check": "\\bbaba\\s*(?:ghanoush|ganoush|ghanouj|ghannouj|ghannouge|gahnouge|ghannooj|ghanooj|ganuj|gahnooj|ghanoug|ghannuj|ghannuge|ghannoj|ghannouch|ganouj|ghanoush|gannouj|ganoosh|ghanush|ghanuj)\\b|\\bbabagan+ou(?:j|sh)i?\\b|\\bbabaghan+ou(?:j|sh)\\b",
+  "core": {
+    "kashk_bademjan": "\\bkashk(?:e|\\s+e|\\s+o|e\\s+o)?\\s*(?:bademjan|bademjoon|bademjoun|bademjun|badenjan|badinjan|bodemjan|badimjan|badmjan)\\b|کشک\\s*(?:و\\s*|ه\\s*)?بادمجان",
+    "mirza_ghasemi": "\\bmirza\\s*(?:gh|q|g|kh|k)as{1,2}(?:e|i|a)mi\\b|میرزا\\s*قاسمی",
+    "patlican_salatasi": "\\bpatlican\\s+salata(?:si)?\\b",
+    "hunkar_begendi": "\\bhunkar\\s*begendi\\b|\\bsultan'?s\\s+delight\\b"
+  },
+  "extended": {
+    "mutabbal": "\\b(?:mutabbal|mutabal|moutabal|moutabbal|mtabbal|metabal|moutabel|mutabel)\\b",
+    "borani_bademjan": "\\bborani(?:e|\\s+e)?\\s*(?:bademjan|banjan|badenjan|bademjoon)\\b",
+    "khoresh_bademjan": "\\b(?:khoresh|khoresht|khorest|khoreshe)\\s*(?:e\\s+)?(?:bademjan|bademjoon|badenjan)\\b",
+    "imam_bayildi": "\\bimam\\s*bayildi\\b",
+    "karniyarik": "\\bkarniyarik\\b",
+    "ali_nazik": "\\bali\\s*nazik\\b",
+    "zaalouk": "\\b(?:zaalouk|zaalook|zalouk|zaaluk)\\b"
+  }
+}
