@@ -12,6 +12,18 @@ The all-years scan covered the 34,636 businesses in the original hummus-or-baba 
 
 In a manual review of all 183 supplied snippets, every match referred to the named dish or one of its dictionary aliases. Four snippets (2.2%) gave clear counterexamples to inferring that the business served the target eggplant dish. One requested imam bayildi as a future menu option, one reported that kashk bademjan was unavailable, one used mirza ghasemi as a comparison with a different dish, and one described beet moutabal. Two additional snippets gave ambiguous evidence (a slogan and an uncertain dish name). The audit concerns mentions, and a restaurant may have other corroborating reviews. The state-based snippet sampling limits inference to the audited texts. [Audit counts by dish](results/eggplant_audit_summary.csv)
 
+**The two main estimates are stable across both dish lists.** Table 5 reports the ME rating change relative to American restaurants after the ban, per 10 points of county Trump vote share. Table 6 reports the WPME-minus-ME change in this gradient, pooled across the election and ban. Both models weight observed restaurant-periods equally and cluster standard errors by county. Table 5 includes the log review count.
+
+|WPME definition|Table 5 estimate (SE)|p|Restaurant-periods|Table 6 estimate (SE)|p|Stacked restaurant-periods|
+|---|---:|---:|---:|---:|---:|---:|
+|Original baba flag|-0.03538 (0.01385)|0.0107|170,379|+0.04289 (0.01534)|0.0054|28,322|
+|Core dishes|-0.03538 (0.01384)|0.0106|170,418|+0.04355 (0.01513)|0.0042|28,390|
+|Core and extended dishes|-0.03535 (0.01383)|0.0107|170,533|+0.04277 (0.01481)|0.0041|28,591|
+
+Every original restaurant's frozen characteristics apart from the two updated flags matched across definitions, as did all original event and timeline cells. The original columns in both comparison files reproduced the committed Exhibit 3. The core definition added 39 shared-timeline cells and the extended definition added 154. Table 5 uses the national ME list and therefore excludes some cells included in the underlying timeline file.
+
+Run `robustness/scan_eggplant_dishes.py` on the raw archives, then `robustness/run_variant.py --analysis . --variant eggplant --dishes core` and the corresponding extended command. The additional script `robustness/eggplant_paper_tables.py <variant folder> <baseline outputs copy>` verifies the original columns and computes the paper-model estimates and cell counts. [Core comparison files](../robustness/results_eggplant_core/) · [Extended comparison files](../robustness/results_eggplant_extended/)
+
 ## Independent check of the December 1 tables
 
 Using native SciPy, `b_table4_decomposition.py` and `c_table5_columns.py` reproduced the two follow-up tables from branch `followups-table4-table5`. The maximum absolute differences were 3.89 × 10⁻¹³ and 3.41 × 10⁻¹², respectively. The joint model with the log review-count control reproduced all 15 published coefficients and standard errors to three decimals.

@@ -1,0 +1,26 @@
+{
+  "variant": "eggplant_extended",
+  "source": "archival_analysis_final_2026-11-23; frozen baseline 8432183",
+  "dishes": [
+    "kashk_bademjan",
+    "mirza_ghasemi",
+    "patlican_salatasi",
+    "hunkar_begendi",
+    "mutabbal",
+    "borani_bademjan",
+    "khoresh_bademjan",
+    "imam_bayildi",
+    "karniyarik",
+    "ali_nazik",
+    "zaalouk"
+  ],
+  "wpme_before": 1737,
+  "wpme_after": 1782,
+  "new_wpme": 45,
+  "me_national_with_tag": 1157,
+  "frozen_cell_check": [
+    "45 new WPME",
+    "event_cells.csv.gz 889692 9135 added cells; all original cells match",
+    "timeline_cells.csv.gz 170785 154 added cells; all original cells match"
+  ]
+}
