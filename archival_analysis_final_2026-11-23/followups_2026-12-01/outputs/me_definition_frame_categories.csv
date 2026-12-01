@@ -1,0 +1,24 @@
+first_category,restaurants,share_pct,in_mediterranean_first,in_me_national,in_me_original,in_no_group
+Mediterranean restaurant,1737,40.273591467655926,True,False,False,False
+Middle Eastern restaurant,479,11.105958729422676,False,True,True,False
+Lebanese restaurant,279,6.468815209830744,False,True,True,False
+Greek restaurant,197,4.567586366798053,False,False,False,True
+Turkish restaurant,134,3.106886158126594,False,True,False,False
+Halal restaurant,81,1.8780431254347325,False,False,True,False
+Persian restaurant,51,1.1824715974959426,False,True,True,False
+Moroccan restaurant,29,0.67238581034083,False,True,True,False
+Gyro restaurant,22,0.5100857871551124,False,False,False,True
+Falafel restaurant,22,0.5100857871551124,False,False,False,True
+Syrian restaurant,17,0.3941571991653141,False,True,True,False
+Israeli restaurant,16,0.3709714815673545,False,False,False,True
+Egyptian restaurant,14,0.3246000463714352,False,True,True,False
+Kosher restaurant,13,0.3014143287734755,False,False,False,True
+Hookah bar,12,0.2782286111755159,False,False,False,True
+Afghani restaurant,12,0.2782286111755159,False,True,True,False
+Yemenite restaurant,9,0.2086714583816369,False,True,True,False
+Armenian restaurant,7,0.1623000231857176,False,True,True,False
+Kebab shop,4,0.0927428703918386,False,False,True,False
+Pakistani restaurant,3,0.0695571527938789,False,False,False,True
+Uzbeki restaurant,3,0.0695571527938789,False,False,False,True
+Kosher grocery store,2,0.0463714351959193,False,False,False,True
+Turkmen restaurant,1,0.0231857175979596,False,False,False,True

@@ -1,0 +1,45 @@
+sample,first_category,restaurants,mediterranean_first,wpme,med_without_baba,me_national_main,me_original_check,me_national_in_models
+"Table 4 sample (label choice: reviews, county, controls)",Mediterranean restaurant,4495,4495,1736,2759,0,0,0
+"Table 4 sample (label choice: reviews, county, controls)",Middle Eastern restaurant,906,0,0,0,906,906,906
+"Table 4 sample (label choice: reviews, county, controls)",Lebanese restaurant,417,0,0,0,417,417,417
+"Table 4 sample (label choice: reviews, county, controls)",Turkish restaurant,292,0,0,0,292,0,292
+"Table 4 sample (label choice: reviews, county, controls)",Persian restaurant,263,0,0,0,263,263,263
+"Table 4 sample (label choice: reviews, county, controls)",Halal restaurant,217,0,0,0,0,217,0
+"Table 4 sample (label choice: reviews, county, controls)",Afghani restaurant,94,0,0,0,94,94,94
+"Table 4 sample (label choice: reviews, county, controls)",Moroccan restaurant,78,0,0,0,78,78,78
+"Table 4 sample (label choice: reviews, county, controls)",Egyptian restaurant,30,0,0,0,30,30,30
+"Table 4 sample (label choice: reviews, county, controls)",Armenian restaurant,26,0,0,0,26,26,26
+"Table 4 sample (label choice: reviews, county, controls)",Syrian restaurant,26,0,0,0,26,26,26
+"Table 4 sample (label choice: reviews, county, controls)",Yemenite restaurant,25,0,0,0,25,25,25
+"Table 4 sample (label choice: reviews, county, controls)",Kebab shop,24,0,0,0,0,24,0
+"Table 4 sample (label choice: reviews, county, controls)",North African restaurant,2,0,0,0,2,2,2
+"Table 4 sample (label choice: reviews, county, controls)",Shawarma restaurant,1,0,0,0,0,1,0
+Table 5 sample (event timeline: a review in the pre-period or either 6-week window),Mediterranean restaurant,1245,1245,1245,0,0,0,0
+Table 5 sample (event timeline: a review in the pre-period or either 6-week window),Middle Eastern restaurant,604,0,0,0,604,604,604
+Table 5 sample (event timeline: a review in the pre-period or either 6-week window),Lebanese restaurant,325,0,0,0,325,325,325
+Table 5 sample (event timeline: a review in the pre-period or either 6-week window),Persian restaurant,216,0,0,0,216,216,216
+Table 5 sample (event timeline: a review in the pre-period or either 6-week window),Turkish restaurant,202,0,0,0,202,0,202
+Table 5 sample (event timeline: a review in the pre-period or either 6-week window),Afghani restaurant,75,0,0,0,75,75,75
+Table 5 sample (event timeline: a review in the pre-period or either 6-week window),Halal restaurant,68,0,0,0,0,68,0
+Table 5 sample (event timeline: a review in the pre-period or either 6-week window),Moroccan restaurant,60,0,0,0,60,60,60
+Table 5 sample (event timeline: a review in the pre-period or either 6-week window),Armenian restaurant,23,0,0,0,23,23,23
+Table 5 sample (event timeline: a review in the pre-period or either 6-week window),Egyptian restaurant,22,0,0,0,22,22,22
+Table 5 sample (event timeline: a review in the pre-period or either 6-week window),Syrian restaurant,20,0,0,0,20,20,20
+Table 5 sample (event timeline: a review in the pre-period or either 6-week window),Yemenite restaurant,19,0,0,0,19,19,19
+Table 5 sample (event timeline: a review in the pre-period or either 6-week window),Kebab shop,16,0,0,0,0,16,0
+Table 5 sample (event timeline: a review in the pre-period or either 6-week window),North African restaurant,2,0,0,0,2,2,2
+all restaurants in frozen/restaurants.csv,Mediterranean restaurant,4500,4500,1737,2763,0,0,0
+all restaurants in frozen/restaurants.csv,Middle Eastern restaurant,907,0,0,0,907,907,907
+all restaurants in frozen/restaurants.csv,Lebanese restaurant,417,0,0,0,417,417,417
+all restaurants in frozen/restaurants.csv,Turkish restaurant,293,0,0,0,293,0,293
+all restaurants in frozen/restaurants.csv,Persian restaurant,265,0,0,0,265,265,265
+all restaurants in frozen/restaurants.csv,Halal restaurant,218,0,0,0,0,218,0
+all restaurants in frozen/restaurants.csv,Afghani restaurant,94,0,0,0,94,94,94
+all restaurants in frozen/restaurants.csv,Moroccan restaurant,78,0,0,0,78,78,78
+all restaurants in frozen/restaurants.csv,Egyptian restaurant,30,0,0,0,30,30,30
+all restaurants in frozen/restaurants.csv,Armenian restaurant,26,0,0,0,26,26,26
+all restaurants in frozen/restaurants.csv,Syrian restaurant,26,0,0,0,26,26,26
+all restaurants in frozen/restaurants.csv,Yemenite restaurant,25,0,0,0,25,25,25
+all restaurants in frozen/restaurants.csv,Kebab shop,24,0,0,0,0,24,0
+all restaurants in frozen/restaurants.csv,North African restaurant,2,0,0,0,2,2,2
+all restaurants in frozen/restaurants.csv,Shawarma restaurant,1,0,0,0,0,1,0
