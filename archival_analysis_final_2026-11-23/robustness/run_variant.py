@@ -43,7 +43,7 @@ name = a.variant + ("_names" if a.frame else "") + ("_" + a.dishes if a.variant 
 DEST = pathlib.Path(a.out).resolve() if a.out else HERE / "variants" / name
 if DEST.exists():
     shutil.rmtree(DEST)
-shutil.copytree(SRC, DEST, ignore=shutil.ignore_patterns("built", "__pycache__"))
+shutil.copytree(SRC, DEST, ignore=shutil.ignore_patterns("built", "__pycache__", "variants", "results_eggplant_*"))
 (DEST / "built").mkdir()
 log = {"variant": name, "source": str(SRC)}
 
@@ -79,7 +79,15 @@ else:
                new_wpme=int(smp.wpme.sum() - before), me_national_with_tag=int((smp.me_national & smp.baba).sum()))
     smp.drop(columns="eggplant").to_csv(DEST / "built" / "sample_restaurants.csv", index=False)
     for f in ["reviews_exact", "county_fips.csv"]:
-        (DEST / "built" / f).symlink_to(built / f)
+        source = built / f
+        target = DEST / "built" / f
+        try:
+            target.symlink_to(source, target_is_directory=source.is_dir())
+        except OSError:
+            if source.is_dir():
+                shutil.copytree(source, target, copy_function=shutil.copyfile)
+            else:
+                shutil.copyfile(source, target)
     for f in CELLS:
         (DEST / "frozen" / f).unlink(missing_ok=True)
     subprocess.run([sys.executable, "04_build_frozen.py"], cwd=DEST, check=True)
@@ -94,7 +102,7 @@ for ex in COMPARE:
     keys = [c for c in o.columns if not pd.api.types.is_numeric_dtype(o[c]) or c in ("period", "first_review_year")]
     keys = [k for k in keys if k not in ("date", "start", "mid")]
     vals = [c for c in o.columns if c not in keys and c not in ("date", "start", "mid")]
-    c = o.merge(v, on=keys, how="outer", suffixes=("_original", "_variant"))
+    c = o.merge(v, on=keys, how="outer", suffixes=("_original", "_variant"), validate="one_to_one")
     c[keys + [x + s for x in vals for s in ("_original", "_variant")]].to_csv(DEST / ("compare_" + ex + ".csv"), index=False)
 (DEST / "variant_log.json").write_text(json.dumps(log, indent=2, default=str))
 print(json.dumps(log, indent=2, default=str))
