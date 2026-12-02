@@ -1,0 +1,5 @@
+log-reviews control=True: largest gap to Overleaf Table 5 after rounding to 3 decimals: est 0.000, se 0.000 (over 15 cells)
+   N and R2: mean rating N=170379 R2=0.445; one-star reviews (%) N=170379 R2=0.401; rating relative to reviewer's usual N=166026 R2=0.419
+log-reviews control=False: largest gap to Overleaf Table 5 after rounding to 3 decimals: est 0.005, se 0.001 (over 12 cells)
+   N and R2: mean rating N=170379 R2=0.445; one-star reviews (%) N=170379 R2=0.401; rating relative to reviewer's usual N=166026 R2=0.419
+no control vs committed exhibit3_which_group_moves.csv: max abs diff est 1.25e-16, se 1.61e-15
