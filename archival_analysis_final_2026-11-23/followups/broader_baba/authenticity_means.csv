@@ -1,0 +1,5 @@
+definition,group,restaurants,scored_restaurants,scored_reviews,restaurant_mean
+Original,WPME,1737,1737,149690,0.25417262123397294
+Original,ME,2163,2161,154449,0.27725910875151233
+Expanded,WPME,2000,2000,165170,0.2531396012195702
+Expanded,ME,2163,2161,154449,0.27725910875151233

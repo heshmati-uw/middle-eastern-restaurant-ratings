@@ -1,0 +1,9 @@
+group,when,restaurants,percent
+ME,Before election day (through Nov 7),287,32.50283125707814
+ME,First post-election block (Nov 8–Dec 19),11,1.245753114382786
+ME,After the 4/1 outcomes (Dec 20 onward),585,66.25141562853908
+ME,No matching review recovered,0,0.0
+WPME,Before election day (through Nov 7),415,30.447542186353633
+WPME,First post-election block (Nov 8–Dec 19),41,3.008070432868672
+WPME,After the 4/1 outcomes (Dec 20 onward),907,66.54438738077769
+WPME,No matching review recovered,0,0.0
