@@ -1,0 +1,19 @@
+{
+  "variant": "eggplant_core",
+  "source": "archival_analysis_final_2026-11-23; frozen baseline 8432183",
+  "dishes": [
+    "kashk_bademjan",
+    "mirza_ghasemi",
+    "patlican_salatasi",
+    "hunkar_begendi"
+  ],
+  "wpme_before": 1737,
+  "wpme_after": 1751,
+  "new_wpme": 14,
+  "me_national_with_tag": 1118,
+  "frozen_cell_check": [
+    "14 new WPME",
+    "event_cells.csv.gz 889692 2466 added cells; all original cells match",
+    "timeline_cells.csv.gz 170785 39 added cells; all original cells match"
+  ]
+}

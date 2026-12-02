@@ -1,0 +1,7 @@
+metric,group,mean,restaurants,text_reviews,scored_reviews,explicit_reviews
+dictionary_score,ME,0.27798884918792105,846,25697,8948.0,379
+dictionary_score,WPME,0.24090716347341193,1299,35974,12591.0,231
+explicit_per_1000,ME,17.79328392189291,868,25772,8948.0,379
+explicit_per_1000,WPME,6.520114115285369,1342,36176,12591.0,231
+any_explicit_percent,ME,28.91705069124424,868,25772,8948.0,379
+any_explicit_percent,WPME,13.412816691505217,1342,36176,12591.0,231

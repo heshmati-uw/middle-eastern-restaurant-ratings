@@ -22,7 +22,7 @@ INK, GREY, LIGHT, ME_C, WP_C = "#000000", "#6b6b6b", "#d9d9d9", "#c8501e", "#1f5
 plt.rcParams.update({"font.family": "Arial", "font.size": 8, "axes.linewidth": 0.6, "axes.edgecolor": INK, "text.color": INK, "axes.labelcolor": INK, "xtick.color": INK, "ytick.color": INK,
                      "xtick.major.width": 0.6, "ytick.major.width": 0.6, "xtick.major.size": 3, "ytick.major.size": 3, "pdf.fonttype": 42, "ps.fonttype": 42, "savefig.facecolor": "white",
                      "figure.facecolor": "white", "axes.facecolor": "white", "legend.frameon": False, "legend.fontsize": 8, "hatch.linewidth": 0.5})
-ME_L, WP_L = "Explicitly Middle Eastern", "Broadly positioned (Mediterranean)"
+ME_L, WP_L = "ME", "WPME"
 STY = {"ME": dict(color=ME_C, ls="-", marker="o"), "WP": dict(color=WP_C, ls=(0, (5, 2)), marker="s")}
 R = lambda n: pd.read_csv(OUT / n)
 fp = lambda v: "p < .01" if v < .01 else "p = %.2f" % v
@@ -51,7 +51,7 @@ bins = R("exhibit1_label_choice_bins.csv").query("me_list == 'national' and by =
 fig, (a1, a2) = plt.subplots(1, 2, figsize=(6.5, 2.7), gridspec_kw={"width_ratios": [1.15, 1]})
 is_med, is_me = cats.first_category.str.contains("Mediterranean"), cats.first_category.str.contains("Middle Eastern|Lebanese|Turkish|Persian")
 cols = np.where(is_med, WP_C, np.where(is_me, ME_C, LIGHT))
-bars = a1.barh(cats.first_category.str.replace(" restaurant", "", regex=False).str.replace("^Restaurant$", "Restaurant (no cuisine)", regex=True), cats.share_pct, color=cols, edgecolor=INK, lw=0.4, height=0.68)
+bars = a1.barh(cats.first_category.str.replace("^Restaurant$", "Restaurant (no cuisine)", regex=True), cats.share_pct, color=cols, edgecolor=INK, lw=0.4, height=0.68)
 for b_, m_ in zip(bars, is_med):
     if m_:
         b_.set_hatch("///")
@@ -63,7 +63,7 @@ x = np.arange(len(bins))
 a2.errorbar(x, 100 * bins.share_wpme, yerr=100 * 1.96 * bins.se, fmt="o", color=INK, ms=4.5, lw=0.9, capsize=2.5, mfc=WP_C, mec=INK, mew=0.5)
 a2.plot(x, 100 * bins.share_wpme, color=INK, lw=0.7, zorder=1)
 a2.set_xticks(x); a2.set_xticklabels([b.replace("under ", "<").replace("over ", ">").replace("%", "") for b in bins.bin])
-a2.set_xlabel("County residents of Middle Eastern ancestry (%)"); a2.set_ylabel("Positioned as Mediterranean (%)"); a2.set_ylim(20, 80); tidy(a2)
+a2.set_xlabel("County residents of Middle Eastern ancestry (%)"); a2.set_ylabel("WPME share (%)"); a2.set_ylim(20, 80); tidy(a2)
 panel(a2, "B", "Positioning by local community")
 fig.tight_layout(w_pad=2.2)
 save(fig, "figure1_positioning")
@@ -97,7 +97,7 @@ for ax, (k, bn, ttl), letter in zip(axes, EV, "AB"):
         slopes[(g, k)] = f3.lin(**{g + k + "Z": 1})
     ax.set_xlim(15, 70); ax.set_ylim(-0.32, 0.22); ax.set_xlabel("County 2016 Trump vote share (%)"); tidy(ax)
     panel(ax, letter, ttl)
-    ax.text(0.03, 0.05, "Slope per 10 points\n%s: %s (%s)\n%s: %s (%s)" % ("Explicit", fe(slopes[("ME", k)]["est"]), fp(slopes[("ME", k)]["p"]), "Broad", fe(slopes[("WP", k)]["est"]), fp(slopes[("WP", k)]["p"])),
+    ax.text(0.03, 0.05, "Slope per 10 points\n%s: %s (%s)\n%s: %s (%s)" % (ME_L, fe(slopes[("ME", k)]["est"]), fp(slopes[("ME", k)]["p"]), WP_L, fe(slopes[("WP", k)]["est"]), fp(slopes[("WP", k)]["p"])),
             transform=ax.transAxes, fontsize=7.2, va="bottom", ha="left")
 axes[0].set_ylabel("Change in mean rating relative to\nAmerican restaurants (stars)")
 axes[1].legend(loc="upper right", handlelength=2.6)
@@ -178,24 +178,24 @@ for y_, p_ in zip(yy, pts):
     ax.text(0.047, y_, "%s (%s)" % (fe(p_[1]), fp(p_[3])), va="center", fontsize=7.3)
 ax.set_yticks(yy); ax.set_yticklabels([p_[0] for p_ in pts]); ax.tick_params(axis="y", length=0)
 ax.set_xlim(-0.075, 0.085); ax.set_xticks([-0.06, -0.04, -0.02, 0, 0.02, 0.04])
-ax.set_xlabel("Change in mean rating of explicitly Middle Eastern restaurants after the travel ban,\nper 10 points of county Trump share (stars)"); tidy(ax)
+ax.set_xlabel("Change in mean rating of ME restaurants after the travel ban,\nper 10 points of county Trump share (stars)"); tidy(ax)
 fig.tight_layout()
 save(fig, "figureA1_specifications")
 
 # ================= captions
 cap = """# Figure captions
 
-**Figure 1. How restaurants serving Middle Eastern food position themselves.** (A) First Google category of the %s businesses whose reviews mention baba ghanoush; the eight most common categories are shown. Hatched bar: Mediterranean. (B) Share of restaurants positioned as Mediterranean rather than under an explicit Middle Eastern label, by the percentage of county residents reporting Middle Eastern ancestry (American Community Survey, 2017-2021). Bars are 95%% confidence intervals from county-clustered standard errors.
+**Figure 1. How restaurants serving Middle Eastern food position themselves.** (A) First Google category of the %s businesses whose reviews mention baba ghanoush; the eight most common categories are shown. The hatched bar denotes the Mediterranean restaurant category. (B) WPME share among WPME and ME restaurants, by the percentage of county residents reporting Middle Eastern ancestry (American Community Survey, 2017-2021). Bars are 95%% confidence intervals from county-clustered standard errors.
 
-**Figure 2. Geography of broad positioning.** Each circle is a county with five or more restaurants in the sample; area is proportional to the number of restaurants, and shading shows the share positioned as Mediterranean. Drawn by `31_publication_map.R`.
+**Figure 2. Geography of WPME restaurants.** Each circle is a county with five or more restaurants in the sample; area is proportional to the number of restaurants, and shading shows the WPME share. Drawn by `31_publication_map.R`.
 
-**Figure 3. Rating changes after the travel ban and the 2016 election, by county Trump vote share.** Lines show the estimated change in mean rating in the six weeks after each event, relative to the 210 days before the election and to American restaurants in the same county and period, as a linear function of the county's 2016 Trump vote share. Shaded areas are 95%% confidence intervals. Restaurant and county-by-period fixed effects; standard errors clustered by county. %s restaurant-period observations; %s explicitly Middle Eastern, %s broadly positioned and %s American restaurants in %s counties.
+**Figure 3. Rating changes after the travel ban and the 2016 election, by county Trump vote share.** Lines show the estimated change in mean rating in the six weeks after each event, relative to the 210 days before the election and to American restaurants in the same county and period, as a linear function of the county's 2016 Trump vote share. Shaded areas are 95%% confidence intervals. Restaurant and county-by-period fixed effects; standard errors clustered by county. %s restaurant-period observations; %s ME, %s WPME and %s American restaurants in %s counties.
 
 **Figure 4. Rating gradient in county Trump vote share over time.** Each point is the estimated difference in mean rating per 10 percentage points of county Trump vote share, relative to American restaurants in the same county and period, in consecutive periods of about six weeks from April 2016 to July 2017. Estimates are relative to the group's average over the five pre-election periods. Grey bands mark the six weeks after the election and after the travel ban. Shaded areas are 95%% confidence intervals; standard errors clustered by county.
 
 **Figure 5. Which star ratings change.** Change in the share of a restaurant's reviews at each star level per 10 percentage points of county Trump vote share, in the six weeks after each event, relative to American restaurants in the same county and period. Bars are 95%% confidence intervals; standard errors clustered by county. Within a group and event the five estimates sum to zero.
 
-**Figure A1. The travel-ban estimate under alternative specifications.** Each row re-estimates the coefficient on explicitly Middle Eastern x after the travel ban x county Trump vote share (per 10 points) from the model in Figure 3. Bars are 95%% confidence intervals. The estimate is stable across fixed-effect structures, clustering, the definition of explicit labels and an adjustment for each reviewer's usual rating; it is about one third as large and not statistically significant when restaurant-periods are weighted by their number of reviews or restricted to those with three or more reviews.
+**Figure A1. The travel-ban estimate under alternative specifications.** Each row re-estimates the coefficient on ME x after the travel ban x county Trump vote share (per 10 points) from the model in Figure 3. Bars are 95%% confidence intervals. The estimate is stable across fixed-effect structures, clustering, the definition of explicit labels and an adjustment for each reviewer's usual rating; it is about one third as large and not statistically significant when restaurant-periods are weighted by their number of reviews or restricted to those with three or more reviews.
 """ % (format(n_baba, ","), format(n3["obs"], ","), format(n3["me"], ","), format(n3["wp"], ","), format(n3["am"], ","), format(n3["counties"], ","))
 (PUB / "FIGURE_CAPTIONS.md").write_text(cap, encoding="utf-8")
 print(n3, {k: (round(v["est"], 4), round(v["p"], 3)) for k, v in slopes.items()})

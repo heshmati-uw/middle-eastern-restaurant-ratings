@@ -16,7 +16,7 @@ cen <- merge(suppressWarnings(st_centroid(cty[, "GEOID"])), a5, by.x = "GEOID", 
 p <- ggplot() +
   geom_sf(data = st_transform(states, 5070), fill = "white", color = "#9a9a9a", linewidth = 0.2) +
   geom_sf(data = st_transform(cen[order(-cen$n), ], 5070), aes(size = n, fill = share), shape = 21, color = "black", stroke = 0.25, alpha = 0.92) +
-  scale_fill_gradient2(low = "#c8501e", mid = "#f2f2f2", high = "#1f5fae", midpoint = 50, limits = c(0, 100), name = "Positioned as\nMediterranean (%)") +
+  scale_fill_gradient2(low = "#c8501e", mid = "#f2f2f2", high = "#1f5fae", midpoint = 50, limits = c(0, 100), name = "WPME share (%)") +
   scale_size_area(max_size = 9, breaks = c(5, 25, 100, 250), name = "Restaurants") +
   theme_void(base_size = 8, base_family = "sans") +
   theme(legend.title = element_text(size = 8), legend.text = element_text(size = 7.5), legend.position = "right", plot.margin = margin(2, 2, 2, 2),
