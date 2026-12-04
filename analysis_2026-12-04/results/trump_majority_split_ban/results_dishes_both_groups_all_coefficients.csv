@@ -1,0 +1,561 @@
+term,estimate,se,t,p,window,me,spec,stratum
+wp,0.2073308607534272,0.15797494016545868,1.3124287974806286,0.20042341116426476,4 wk,"ME 20-category list, baba or other eggplant dip",County FE only,Trump-majority
+wp,-0.05370601722855646,0.05477822148196414,-0.9804264500671913,0.3286424661457654,4 wk,"ME 20-category list, baba or other eggplant dip",County FE only,Non-Trump
+wp,-0.053706017228556446,0.0547587612468833,-0.9807748752098228,0.32816619973077965,4 wk,"ME 20-category list, baba or other eggplant dip",County FE only,Trump minus non-Trump
+wp_T,0.26103687798198366,0.1644949789437615,1.586898759209109,0.11448551808692398,4 wk,"ME 20-category list, baba or other eggplant dip",County FE only,Trump minus non-Trump
+wp,0.24132319690739473,0.17579663382334623,1.3727407155582658,0.18112853620988612,4 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Trump-majority
+hist_mean,0.20803984380592333,0.12344176244144783,1.6853278800568239,0.1034507316331319,4 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Trump-majority
+hist_missing,0.12818243462049123,0.372785929711946,0.3438499803883118,0.7336225689836875,4 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Trump-majority
+log_hist,0.0785030474040588,0.13081257209816632,0.6001185218279125,0.5534312124451788,4 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Trump-majority
+wp,-0.055902784736247546,0.05549751957412552,-1.007302401354726,0.3156049516664947,4 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Non-Trump
+hist_mean,0.04608186956661356,0.058926277914999416,0.7820257989667396,0.4355790731741537,4 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Non-Trump
+hist_missing,-0.026978176111105447,0.10015118731484492,-0.26937450103606114,0.7880558550945482,4 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Non-Trump
+log_hist,0.012165699962271783,0.03793525526755043,0.3206964043465458,0.7489400567996649,4 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Non-Trump
+wp,-0.055902784736247796,0.05552548221640824,-1.0067951236941812,0.3155346662765133,4 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+wp_T,0.29722598164364317,0.17973787751863687,1.6536635780225237,0.10013234716419206,4 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+hist_mean,0.04608186956661366,0.05895596815058154,0.781631970641451,0.43557174084900063,4 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+hist_missing,-0.026978176111105198,0.10020164888225448,-0.2692388439915481,0.7880884990563697,4 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+log_hist,0.012165699962271917,0.03795436909427785,0.3205349015828079,0.7489759614901361,4 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+hist_mean_T,0.16195797423930983,0.13373266205740528,1.2110577307568193,0.22763702454190526,4 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+hist_missing_T,0.15516061073159668,0.3760943506692094,0.41255767457157816,0.6804761780829469,4 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+log_hist_T,0.06633734744178697,0.132744966606397,0.4997353130419196,0.6179395377277557,4 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+wp,0.298067226724062,0.17749984790039236,1.6792534204949205,0.10464020557349475,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+hist_mean,0.23516387459667293,0.10270167578938086,2.2897764110387415,0.0300748594490986,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+hist_missing,0.10434002651554863,0.36505604306358785,0.28581920090930807,0.7771980276939543,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+log_hist,0.17986078153682436,0.12917661975962602,1.3923632765086458,0.1751747049482283,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+price_two,0.28673154187691896,0.18350468898107616,1.5625297831298905,0.129809486005818,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+price_unknown,0.5872415646980069,0.3980853921047291,1.4751648172598963,0.15173508846882133,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+dine_in_listed,-0.3538774280521516,0.32829275047125733,-1.0779325085435727,0.29060059475493594,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+takeout_listed,-0.7615160508914787,0.6898586692633566,-1.1038725536415148,0.27938969210860154,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+delivery_listed,0.09119602560420165,0.4358650193670212,0.20922997155550538,0.83583934077935,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+service_unknown,-0.7481432142877205,0.8629719390264549,-0.8669380549403771,0.3936154523051243,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+alcohol_listed,-0.3015596640287318,0.2707942014581541,-1.1136119695507287,0.2752616671585343,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+alcohol_unknown,-1.1378395021261842,0.6616742607239656,-1.7196369417199728,0.09694376411923818,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+wp,-0.0468575933535053,0.05381970030427838,-0.870640176154611,0.3855077051317267,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+hist_mean,0.047167993698843065,0.05837918523201614,0.8079590955472146,0.42054612448996886,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+hist_missing,0.004316347557074573,0.10541055748352293,0.040947962520255864,0.9673983292155249,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+log_hist,0.01067372893982159,0.03964956185221679,0.2692016870099367,0.7881885483711522,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+price_two,0.04713013666857212,0.05096748120655637,0.9247099435337482,0.3567790607194786,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+price_high,-0.06535637010121878,0.17681948767060535,-0.3696219854622036,0.71224764742441,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+price_unknown,-0.019858278595370597,0.1262759378672731,-0.1572609867783628,0.8752758773975946,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+dine_in_listed,-0.0489825910686059,0.06738777489998657,-0.7268765164201269,0.468569531029564,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+takeout_listed,-0.18280605750719858,0.16621424030335735,-1.0998218755117464,0.27338167981867445,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+delivery_listed,0.09505124874117772,0.13709168115612422,0.6933407478819261,0.4892957757088896,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+service_unknown,-0.4597903660258108,0.365616853338653,-1.2575743208421781,0.21073298124798734,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+alcohol_listed,-0.007327605992502003,0.05435108618065932,-0.1348198629949278,0.8929565985730455,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+alcohol_unknown,-0.2493945608672211,0.13769694543850083,-1.8111844098866188,0.07235219293972422,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+wp,-0.046857593353505506,0.05397021011412101,-0.8682121721302225,0.38656253499247417,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+wp_T,0.3449248200775675,0.17647903114264207,1.9544804719534998,0.05236594354847489,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+hist_mean,0.04716799369884314,0.058542445897132346,0.8057058938351195,0.42159351112158905,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+hist_missing,0.004316347557074442,0.10570534401842659,0.04083376859661906,0.9674786998038659,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+log_hist,0.010673728939821499,0.03976044407528719,0.268450948878,0.7886937702675919,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+price_two,0.04713013666857216,0.05111001462575392,0.9221311520584786,0.35783145122664517,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+price_high,-0.0653563701012188,0.17731397328303525,-0.3685911995040261,0.7129136907932478,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+price_unknown,-0.01985827859537017,0.12662907560844644,-0.1568224240756092,0.875580072015303,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+dine_in_listed,-0.048982591068606016,0.06757622859126632,-0.7248494343310633,0.46959005003221743,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+takeout_listed,-0.18280605750719883,0.1666790677468356,-1.0967547393825006,0.2743762536656469,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+delivery_listed,0.09505124874117729,0.13747506572989826,0.6914071889074603,0.49029932241452845,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+service_unknown,-0.4597903660258119,0.3666393213709934,-1.2540672514516282,0.2116241142770917,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+alcohol_listed,-0.007327605992501204,0.054503082040902616,-0.13444388313677558,0.8932184685107512,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+alcohol_unknown,-0.2493945608672209,0.13808202266778083,-1.8061334563968046,0.07275374959918902,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+hist_mean_T,0.1879958808978296,0.1134845346428563,1.6565770965133326,0.0995405648762081,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+hist_missing_T,0.10002367895847458,0.36137308943660973,0.2767878458089233,0.782295854019982,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+log_hist_T,0.16918705259700315,0.1285823346397979,1.3157876863175073,0.1901042900342872,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+price_two_T,0.2396014052083461,0.18107125022257442,1.3232437778710087,0.18761888038107566,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+price_unknown_T,0.6070998432933752,0.3975405105984118,1.5271395671840258,0.1286763881501929,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+dine_in_listed_T,-0.304894836983545,0.31802917540377085,-0.9587008380487406,0.339138086554591,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+takeout_listed_T,-0.5787099933842829,0.673966423191356,-0.8586629444297591,0.39179520660810674,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+delivery_listed_T,-0.00385522313697622,0.43489667566774554,-0.008864687528495969,0.9929380023796686,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+service_unknown_T,-0.2883528482619041,0.8954068496920838,-0.3220355622263377,0.7478409342537975,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+alcohol_listed_T,-0.29423205803623126,0.2620680579532684,-1.1227314779762223,0.2632127372101104,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+alcohol_unknown_T,-0.8884449412589659,0.6413905692741144,-1.38518553876533,0.1679001509341599,4 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+wp,0.22197180886040113,0.16250505617649197,1.3659378611538344,0.18322930138153293,4 wk,"ME 20-category list, baba",County FE only,Trump-majority
+wp,-0.0385352011412182,0.054653586265343376,-0.7050809246831424,0.48201164182224643,4 wk,"ME 20-category list, baba",County FE only,Non-Trump
+wp,-0.038535201141218146,0.05463328100073031,-0.7053429784073013,0.48162886232185853,4 wk,"ME 20-category list, baba",County FE only,Trump minus non-Trump
+wp_T,0.2605070100016195,0.16866338142154644,1.5445380485437146,0.12444603408715094,4 wk,"ME 20-category list, baba",County FE only,Trump minus non-Trump
+wp,0.2522362590445838,0.17808583470358963,1.4163746345373955,0.1681003300154823,4 wk,"ME 20-category list, baba",+ earlier rating and reviews,Trump-majority
+hist_mean,0.20201085122080212,0.12416965142516931,1.6268939221637722,0.1153756197281447,4 wk,"ME 20-category list, baba",+ earlier rating and reviews,Trump-majority
+hist_missing,0.14130507018729563,0.3848263218714752,0.36719180096648607,0.7163383706370428,4 wk,"ME 20-category list, baba",+ earlier rating and reviews,Trump-majority
+log_hist,0.08381994871062501,0.13355062710172033,0.6276267699348398,0.5355209983404969,4 wk,"ME 20-category list, baba",+ earlier rating and reviews,Trump-majority
+wp,-0.04180505055888323,0.055098670151908925,-0.7587306634375253,0.44937665729295084,4 wk,"ME 20-category list, baba",+ earlier rating and reviews,Non-Trump
+hist_mean,0.05855095784399486,0.06054230558068954,0.967108161514585,0.33527202684307633,4 wk,"ME 20-category list, baba",+ earlier rating and reviews,Non-Trump
+hist_missing,-0.03595324627166183,0.10531690228498244,-0.34138153982514685,0.7333633343977655,4 wk,"ME 20-category list, baba",+ earlier rating and reviews,Non-Trump
+log_hist,0.0014725093655695424,0.03849863963125761,0.03824834798510622,0.9695478993271076,4 wk,"ME 20-category list, baba",+ earlier rating and reviews,Non-Trump
+wp,-0.041805050558883325,0.05512731224606599,-0.7583364552997344,0.4493721695029542,4 wk,"ME 20-category list, baba",+ earlier rating and reviews,Trump minus non-Trump
+wp_T,0.294041309603468,0.18174212914785406,1.6179039553578376,0.1076653807410477,4 wk,"ME 20-category list, baba",+ earlier rating and reviews,Trump minus non-Trump
+hist_mean,0.05855095784399486,0.060573777454913526,0.9666056882051924,0.33520912683872606,4 wk,"ME 20-category list, baba",+ earlier rating and reviews,Trump minus non-Trump
+hist_missing,-0.03595324627166171,0.1053716494616978,-0.34120417071700654,0.7334003556018904,4 wk,"ME 20-category list, baba",+ earlier rating and reviews,Trump minus non-Trump
+log_hist,0.0014725093655694305,0.03851865248561873,0.038228475570873215,0.9695534731827304,4 wk,"ME 20-category list, baba",+ earlier rating and reviews,Trump minus non-Trump
+hist_mean_T,0.14345989337680726,0.13509055591689503,1.0619535348204567,0.28986709934062826,4 wk,"ME 20-category list, baba",+ earlier rating and reviews,Trump minus non-Trump
+hist_missing_T,0.177258316458957,0.3887764593979204,0.4559389134143269,0.6490560112305439,4 wk,"ME 20-category list, baba",+ earlier rating and reviews,Trump minus non-Trump
+log_hist_T,0.08234743934505535,0.13546310530157596,0.6078957009122788,0.5441239523428525,4 wk,"ME 20-category list, baba",+ earlier rating and reviews,Trump minus non-Trump
+wp,0.303284340987381,0.17932810204891708,1.6912259569035708,0.10230667784356094,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump-majority
+hist_mean,0.2323093909547844,0.10298259293866491,2.255812213750967,0.03239023314841256,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump-majority
+hist_missing,0.11338252721472773,0.36902566413216586,0.30724835217455226,0.7610117241913712,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump-majority
+log_hist,0.18304290332447634,0.1282087208625357,1.4276946380327231,0.16484465933430625,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump-majority
+price_two,0.28302005657103857,0.18359561954428077,1.5415403552304143,0.134825274120689,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump-majority
+price_unknown,0.5813128718742345,0.3996578828531874,1.4545262255912448,0.15732807111810654,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump-majority
+dine_in_listed,-0.3538167584250775,0.32849772804082644,-1.0770752069892682,0.2909764926433165,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump-majority
+takeout_listed,-0.76229435212611,0.6918860153854265,-1.101762913507453,0.28028968687982314,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump-majority
+delivery_listed,0.08858167165117423,0.4384065562408811,0.20205371108205625,0.841389449710422,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump-majority
+service_unknown,-0.7522954717027331,0.8678904795694522,-0.866809222375542,0.3936848003478184,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump-majority
+alcohol_listed,-0.29161830208418166,0.2656718202739102,-1.0976636580557186,0.2820444165919488,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump-majority
+alcohol_unknown,-1.1363797807874154,0.6627441822274451,-1.714658251647126,0.09786603357898735,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump-majority
+wp,-0.03517409460668256,0.053405019762505494,-0.6586289971074504,0.5112899760465632,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+hist_mean,0.06020164852430236,0.06015440864049441,1.0007853104182318,0.31877563348870186,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+hist_missing,-0.0039420992617585455,0.11004983942694578,-0.03582103601682603,0.9714795858465489,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+log_hist,0.00011346420505701359,0.04012703008934778,0.0028276252890974372,0.9977481858833008,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+price_two,0.04039744931571782,0.05049105831829891,0.8000911579442379,0.42510650439718733,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+price_high,-0.11351582900637149,0.17155296462495184,-0.6616955250790284,0.5093286124813294,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+price_unknown,-0.03370111652312103,0.1245246680134336,-0.2706380756581128,0.7870953494119466,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+dine_in_listed,-0.045935689202606,0.06473589812402229,-0.7095860339282158,0.47922197496424124,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+takeout_listed,-0.2207295612713443,0.1675941905423367,-1.3170478079046828,0.19012179022542408,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+delivery_listed,0.0957910655842583,0.14341907953760197,0.6679101964194629,0.5053659398986495,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+service_unknown,-0.4933896733906973,0.37034165165175187,-1.332255421960079,0.18508925427991063,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+alcohol_listed,-0.022231169253900503,0.05521095204027433,-0.40265868332941795,0.6878556563075962,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+alcohol_unknown,-0.2501335825840463,0.13660497964995152,-1.8310722143878673,0.0693620809695834,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+wp,-0.035174094606682485,0.05355982640028589,-0.6567253288650452,0.51230693414966,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+wp_T,0.3384584355940638,0.17800422154947912,1.9014067905124592,0.05905758169894428,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+hist_mean,0.060201648524302216,0.060328779922271175,0.997892690716889,0.3198476279062158,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+hist_missing,-0.003942099261758507,0.11036884400190423,-0.03571750068969186,0.9715524177936128,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+log_hist,0.00011346420505704485,0.04024334744378144,0.002819452462684681,0.9977539397036644,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+price_two,0.04039744931571798,0.050637418173814334,0.7977786145623109,0.42618881651424256,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+price_high,-0.11351582900637171,0.17205025004443034,-0.6597829934978724,0.5103476636324533,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+price_unknown,-0.03370111652312105,0.12488563118246963,-0.2698558369287541,0.7876210818327408,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+dine_in_listed,-0.04593568920260622,0.06492354989864643,-0.707535082020583,0.4802698017606788,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+takeout_listed,-0.22072956127134383,0.16808000055167224,-1.313241078931849,0.19099373882324622,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+delivery_listed,0.09579106558425876,0.14383481247048965,0.6659797022637483,0.5063891403505478,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+service_unknown,-0.4933896733906968,0.371415171447779,-1.3284047376617931,0.18594795408470233,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+alcohol_listed,-0.022231169253900895,0.05537099358490861,-0.4014948588525963,0.68859492757089,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+alcohol_unknown,-0.2501335825840467,0.13700096035921308,-1.8257797750337132,0.06975954236122187,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+hist_mean_T,0.1721077424304823,0.114642604639028,1.5012546423940138,0.13527297179832132,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+hist_missing_T,0.1173246264764861,0.3663471604613728,0.32025531828533627,0.749195265498375,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+log_hist_T,0.1829294391194192,0.1278629026017452,1.4306685942301014,0.15448756959232457,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+price_two_T,0.24262260725532064,0.18102165426623074,1.340296044905725,0.18206116709751807,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+price_unknown_T,0.6150139883973534,0.39840313534699545,1.5436976615701012,0.12464955257744448,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+dine_in_listed_T,-0.30788106922247105,0.3176671269133061,-0.9691939868442675,0.33392039427322595,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+takeout_listed_T,-0.541564790854769,0.6761752283898569,-0.8009237370975137,0.42437098771680015,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+delivery_listed_T,-0.007209393933083625,0.439222597075088,-0.016413986851070716,0.9869246997407802,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+service_unknown_T,-0.25890579831203325,0.9016161539042991,-0.2871574529702964,0.7743656514444648,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+alcohol_listed_T,-0.2693871328302806,0.25751323591273884,-1.0461098509187519,0.297098027089719,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+alcohol_unknown_T,-0.8862461982033717,0.642150335889335,-1.38012261097081,0.16948631588156327,4 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+wp,0.2704755936204987,0.11708609506979704,2.310057342498813,0.02748783160352753,4 wk,"ME 20-category list, hummus or baba",County FE only,Trump-majority
+wp,-0.028122101328700334,0.05659985248666251,-0.4968582088677206,0.6200312942486184,4 wk,"ME 20-category list, hummus or baba",County FE only,Non-Trump
+wp,-0.02812210132870035,0.05657780011859591,-0.49705186963353176,0.6197590347679993,4 wk,"ME 20-category list, hummus or baba",County FE only,Trump minus non-Trump
+wp_T,0.29859769494919947,0.12845454788816624,2.324539690172445,0.02121265805958114,4 wk,"ME 20-category list, hummus or baba",County FE only,Trump minus non-Trump
+wp,0.28787916742000635,0.12786913346516185,2.251357771955493,0.031361305717477854,4 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Trump-majority
+hist_mean,0.13809422292890086,0.1153731894406243,1.1969351250358709,0.24012421274058515,4 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Trump-majority
+hist_missing,0.2059773235427195,0.32202786092933,0.6396257856332557,0.5269689411375417,4 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Trump-majority
+log_hist,0.1303846870632009,0.1178734664199695,1.1061411106606076,0.27691221825698353,4 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Trump-majority
+wp,-0.02874048101411705,0.05776491830164512,-0.4975421390546403,0.6195502191041253,4 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Non-Trump
+hist_mean,0.009796363608686104,0.050134656598431714,0.1954010314093295,0.8453488385387575,4 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Non-Trump
+hist_missing,0.016829106676467115,0.07663110490513982,0.21961195388347257,0.8264780415624189,4 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Non-Trump
+log_hist,0.03567079262635247,0.0323852360547,1.1014522965373181,0.2725000749803569,4 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Non-Trump
+wp,-0.028740481014116942,0.057782403276681014,-0.4973915826328326,0.6195199771222922,4 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Trump minus non-Trump
+wp_T,0.3166196484341241,0.13768178776725873,2.2996480040580756,0.02261600681809532,4 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Trump minus non-Trump
+hist_mean,0.009796363608686064,0.050149831954769505,0.19534190299025278,0.8453456224398521,4 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Trump minus non-Trump
+hist_missing,0.016829106676467042,0.07665430052275067,0.21954549923095618,0.826473909462158,4 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Trump minus non-Trump
+log_hist,0.03567079262635252,0.03239503880454541,1.101118996694873,0.27231514191165673,4 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Trump minus non-Trump
+hist_mean_T,0.12829785932021467,0.12340666235843017,1.0396347884977084,0.2999040697258346,4 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Trump minus non-Trump
+hist_missing_T,0.18914821686625277,0.3239267353338156,0.5839228326471114,0.5600032594195599,4 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Trump minus non-Trump
+log_hist_T,0.09471389443684863,0.11966901245594996,0.7914654971495877,0.4297141012316277,4 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Trump minus non-Trump
+wp,0.26155095085603464,0.1358030188835407,1.9259582961136554,0.06303327963293903,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump-majority
+hist_mean,0.13653853953305173,0.10639521189415116,1.2833147009368158,0.20859814294639167,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump-majority
+hist_missing,0.2749588828565416,0.30334431154650604,0.9064250503157608,0.37148598705141245,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump-majority
+log_hist,0.2372132271032185,0.11337616640310623,2.092267137167194,0.044433241674649376,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump-majority
+price_two,0.2523404067481356,0.14954132801765327,1.6874292216954698,0.1012464254103102,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump-majority
+price_unknown,0.38083717170423087,0.3637011049157555,1.0471157952419325,0.3028912709493844,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump-majority
+dine_in_listed,-0.38421725921881195,0.29051399704403263,-1.322543020743255,0.19536220240896252,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump-majority
+takeout_listed,-0.5927722174835103,0.5196558150095543,-1.140701595868049,0.26245965120561676,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump-majority
+delivery_listed,0.22032190949196187,0.3506570358158531,0.628311674908652,0.5342588974733867,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump-majority
+service_unknown,-0.4667723852787837,0.7455367173435915,-0.6260890636505898,0.5356972234918879,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump-majority
+alcohol_listed,-0.16387489176962539,0.21110136494173945,-0.7762853253689392,0.4432807768807908,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump-majority
+alcohol_unknown,-0.9608883018339206,0.5014511836199423,-1.916215043899852,0.06430706761622669,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump-majority
+wp,-0.022232311435483407,0.055754819817629774,-0.3987513816420497,0.690655031136023,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+hist_mean,0.01209813465920028,0.05042789659209375,0.23990956349143194,0.8107345826938794,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+hist_missing,0.042175446773153755,0.07990092522354493,0.5278467884465202,0.5984015440904016,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+log_hist,0.03759171439407282,0.0337252495850713,1.1146459954061552,0.2668211988574172,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+price_two,0.02430035878735099,0.04555221257015349,0.5334616567730227,0.5945197166914418,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+price_high,0.012139242001999525,0.1599187287418126,0.075908820045701,0.9395948504946214,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+price_unknown,0.054469194538272966,0.08723834472296549,0.6243721692708133,0.5333510280590206,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+dine_in_listed,-0.054354111631935806,0.06284588665382872,-0.8648793823425901,0.38851418701937124,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+takeout_listed,-0.13446627736952269,0.13730306769275807,-0.9793392065384638,0.32902140780647815,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+delivery_listed,0.17514223228693301,0.1202777028592666,1.456148796688126,0.14748399068271134,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+service_unknown,-0.42630430595967805,0.3602620679150025,-1.183317212458396,0.23859359147328807,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+alcohol_listed,-0.005425626687548496,0.05125054243815404,-0.10586476609678433,0.9158339757676515,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+alcohol_unknown,-0.19532522000973151,0.11901396112801654,-1.6411958576828756,0.1028946146922971,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+wp,-0.02223231143548345,0.0558744388091336,-0.3978977133252068,0.6911770881553754,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+wp_T,0.28378326229151796,0.14143033703111837,2.00652326967925,0.046297307070798266,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+hist_mean,0.012098134659200295,0.05053608695399841,0.23939595224721077,0.8110709422205128,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+hist_missing,0.04217544677315359,0.08007234839604804,0.5267167457678206,0.5990387815156397,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+log_hist,0.03759171439407274,0.03379760530887744,1.1122597015534328,0.2675097950376324,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+price_two,0.024300358787350866,0.04564994241209792,0.53231959348345,0.595161129210972,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+price_high,0.012139242001999671,0.1602618258429649,0.07574631037770967,0.9397050521406672,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+price_unknown,0.054469194538272626,0.08742550993756683,0.6230354798864851,0.5340497946517959,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+dine_in_listed,-0.05435411163193576,0.06298071915093456,-0.863027802233808,0.38927061576050437,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+takeout_listed,-0.1344662773695222,0.1375976440996324,-0.9772425847070259,0.3297606247008952,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+delivery_listed,0.17514223228693274,0.12053575225416162,1.4530313953459046,0.14795614407530722,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+service_unknown,-0.42630430595967916,0.36103499096241043,-1.1807839035858558,0.23924648325250453,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+alcohol_listed,-0.005425626687548224,0.05136049774283506,-0.10563812513489737,0.9159871046204258,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+alcohol_unknown,-0.19532522000973104,0.11926929923244568,-1.637682297680469,0.10323494874905303,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+hist_mean_T,0.12444040487385151,0.11364489975812017,1.0949933093232367,0.2749825827145689,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+hist_missing_T,0.23278343608339105,0.3010589039372577,0.7732155835254897,0.44040901538677024,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+log_hist_T,0.1996215127091468,0.1136126238535787,1.757036374464992,0.08061183767843182,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+price_two_T,0.22804004796078514,0.1501754311124382,1.5184910492452575,0.1306450956344648,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+price_unknown_T,0.32636797716595795,0.3587745620956594,0.90967424016795,0.36421079283024815,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+dine_in_listed_T,-0.3298631475868761,0.28498656607188205,-1.1574691120832512,0.2486143672366643,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+takeout_listed_T,-0.4583059401139886,0.5158543297336565,-0.8884406191775476,0.3754894760426477,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+delivery_listed_T,0.04517967720502905,0.3564769845308286,0.1267393945909062,0.8992881284407297,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+service_unknown_T,-0.040468079319109826,0.7994366921358684,-0.05062074297714629,0.9596838624409522,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+alcohol_listed_T,-0.15844926508207544,0.20839296202164984,-0.7603388499541276,0.4480468485533863,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+alcohol_unknown_T,-0.7655630818241882,0.4943512309558004,-1.54862177716037,0.12322906579809134,4 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+wp,0.14904150320437856,0.14623347761253272,1.019202344344748,0.3157510365538432,4 wk,"ME national list, baba or other eggplant dip",County FE only,Trump-majority
+wp,-0.066872809074262,0.05325729511526762,-1.2556553788457638,0.21131775016488707,4 wk,"ME national list, baba or other eggplant dip",County FE only,Non-Trump
+wp,-0.06740421464437887,0.05321239406721102,-1.2667014109390113,0.20696481572298708,4 wk,"ME national list, baba or other eggplant dip",County FE only,Trump minus non-Trump
+wp_T,0.21644571784875766,0.15354160835240088,1.4096877072694358,0.16042708957962537,4 wk,"ME national list, baba or other eggplant dip",County FE only,Trump minus non-Trump
+wp,0.14380633622179625,0.16174804540345245,0.8890761916973791,0.38059713109465976,4 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Trump-majority
+hist_mean,0.07621058746603843,0.1350028273276229,0.564511047469337,0.576342355499244,4 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Trump-majority
+hist_missing,0.36481122288348633,0.4246592069877467,0.8590682054704933,0.39669270794308686,4 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Trump-majority
+log_hist,0.220484525661337,0.18403251863945674,1.1980737279007434,0.23968690876786025,4 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Trump-majority
+wp,-0.06617230460819772,0.05365725111154877,-1.2332406755357488,0.2195379852197833,4 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Non-Trump
+hist_mean,0.028786824937426916,0.0552985981848006,0.5205706090636358,0.6034824162667181,4 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Non-Trump
+hist_missing,-0.0733164419150886,0.10445871463040118,-0.7018700371194393,0.4839171500194933,4 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Non-Trump
+log_hist,0.01027827135971168,0.04207913940697548,0.2442604935501092,0.8073841537894669,4 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Non-Trump
+wp,-0.0659744037186462,0.05373294652946038,-1.227820322164431,0.22118237505659066,4 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+wp_T,0.20812202526912982,0.1661378396269114,1.2527069434422675,0.21200304464799558,4 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+hist_mean,0.030350583565813417,0.053935933862950446,0.5627154550236085,0.5743571410134093,4 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+hist_missing,-0.0723011033138087,0.104127455534128,-0.6943519645509043,0.4883929003532248,4 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+log_hist,0.01118761222787639,0.04173947060340857,0.26803435851346846,0.7889921883526291,4 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+hist_mean_T,0.024111743119734824,0.10328319246845787,0.23345272878835946,0.8156858768683692,4 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+hist_missing_T,0.41349999491573286,0.4114962468874648,1.0048694199362067,0.3163631603967135,4 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+log_hist_T,0.195137125824886,0.1778003981423271,1.097506686507423,0.2739451876173975,4 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+wp,0.2684951632226583,0.17290790277279752,1.552821813907854,0.13030108659837025,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+hist_mean,0.09648645109578846,0.1324808421610743,0.7283049346748358,0.471723299760862,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+hist_missing,0.26873248265693195,0.3641015462587766,0.7380701494355552,0.46585043076444577,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+log_hist,0.3122077935227081,0.14660417691919003,2.1295968510829044,0.040994049917457163,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+price_two,0.32982783923726133,0.18635915739344192,1.7698504535568809,0.08628109096901214,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+price_unknown,0.599850362853442,0.40213143968808907,1.4916773563358101,0.1455772217990161,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+dine_in_listed,-0.440277275804285,0.29168047598303565,-1.5094506216792236,0.14099534758214927,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+takeout_listed,-0.7629473654523764,0.6327390345142817,-1.205785203433906,0.23674062971632015,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+delivery_listed,0.1615798271448347,0.41770273890018217,0.3868297047088485,0.7014428686130223,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+service_unknown,-0.06709061960828792,0.69648630117062,-0.09632726371721209,0.923861416574253,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+alcohol_listed,-0.441517894215889,0.2793649879395643,-1.5804338885565845,0.12384276388637827,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+alcohol_unknown,-1.1563363845535468,0.6081792317441653,-1.901308568589806,0.06629891950010894,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+wp,-0.07974134608914249,0.054029098021980956,-1.475896304185957,0.1422014419155565,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+hist_mean,0.029251812344118843,0.055140153098243466,0.5304992949874614,0.5966003156278221,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+hist_missing,-0.07220342263236806,0.10496159420737326,-0.6879032581166338,0.4926438074449211,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+log_hist,0.00885885773288072,0.04354913660040628,0.20342212095194723,0.8390983914622707,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+price_two,0.021055878948957593,0.04990673919201045,0.4219045221116835,0.6737372776836824,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+price_high,-0.10776581750087154,0.17435007727546575,-0.61810019923654,0.5375064036259118,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+price_unknown,-0.037956993992186286,0.1117304362595563,-0.33971937515763373,0.7345733792377169,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+dine_in_listed,-0.049520458312101355,0.0667172707388738,-0.7422434665518703,0.4591745145972538,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+takeout_listed,-0.1664426735962232,0.1645628477039402,-1.0114231487757488,0.31354643665176907,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+delivery_listed,0.0956827935937468,0.1355984510839535,0.7056333817154476,0.4815803303867131,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+service_unknown,0.03515956512199296,0.23412135020659058,0.1501766715891903,0.8808398441578407,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+alcohol_listed,-0.007137363150205483,0.05409226310865521,-0.13194794856093656,0.8952135614352869,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+alcohol_unknown,-0.21807700844334074,0.13805898659073135,-1.5795929973745109,0.1164408702753954,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+wp,-0.07979271202599364,0.05420115604070638,-1.472158858863958,0.14279484554826438,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+wp_T,0.3499491728307486,0.17355495236184995,2.016359476168269,0.04530925415193618,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+hist_mean,0.02889826826720527,0.05463618441172591,0.5289217865111968,0.5975376673697911,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+hist_missing,-0.07241880504713027,0.1050064079252792,-0.6896608166871329,0.4913315572389453,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+log_hist,0.008675896807681025,0.04355926665143657,0.19917453792567227,0.8423601128084066,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+price_two,0.02088055714659095,0.049892533420196714,0.4185106611190525,0.6760928753265366,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+price_high,-0.10808051054628419,0.1745514140396544,-0.6191901173698345,0.5366056617435817,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+price_unknown,-0.03823642022539395,0.1118971948956891,-0.3417102659368544,0.7329836631097479,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+dine_in_listed,-0.0496434289517461,0.06687599805408419,-0.7423205693558143,0.45889981443157213,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+takeout_listed,-0.1678044500089208,0.16332939078269695,-1.0273989831516468,0.3056669691219194,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+delivery_listed,0.0947914471683857,0.1356350289214211,0.6988714340401125,0.48557085213731965,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+service_unknown,0.03368990472907518,0.23405887594894587,0.14393773614645486,0.8857171676911286,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+alcohol_listed,-0.007107796454207287,0.05422769388940251,-0.13107318317285724,0.8958697131900195,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+alcohol_unknown,-0.2187834481524812,0.1378080612752259,-1.5875954289461618,0.11420385024908464,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+hist_mean_T,0.0739466851264847,0.08242877248398682,0.8970979780252106,0.3709133376614787,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+hist_missing_T,0.34832652730615343,0.3507237275209281,0.9931649899146568,0.3220166389835324,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+log_hist_T,0.307566958730862,0.15499927158493523,1.9843122847343444,0.048802320539681754,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+price_two_T,0.31148710024927545,0.18803422395647446,1.6565447166754999,0.09942411796288586,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+price_unknown_T,0.6418103352489255,0.39566969669981966,1.6220861506506623,0.10660590855675811,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+dine_in_listed_T,-0.38957131742820406,0.2791086351562243,-1.3957694902923765,0.16457267604177317,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+takeout_listed_T,-0.5802444575980327,0.47322000790554336,-1.226162140029066,0.22180404617325244,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+delivery_listed_T,0.07377240578971918,0.3816512875708238,0.19329793503193432,0.8469523970770201,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+service_unknown_T,-0.0824628756340891,0.5902790078941127,-0.13970152170629405,0.8890583306466785,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+alcohol_listed_T,-0.43068645217558477,0.2508306857971472,-1.7170405239966982,0.08776139911825331,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+alcohol_unknown_T,-0.9274263819436773,0.4986073254389848,-1.8600336068611725,0.0645784294033949,4 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+wp,0.2171976623578476,0.13775692597338854,1.5766732657768887,0.1250222318894978,6 wk,"ME 20-category list, baba or other eggplant dip",County FE only,Trump-majority
+wp,0.00941017220372358,0.04899017361256308,0.19208285069866393,0.8479536672191225,6 wk,"ME 20-category list, baba or other eggplant dip",County FE only,Non-Trump
+wp,0.009410172203723477,0.048970839995431864,0.192158684731593,0.8478432788792595,6 wk,"ME 20-category list, baba or other eggplant dip",County FE only,Trump minus non-Trump
+wp_T,0.20778749015412404,0.1441789732023436,1.4411774861408604,0.15134211565028033,6 wk,"ME 20-category list, baba or other eggplant dip",County FE only,Trump minus non-Trump
+wp,0.24101684107126686,0.14789087041995533,1.6296938437570099,0.11328717420940115,6 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Trump-majority
+hist_mean,0.19173211979084911,0.07787608763607026,2.462015306763351,0.01957823745053129,6 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Trump-majority
+hist_missing,0.2985322382916097,0.31854853238800246,0.9371640674457345,0.3559184950566129,6 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Trump-majority
+log_hist,0.20253703076782548,0.10853316061177852,1.8661304031520596,0.07150927017994942,6 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Trump-majority
+wp,0.005664808300339406,0.04968391541244066,0.11401694599377245,0.9093865503785428,6 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Non-Trump
+hist_mean,0.06188935279099683,0.046199029656597654,1.3396245170304881,0.18252261521042257,6 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Non-Trump
+hist_missing,-0.04334208134986431,0.08105265689438765,-0.5347397976890436,0.5936720431574634,6 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Non-Trump
+log_hist,-0.00963726501160182,0.03161886337960349,-0.3047947959387613,0.7609718720581796,6 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Non-Trump
+wp,0.00566480830033942,0.0497027506670287,0.11397373836086869,0.9093907727912951,6 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+wp_T,0.23535203277092726,0.15269214083917085,1.5413500097481851,0.12505877595370285,6 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+hist_mean,0.06188935279099675,0.04621654378522618,1.339116855613522,0.18228942228458123,6 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+hist_missing,-0.04334208134986446,0.08108338409080491,-0.5345371537690862,0.5936562499136433,6 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+log_hist,-0.00963726501160192,0.03163085014305801,-0.3046792915149326,0.7609766349248489,6 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+hist_mean_T,0.12984276699985206,0.08897096177813942,1.4593836506300986,0.14627292298902783,6 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+hist_missing_T,0.34187431964147375,0.3213753198267447,1.063785233495155,0.28890857812430626,6 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+log_hist_T,0.21217429577942729,0.11057462463550054,1.91883351608781,0.05665168696063412,6 wk,"ME 20-category list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+wp,0.2534391653194928,0.13894363040605037,1.8240430639305985,0.07779903822160297,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+hist_mean,0.24876453837485663,0.09897182934353026,2.5134883332447795,0.017363194215228413,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+hist_missing,0.3182988603414393,0.30777545419418445,1.0341918304525197,0.309047349890773,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+log_hist,0.27027551749623985,0.11106679572866382,2.4334502109570435,0.020916394748562613,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+price_two,0.3507745098771369,0.18648877515234008,1.8809416791471447,0.06940219552119993,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+price_unknown,0.44442285761444617,0.36931981405212017,1.2033550345926662,0.23794844509832092,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+dine_in_listed,-0.12757222439131757,0.2394632715672946,-0.532742343142451,0.5980104582595145,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+takeout_listed,-0.6333603448165314,0.5074417124662427,-1.2481440316333186,0.22132362211283774,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+delivery_listed,0.11006702737208263,0.3602381075116103,0.3055396557915107,0.7619974926647786,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+service_unknown,0.24682063280420172,0.5691316943308403,0.4336792964840983,0.6675245033624838,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+alcohol_listed,0.054483811421130894,0.2090361063469565,0.26064306484306154,0.7960914078168863,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+alcohol_unknown,-0.7886905288918346,0.5775735938329631,-1.3655238697078096,0.1819157253798923,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+wp,0.007862576019311113,0.04855289741520217,0.1619383484382808,0.8715862299652464,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+hist_mean,0.0614754495256259,0.045896642053175965,1.3394324023618174,0.182584961094595,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+hist_missing,-0.034981430000287146,0.08429811759795794,-0.41497284870729484,0.678792508714302,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+log_hist,-0.005369383917876698,0.03317872854497468,-0.16183211814757612,0.8716697302284173,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+price_two,0.05921237978482547,0.03757387909025169,1.5758921149077671,0.11729172048047765,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+price_high,0.08647406904757463,0.13293102448355673,0.6505183374876591,0.5164160582654331,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+price_unknown,0.042829335193714055,0.09382814392941134,0.4564657617647788,0.6487574448817488,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+dine_in_listed,-0.07910076005195536,0.04694049719244719,-1.6851282960991478,0.09417582750453823,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+takeout_listed,-0.0442631885847262,0.14752769717133205,-0.3000330746932281,0.7645938037066902,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+delivery_listed,0.06917818013017166,0.1003830215515413,0.6891422380093667,0.4918662428150786,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+service_unknown,-0.09989347787663574,0.22263292200075166,-0.4486914018776544,0.6543430878587324,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+alcohol_listed,-0.048024058084137206,0.04744169416286612,-1.0122753609782957,0.3131403429831693,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+alcohol_unknown,-0.12280225603898476,0.11868711428218871,-1.0346721864600394,0.3025933378041127,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+wp,0.00786257601931115,0.04867137020093509,0.16154416830369184,0.8718533326864386,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+wp_T,0.24557658930018034,0.1412210683743192,1.738951504383591,0.08382216092947475,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+hist_mean,0.06147544952562585,0.04600863337252668,1.3361720403183053,0.18324792172710214,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+hist_missing,-0.034981430000286806,0.08450381145672965,-0.4139627479193541,0.6794141469061119,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+log_hist,-0.005369383917876616,0.03325968718198845,-0.16143819659207043,0.8719366637730662,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+price_two,0.05921237978482544,0.037665562230982684,1.572056177515888,0.1177646217196221,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+price_high,0.08647406904757476,0.13325538635729262,0.648934886697301,0.5172409980304191,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+price_unknown,0.042829335193714124,0.09405709178182096,0.45535466153964194,0.6494250803130744,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+dine_in_listed,-0.07910076005195522,0.04705503559823012,-1.6810264628708609,0.0945622796016804,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+takeout_listed,-0.04426318858472609,0.14788767604359546,-0.2993027530683344,0.7650683181900293,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+delivery_listed,0.06917818013017162,0.10062796380703228,0.6874647713515314,0.49271050140204364,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+service_unknown,-0.09989347787663648,0.22317616336984564,-0.44759922551000153,0.6550024155642382,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+alcohol_listed,-0.048024058084137344,0.04755745552761658,-1.0098113440120826,0.3139959575637262,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+alcohol_unknown,-0.12280225603898444,0.11897671992486272,-1.0321536525510004,0.30344090711591054,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+hist_mean_T,0.18728908884923093,0.1050428294860135,1.7829783314640106,0.07634329760244817,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+hist_missing_T,0.3532802903417262,0.3055713770373499,1.1561301773972923,0.24922199895252806,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+log_hist_T,0.27564490141411657,0.11106779383736654,2.4817716449624965,0.014027577222741642,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+price_two_T,0.2915621300923113,0.18187546723327033,1.6030866313506633,0.11073971728279053,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+price_unknown_T,0.4015935224207316,0.3647122164925433,1.1011244051073412,0.27237219480095154,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+dine_in_listed_T,-0.04847146433936234,0.2332717397749678,-0.20778969791249347,0.83563758417725,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+takeout_listed_T,-0.5890971562318058,0.5062426507145653,-1.1636655967257812,0.24616196449133787,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+delivery_listed_T,0.04088884724191063,0.3581377528421776,0.11417072597741275,0.9092348500191813,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+service_unknown_T,0.34671411068083785,0.5870926978745036,0.590561102081619,0.5555852167122035,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+alcohol_listed_T,0.10250786950526926,0.2050370101138189,0.4999481286250015,0.6177469112035668,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+alcohol_unknown_T,-0.6658882728528495,0.5637713725602391,-1.181131758834915,0.23917159442651648,6 wk,"ME 20-category list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+wp,0.22604393191999184,0.1387376212021891,1.6292908150022767,0.11337282221947376,6 wk,"ME 20-category list, baba",County FE only,Trump-majority
+wp,0.02575868007750521,0.04847407533695611,0.5313908496129078,0.5960022581677601,6 wk,"ME 20-category list, baba",County FE only,Non-Trump
+wp,0.02575868007750521,0.04845411739060915,0.5316097261632812,0.595690298341836,6 wk,"ME 20-category list, baba",County FE only,Trump minus non-Trump
+wp_T,0.20028525184248636,0.14492021565151916,1.382038047225241,0.1687732819000215,6 wk,"ME 20-category list, baba",County FE only,Trump minus non-Trump
+wp,0.24812681897551253,0.14787446853699462,1.6779557785084258,0.10341118078901113,6 wk,"ME 20-category list, baba",+ earlier rating and reviews,Trump-majority
+hist_mean,0.18791926832658204,0.07828210484657167,2.400539289214218,0.022561428230781083,6 wk,"ME 20-category list, baba",+ earlier rating and reviews,Trump-majority
+hist_missing,0.30535702635355294,0.3246209016066703,0.9406573170187957,0.35415317506740795,6 wk,"ME 20-category list, baba",+ earlier rating and reviews,Trump-majority
+log_hist,0.20605133100591846,0.10988877470559802,1.8750898948318302,0.07022820498064772,6 wk,"ME 20-category list, baba",+ earlier rating and reviews,Trump-majority
+wp,0.022449872244003084,0.04887087410868772,0.4593712032666957,0.6466904284256584,6 wk,"ME 20-category list, baba",+ earlier rating and reviews,Non-Trump
+hist_mean,0.07654026278616544,0.04619462256382862,1.6569085001269845,0.09980981576367187,6 wk,"ME 20-category list, baba",+ earlier rating and reviews,Non-Trump
+hist_missing,-0.04031372074390619,0.08501646446799926,-0.4741872176898221,0.6361158352448768,6 wk,"ME 20-category list, baba",+ earlier rating and reviews,Non-Trump
+log_hist,-0.004037744629426028,0.032461758097143543,-0.12438465647309864,0.9011917197293197,6 wk,"ME 20-category list, baba",+ earlier rating and reviews,Non-Trump
+wp,0.022449872244003084,0.04888985815284194,0.45919282837391673,0.646682309241779,6 wk,"ME 20-category list, baba",+ earlier rating and reviews,Trump minus non-Trump
+wp_T,0.2256769467315096,0.15242075800120322,1.4806181893527133,0.14055929954538993,6 wk,"ME 20-category list, baba",+ earlier rating and reviews,Trump minus non-Trump
+hist_mean,0.07654026278616542,0.04621256700968582,1.6562651187527224,0.09951275521360936,6 wk,"ME 20-category list, baba",+ earlier rating and reviews,Trump minus non-Trump
+hist_missing,-0.04031372074390607,0.08504948937996817,-0.4740030897046305,0.6361059200225228,6 wk,"ME 20-category list, baba",+ earlier rating and reviews,Trump minus non-Trump
+log_hist,-0.004037744629425979,0.03247436796877514,-0.12433635762544674,0.9011958573370265,6 wk,"ME 20-category list, baba",+ earlier rating and reviews,Trump minus non-Trump
+hist_mean_T,0.11137900554041665,0.0893109215664706,1.2470927808926666,0.21407885986973652,6 wk,"ME 20-category list, baba",+ earlier rating and reviews,Trump minus non-Trump
+hist_missing_T,0.34567074709745854,0.3281350526647518,1.0534404791268142,0.2936341310568077,6 wk,"ME 20-category list, baba",+ earlier rating and reviews,Trump minus non-Trump
+log_hist_T,0.21008907563534465,0.11208968390326277,1.8742944784879465,0.06260548988411496,6 wk,"ME 20-category list, baba",+ earlier rating and reviews,Trump minus non-Trump
+wp,0.25763751180039496,0.139690819358156,1.8443410453469613,0.07470886822495072,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump-majority
+hist_mean,0.24629098157053092,0.09944588937698796,2.4766331028210735,0.018924208937302983,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump-majority
+hist_missing,0.3233962630087085,0.3122033843629356,1.035851240589888,0.3082847079187153,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump-majority
+log_hist,0.2732363780718828,0.11108947685820107,2.459606308351351,0.019687986971476848,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump-majority
+price_two,0.34741510286720223,0.18739405688008975,1.8539280735541532,0.07328627473576778,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump-majority
+price_unknown,0.4402559958376625,0.37158305402739555,1.1848118235370442,0.24509595276947438,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump-majority
+dine_in_listed,-0.12820960043769203,0.23921599438020777,-0.5359574754600933,0.5958129633082101,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump-majority
+takeout_listed,-0.6341057633449134,0.5089778898593205,-1.2458414716603463,0.2221564497847731,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump-majority
+delivery_listed,0.10813168351139625,0.36160691833849123,0.2990310141416511,0.7669119533441819,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump-majority
+service_unknown,0.2452237190692181,0.5711722199383806,0.42933411414104383,0.6706493895401306,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump-majority
+alcohol_listed,0.061620636443208504,0.20686702510392863,0.2978755865621923,0.7677854141720398,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump-majority
+alcohol_unknown,-0.7880661779605723,0.5779045771164562,-1.3636614229510862,0.18249539633906275,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump-majority
+wp,0.022336421194700258,0.04775003985676148,0.4677780638865244,0.6406811919154953,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+hist_mean,0.07634880753819014,0.04591689850482501,1.6627605527443736,0.09863000601037819,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+hist_missing,-0.03187876601672204,0.08848542557552917,-0.36027137587207564,0.7191950181269025,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+log_hist,0.0011243924137090337,0.03422223364848375,0.03285561150853901,0.9738372036195166,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+price_two,0.05182440099388874,0.03679448459360698,1.4084828627520225,0.1612371507486393,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+price_high,0.06019251738787969,0.13184446533629218,0.45654185964005567,0.6487181236106999,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+price_unknown,0.03567633193190942,0.0921027978771507,0.38735340026798665,0.699091348388215,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+dine_in_listed,-0.08489191863022373,0.04631407933607909,-1.8329613769109765,0.06896349713680118,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+takeout_listed,-0.06387038325461321,0.15139965663836757,-0.4218661037466794,0.6737792078306968,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+delivery_listed,0.09431637252923661,0.10125550488211844,0.9314690854491282,0.35323766854822936,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+service_unknown,-0.10255054727685896,0.22270632072249308,-0.46047434551551764,0.6459005605544668,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+alcohol_listed,-0.05355927945714102,0.04961106854369833,-1.0795832669873868,0.28221103758665345,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+alcohol_unknown,-0.1150951433694427,0.11745535811523639,-0.9799054314450426,0.3288475609813548,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Non-Trump
+wp,0.02233642119470053,0.0478703586320125,0.4666023366652495,0.6413818105684381,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+wp_T,0.2353010906056938,0.1416225271915963,1.661466542588687,0.09846280460625634,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+hist_mean,0.07634880753819007,0.046032598198647176,1.6585813211915081,0.09904410286894139,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+hist_missing,-0.03187876601672175,0.08870838786131453,-0.3593658591401816,0.7197673939949187,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+log_hist,0.0011243924137091298,0.034308465560567734,0.03277303124280337,0.973894031275365,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+price_two,0.05182440099388887,0.0368871979679953,1.4049427402659762,0.1618629529559863,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+price_high,0.06019251738787982,0.13217668211852882,0.45539437382686354,0.6494066398294747,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+price_unknown,0.03567633193190922,0.09233487508318046,0.38637981477496963,0.6996985609998599,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+dine_in_listed,-0.08489191863022363,0.04643077983139405,-1.8283543575726071,0.06924907415857048,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+takeout_listed,-0.06387038325461344,0.15178114786465344,-0.4208057730039574,0.6744284045487272,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+delivery_listed,0.0943163725292366,0.1015106447389934,0.929127903499629,0.35414020903519516,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+service_unknown,-0.10255054727685872,0.22326748783000433,-0.45931697567601343,0.646593348539346,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+alcohol_listed,-0.05355927945714107,0.04973607666984813,-1.0768698104732235,0.28306422259132225,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+alcohol_unknown,-0.11509514336944299,0.11775131776003435,-0.9774425081509118,0.32973900990658433,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+hist_mean_T,0.16994217403234038,0.10546334340822998,1.6113861796939648,0.10895065064871368,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+hist_missing_T,0.35527502902543107,0.31081829356374596,1.1430312706242545,0.25463275551637743,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+log_hist_T,0.27211198565817446,0.11141078194472695,2.4424205710464766,0.015612772171600267,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+price_two_T,0.2955907018733135,0.1825683897887894,1.619068351401236,0.10728626153518406,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+price_unknown_T,0.4045796639057526,0.36637423195020674,1.1042798008805879,0.2710323412474023,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+dine_in_listed_T,-0.043317681807469116,0.23292394224322804,-0.18597350444221464,0.8526872612869202,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+takeout_listed_T,-0.5702353800903018,0.5088101456022925,-1.1207232894605483,0.26398637425706817,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+delivery_listed_T,0.013815310982159391,0.3596520980328552,0.038412985932025134,0.9694034793701373,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+service_unknown_T,0.34777426634607705,0.5889477516851028,0.5905010509863091,0.5556389574509597,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+alcohol_listed_T,0.11517991590034939,0.20355310122714892,0.5658470207821489,0.5722439091010701,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+alcohol_unknown_T,-0.6729710345911298,0.5638434246938917,-1.1935424004571535,0.23431995092069458,6 wk,"ME 20-category list, baba","+ price, service, alcohol",Trump minus non-Trump
+wp,0.25960392215543976,0.10201058438240061,2.5448724142416337,0.015362126644438074,6 wk,"ME 20-category list, hummus or baba",County FE only,Trump-majority
+wp,0.0033897416689754934,0.04714056099655312,0.0719071134775708,0.9427697403918068,6 wk,"ME 20-category list, hummus or baba",County FE only,Non-Trump
+wp,0.003389741668975485,0.0471204803711956,0.07193775704900515,0.9427271101593656,6 wk,"ME 20-category list, hummus or baba",County FE only,Trump minus non-Trump
+wp_T,0.2562141804864645,0.1111455999190057,2.3052120882263765,0.022234952849355314,6 wk,"ME 20-category list, hummus or baba",County FE only,Trump minus non-Trump
+wp,0.27632188539475805,0.10680199998775354,2.587235121312733,0.013860825598859264,6 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Trump-majority
+hist_mean,0.13241729629160373,0.08392143300250315,1.577872202058967,0.12334289968535883,6 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Trump-majority
+hist_missing,0.13920264525653503,0.25116328264846705,0.5542316686924567,0.5828471254476951,6 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Trump-majority
+log_hist,0.17007885939373515,0.09519053599825394,1.7867202617375204,0.08240639374346177,6 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Trump-majority
+wp,0.0005630125002322739,0.048090543663388635,0.011707343218515031,0.9906743567000743,6 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Non-Trump
+hist_mean,0.031098605815934023,0.03888493160243475,0.799759817861858,0.42508990775088573,6 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Non-Trump
+hist_missing,-0.01910912481008619,0.07037092209687833,-0.27154859195647624,0.7863351856554621,6 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Non-Trump
+log_hist,0.0028912007288004003,0.030375387303751302,0.0951823494426141,0.9242945368148281,6 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Non-Trump
+wp,0.0005630125002323129,0.048099945479686705,0.011705054852298766,0.9906732119385092,6 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Trump minus non-Trump
+wp_T,0.2757588728945262,0.11520280625358414,2.3936819063897317,0.017653426410271702,6 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Trump minus non-Trump
+hist_mean,0.03109860581593391,0.038892533699559,0.7996034934665759,0.42493908695042726,6 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Trump minus non-Trump
+hist_missing,-0.01910912481008626,0.07038467978044519,-0.27149551393420285,0.7863047079739102,6 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Trump minus non-Trump
+log_hist,0.0028912007288003916,0.030381325764614053,0.09516374470293362,0.9242850567284526,6 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Trump minus non-Trump
+hist_mean_T,0.10131869047566963,0.09098607847057619,1.1135625601056638,0.26687365470527946,6 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Trump minus non-Trump
+hist_missing_T,0.1583117700666215,0.25603936862228516,0.6183102657941891,0.5371113304420663,6 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Trump minus non-Trump
+log_hist_T,0.167187658664935,0.09812194174093261,1.703876377684757,0.09003904925134087,6 wk,"ME 20-category list, hummus or baba",+ earlier rating and reviews,Trump minus non-Trump
+wp,0.23632373669354298,0.10576876975308117,2.2343432493849025,0.03176067272724753,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump-majority
+hist_mean,0.15785420948055962,0.0920467413259396,1.7149353383580879,0.09495453003815173,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump-majority
+hist_missing,0.23904542210402635,0.233145590090386,1.0253053553848182,0.31205958648746,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump-majority
+log_hist,0.2620427112176565,0.10392211967409798,2.5215296997350336,0.01625174726434754,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump-majority
+price_two,0.2918872303472199,0.16535890190368935,1.7651739760416707,0.08601678356942039,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump-majority
+price_unknown,0.36042075077941005,0.30557146050644945,1.1794974248643975,0.2459364248599657,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump-majority
+dine_in_listed,-0.25918698791636174,0.19516050951169517,-1.3280708713297846,0.1925137612116946,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump-majority
+takeout_listed,-0.5835031987481047,0.4006000817657404,-1.456572839866071,0.15390162304729926,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump-majority
+delivery_listed,0.1484715786787567,0.2774051113308211,0.5352157282412006,0.5957916655915998,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump-majority
+service_unknown,0.37731813545871074,0.46444229356048516,0.8124112310404218,0.4218957096984375,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump-majority
+alcohol_listed,0.07798205209336195,0.1824645896672296,0.42738184014543307,0.671646805362266,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump-majority
+alcohol_unknown,-0.8112088659568024,0.3800417648095604,-2.134525573428227,0.03967952528225773,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump-majority
+wp,0.0021153573173433495,0.04675786112576883,0.045240677533420155,0.9639744647761569,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+hist_mean,0.03077602128363434,0.03947963889806908,0.7795416103752553,0.4368648983133666,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+hist_missing,-0.014456036610329355,0.07266096273541528,-0.1989519002517072,0.842564509264,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+log_hist,0.010230286509953812,0.03245152886568457,0.3152482137990019,0.7530027603576074,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+price_two,0.03228882954568841,0.0366034565591008,0.8821251483054369,0.37909291091243036,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+price_high,0.11799805205529605,0.11869901751615539,0.9940945976173398,0.32174639491976176,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+price_unknown,0.0984491071723529,0.07340085139751829,1.3412529323288138,0.18182594624572135,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+dine_in_listed,-0.08107433497542071,0.046930739379939246,-1.7275315932924828,0.08609013895526114,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+takeout_listed,0.02394312774170896,0.12432515347334828,0.1925847430933731,0.8475395854000267,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+delivery_listed,0.09477516784462336,0.08931692133769142,1.0611110014226226,0.290311583575137,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+service_unknown,0.00013051746582384144,0.21323180572862574,0.0006120919221119734,0.9995124186933269,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+alcohol_listed,-0.052749884772306556,0.04288945627496841,-1.2299033224884455,0.22062112608050555,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+alcohol_unknown,-0.09893498528308264,0.11034608960595296,-0.8965880498020411,0.37134732759230793,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Non-Trump
+wp,0.0021153573173432827,0.04684423607675164,0.04515725934514951,0.9640293866327582,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+wp_T,0.23420837937619982,0.11203643352832224,2.090466217107787,0.03790640283825847,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+hist_mean,0.030776021283634353,0.03955256892079756,0.7781042325028775,0.4374754387800299,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+hist_missing,-0.014456036610329164,0.07279518801740041,-0.19858505766718676,0.8427996731521566,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+log_hist,0.010230286509953834,0.03251147598789252,0.3146669352619874,0.7533598305325977,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+price_two,0.03228882954568848,0.036671073462226166,0.8804986191350054,0.379701628186071,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+price_high,0.11799805205529787,0.11891828806388444,0.9922616106944611,0.3223319067172443,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+price_unknown,0.09844910717235283,0.07353644346244406,1.3387798285707408,0.18224197583458046,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+dine_in_listed,-0.08107433497542074,0.04701743368579346,-1.7243462396782778,0.08627173753579442,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+takeout_listed,0.023943127741709223,0.12455481708025044,0.1922296407555455,0.8477676275837362,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+delivery_listed,0.09477516784462373,0.08948191487068732,1.0591544445778325,0.2908740749917119,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+service_unknown,0.0001305174658230851,0.2136257049858698,0.0006109633006557808,0.9995131628363754,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+alcohol_listed,-0.05274988477230664,0.04296868519165183,-1.2276355335758597,0.22110258150836537,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+alcohol_unknown,-0.09893498528308245,0.11054992994106172,-0.8949348528382458,0.3719542287103702,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+hist_mean_T,0.12707818819692526,0.09699982536795751,1.3100867729902501,0.19174814807062457,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+hist_missing_T,0.2535014587143549,0.2358532074240646,1.0748272685499618,0.28381510249542874,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+log_hist_T,0.25181242470770193,0.10514872297193709,2.3948215212742774,0.017600301634993064,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+price_two_T,0.25959840080153296,0.1632833680779706,1.5898643190503658,0.11352793397879757,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+price_unknown_T,0.2619716436070552,0.3030842598150146,0.8643525195500018,0.3884841794892928,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+dine_in_listed_T,-0.17811265294094014,0.19358453228174569,-0.9200768823911636,0.3586992501487265,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+takeout_listed_T,-0.6074463264898143,0.4050907520323337,-1.499531459166288,0.1353955681387189,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+delivery_listed_T,0.053696410834131805,0.28152500447907614,0.19073407327881847,0.848937589421796,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+service_unknown_T,0.3771876179928853,0.49533126627060864,0.7614855828358323,0.44731120911105005,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+alcohol_listed_T,0.1307319368656688,0.18075321648581294,0.7232620221501274,0.47040835912211765,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+alcohol_unknown_T,-0.712273880673722,0.38202990448331675,-1.864445354446924,0.06380152252053739,6 wk,"ME 20-category list, hummus or baba","+ price, service, alcohol",Trump minus non-Trump
+wp,0.21302474767709934,0.10764399773822099,1.9789746957852066,0.055507303997352854,6 wk,"ME national list, baba or other eggplant dip",County FE only,Trump-majority
+wp,-0.0024074958683316817,0.0463911392112174,-0.05189559707448503,0.9586823361832033,6 wk,"ME national list, baba or other eggplant dip",County FE only,Non-Trump
+wp,-0.0023497337852478348,0.04632356220295418,-0.050724375965585516,0.959600475177794,6 wk,"ME national list, baba or other eggplant dip",County FE only,Trump minus non-Trump
+wp_T,0.21537448146234714,0.11588171304248811,1.8585717781318951,0.06469378226904754,6 wk,"ME national list, baba or other eggplant dip",County FE only,Trump minus non-Trump
+wp,0.2104403685282448,0.1109549653022176,1.8966286723180907,0.0659234484741184,6 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Trump-majority
+hist_mean,0.067387143702035,0.10999096238741037,0.6126607335672168,0.5439517300645564,6 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Trump-majority
+hist_missing,0.30007441465154905,0.24931029395417703,1.203618229685704,0.2365923058230548,6 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Trump-majority
+log_hist,0.22655246131610213,0.10465313582798236,2.164793816484246,0.037111103709780685,6 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Trump-majority
+wp,-0.0036494704837512276,0.04682623828819042,-0.07793644369403946,0.9379845936652897,6 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Non-Trump
+hist_mean,0.05554982524399143,0.0425126158918517,1.3066668347416028,0.19336644531072722,6 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Non-Trump
+hist_missing,-0.07716968307372832,0.07867500386149787,-0.9808665940402168,0.3282700913408214,6 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Non-Trump
+log_hist,-0.009613488670027627,0.03228670589544131,-0.29775377832474986,0.76631149318447,6 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Non-Trump
+wp,-0.003163149680836785,0.04690501965980021,-0.06743733834414639,0.9463071680083669,6 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+wp_T,0.21202462680238765,0.11797268546106711,1.7972348936005123,0.07394718388446357,6 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+hist_mean,0.05807976961277571,0.04148888037026802,1.3998876107150178,0.16323996690661335,6 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+hist_missing,-0.07562265738719574,0.07853591945414318,-0.9629053548084011,0.33686565897397913,6 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+log_hist,-0.00815807671788522,0.03209948350907117,-0.25414978143121164,0.7996651855849999,6 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+hist_mean_T,-0.02297900072072658,0.08520349607980078,-0.2696955145972492,0.7876983800634618,6 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+hist_missing_T,0.3423936815838046,0.2555342257047441,1.3399131980833827,0.18193497590259533,6 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+log_hist_T,0.2128039785048666,0.10367262163737133,2.052653585333432,0.041529674089916806,6 wk,"ME national list, baba or other eggplant dip",+ earlier rating and reviews,Trump minus non-Trump
+wp,0.26864701710336475,0.13507594610762672,1.9888590444468208,0.05435850532887043,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+hist_mean,0.11814015780272123,0.10206201467306837,1.1575330761513518,0.2546771713684305,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+hist_missing,0.2662256998988572,0.23191026961814928,1.1479685670548778,0.2585529784186591,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+log_hist,0.26704539616562656,0.09688060660648724,2.756438109954453,0.009115079885924048,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+price_two,0.38759874502322517,0.1788280576335749,2.167438097535169,0.0368938835579865,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+price_unknown,0.4739941893606968,0.3792259273081664,1.2498992163463547,0.2194010007421563,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+dine_in_listed,-0.09805957088910243,0.24781101551832643,-0.39570303476622737,0.6946595039371917,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+takeout_listed,-0.6404657449991259,0.4728693070584796,-1.3544244370250904,0.184041553679119,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+delivery_listed,0.10671223154416987,0.3605772345104165,0.2959483332026252,0.7689700267115617,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+service_unknown,0.02412287911400216,0.6585875252735065,0.036628205345954755,0.9709838118921327,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+alcohol_listed,-0.10166506010597919,0.18586883644232488,-0.5469720586405342,0.5877727457772646,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+alcohol_unknown,-0.7909369076299076,0.5450405646010535,-1.4511523710328602,0.15539632361728206,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump-majority
+wp,-0.0025173909436256815,0.04823306514515706,-0.05219222406972503,0.9584463861795918,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+hist_mean,0.05495387359180016,0.04241233407062624,1.2957050064797044,0.19710799640556442,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+hist_missing,-0.07891824409211726,0.07972757113209587,-0.9898488436498625,0.3238745180457494,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+log_hist,-0.005878884647204457,0.03380010295338657,-0.1739309686515445,0.8621590090090275,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+price_two,0.047574423086936664,0.037862115303663534,1.2565178333375728,0.2109213630339528,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+price_high,0.05688777675403213,0.130459355127183,0.43605747321511,0.6634347385336605,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+price_unknown,0.016678882295228986,0.09013914261622233,0.18503484514204033,0.8534567520934067,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+dine_in_listed,-0.08643664607092554,0.04517128960661313,-1.9135306258396285,0.057623943531991774,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+takeout_listed,-0.03652118297554068,0.1488760355595937,-0.24531270488406842,0.8065564559529665,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+delivery_listed,0.07196282842720053,0.10112722739510059,0.711606856836332,0.4778360011221079,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+service_unknown,0.08817249274890925,0.17624826348325742,0.5002743913972527,0.6176300012316728,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+alcohol_listed,-0.04959264646732479,0.04634985266197116,-1.0699634112971896,0.28638948824071586,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+alcohol_unknown,-0.11311369535048793,0.11894452567413534,-0.9509785734938171,0.3431762021078163,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Non-Trump
+wp,-0.0022370667585752124,0.048408415932233176,-0.04621235203620124,0.9631913882170359,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+wp_T,0.26364605616906656,0.13949625993506878,1.8899865580036748,0.06034062996298,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+hist_mean,0.05641086331599233,0.0418960543911614,1.3464481115408578,0.1798233708778575,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+hist_missing,-0.07809718627173885,0.07979630783196356,-0.9787067646813591,0.32901694360925904,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+log_hist,-0.0051301441772294565,0.03383317655657165,-0.15163057978465205,0.8796453420619215,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+price_two,0.04834117420453441,0.03785886988145735,1.276878426532513,0.2032629968815578,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+price_high,0.058092540420355415,0.1305735903067307,0.44490268119219284,0.6569158537364559,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+price_unknown,0.017735684654790154,0.09041064402253272,0.19616810439233187,0.8446962592412788,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+dine_in_listed,-0.08600194624774635,0.0453578045430959,-1.8960782408688486,0.059525488469256246,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+takeout_listed,-0.03100903646266417,0.14757433456123104,-0.21012486049732454,0.833803984988223,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+delivery_listed,0.07559153829614773,0.10120249466879565,0.7469335468807896,0.4560622596929763,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+service_unknown,0.09428042072058236,0.17614346711059137,0.5352478991536402,0.5931282768344373,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+alcohol_listed,-0.049745600562480945,0.04646577973219089,-1.0705857267260672,0.2857657094816536,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+alcohol_unknown,-0.11036476554422837,0.11860638650949665,-0.9305128399252903,0.35333149597156943,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+hist_mean_T,0.038461804384849196,0.08756679020575839,0.43922820848490973,0.6610143766714148,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+hist_missing_T,0.3235608335222946,0.23613054505845682,1.370262510689557,0.17228359580006358,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+log_hist_T,0.25783418341450753,0.09484365965885137,2.718517867635287,0.007188278398660422,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+price_two_T,0.3308701800279374,0.17484908248737258,1.892318651725453,0.06002747191617396,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+price_unknown_T,0.4439373537201984,0.3769192541761226,1.1778049245336784,0.24040379881437512,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+dine_in_listed_T,-0.01778743107101444,0.24215650437093944,-0.07345427750215353,0.9415248523418989,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+takeout_listed_T,-0.6719917004201473,0.3745717454361768,-1.794026668075657,0.07445977401796075,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+delivery_listed_T,0.0021686899188341764,0.3276199598892161,0.006619529284990797,0.9947256288782634,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+service_unknown_T,-0.14821065680722526,0.5603729611904997,-0.2644857390912564,0.7917032921182936,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+alcohol_listed_T,-0.06282359974079775,0.1730652186210108,-0.36300534700951587,0.7170198336283388,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump
+alcohol_unknown_T,-0.7242427225347179,0.47879250135926765,-1.5126442466801997,0.13209508569083317,6 wk,"ME national list, baba or other eggplant dip","+ price, service, alcohol",Trump minus non-Trump

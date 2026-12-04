@@ -1,0 +1,31 @@
+model,row,estimate,se,p,gap_at_40,wpme,me,counties,wpme_trump_majority,me_trump_majority
+Pipeline as written: WPME dish before ban / ME no food screen,A. Election to ban,0.060770070696252246,0.028421252650557415,0.033331151971318515,0.07522960363959319,417,1132,293,49.0,104.0
+Pipeline as written: WPME dish before ban / ME no food screen,B. Through 4 wk after ban,0.05203802474810858,0.021457863009089168,0.01590951565488004,0.05752602993441018,417,1132,293,49.0,104.0
+Pipeline as written: WPME dish before ban / ME no food screen,C. Through 6 wk after ban,0.05316865988864775,0.019168392167281285,0.005897994622789631,0.06407628883145154,417,1132,293,49.0,104.0
+Pipeline as written: WPME dish before ban / ME no food screen,Placebo cohort: prior year,0.07025712121132166,0.039053963368702045,0.07305860011859981,,422,1156,292,,
+Pipeline as written: WPME dish before ban / ME no food screen,Placebo cohort: election to ban,0.05371164405693818,0.023962011302911364,0.02574524930725091,,422,1156,292,,
+Pipeline as written: WPME dish before ban / ME no food screen,Placebo cohort: election minus prior year,-0.01654547715438348,0.04338406783763695,0.7032053926468447,,422,1156,292,,
+"WPME dish before ban / ME with baba or other dip, any year",A. Election to ban,0.05984633489429616,0.03305875410340967,0.07139016635158466,0.0796361734685869,417,647,264,49.0,74.0
+"WPME dish before ban / ME with baba or other dip, any year",B. Through 4 wk after ban,0.056364708460246084,0.024167294051553604,0.020441423748834193,0.0636367372209977,417,647,264,49.0,74.0
+"WPME dish before ban / ME with baba or other dip, any year",C. Through 6 wk after ban,0.056524368406939474,0.020873438371976354,0.007213769844806908,0.06317123291747334,417,647,264,49.0,74.0
+"WPME dish before ban / ME with baba or other dip, any year",Placebo cohort: prior year,0.07591347954543941,0.048021836635003916,0.11513217418453925,,422,629,262,,
+"WPME dish before ban / ME with baba or other dip, any year",Placebo cohort: election to ban,0.06970421135057626,0.02948995019104669,0.018828533906609678,,422,629,262,,
+"WPME dish before ban / ME with baba or other dip, any year",Placebo cohort: election minus prior year,-0.006209268194863143,0.05526565925836822,0.910629801383989,,422,629,262,,
+Dishes any year in both groups (baba or other eggplant dip),A. Election to ban,0.015474723433967302,0.024238124298226693,0.5236185820240129,0.03501832242694629,1080,647,337,138.0,74.0
+Dishes any year in both groups (baba or other eggplant dip),B. Through 4 wk after ban,0.010333113958456132,0.020001683514475305,0.6057667384581944,0.020733389384440724,1080,647,337,138.0,74.0
+Dishes any year in both groups (baba or other eggplant dip),C. Through 6 wk after ban,0.016511632334475588,0.017455501200050134,0.34486549642387454,0.024064321143593623,1080,647,337,138.0,74.0
+Dishes any year in both groups (baba or other eggplant dip),Placebo cohort: prior year,0.0067817679143154196,0.039783717485837304,0.8647485167642159,,1066,629,330,,
+Dishes any year in both groups (baba or other eggplant dip),Placebo cohort: election to ban,0.028954601887722992,0.023988123519167553,0.22828421418215772,,1066,629,330,,
+Dishes any year in both groups (baba or other eggplant dip),Placebo cohort: election minus prior year,0.022172833973407573,0.044287338996250696,0.6169462208981527,,1066,629,330,,
+Baba any year in both groups,A. Election to ban,0.010215974179462833,0.023481983009158748,0.6638037051963199,0.020553382877424194,1067,598,334,137.0,71.0
+Baba any year in both groups,B. Through 4 wk after ban,0.00742738239352414,0.020170865588611326,0.7129407098565672,0.01012995599902021,1067,598,334,137.0,71.0
+Baba any year in both groups,C. Through 6 wk after ban,0.013558240542671787,0.018000861556179765,0.45186218746909557,0.013901026828871588,1067,598,334,137.0,71.0
+Baba any year in both groups,Placebo cohort: prior year,0.0033130902132518323,0.04073319655901943,0.9352240612606348,,1051,578,329,,
+Baba any year in both groups,Placebo cohort: election to ban,0.02652080143346757,0.02303643065126911,0.2504659464970598,,1051,578,329,,
+Baba any year in both groups,Placebo cohort: election minus prior year,0.02320771122021574,0.04447146881101496,0.6021226826707169,,1051,578,329,,
+WPME dish any year / ME no food screen,A. Election to ban,0.016493120482870466,0.01992862891170345,0.40844930232451115,0.030770541589810418,1080,1132,355,138.0,104.0
+WPME dish any year / ME no food screen,B. Through 4 wk after ban,0.010649436059885489,0.01790502418660365,0.5523747676504236,0.02158338978595129,1080,1132,355,138.0,104.0
+WPME dish any year / ME no food screen,C. Through 6 wk after ban,0.01669093049591127,0.014991715312872578,0.26631628220085635,0.028942691915597587,1080,1132,355,138.0,104.0
+WPME dish any year / ME no food screen,Placebo cohort: prior year,0.0034482018728786584,0.03240012919408663,0.9153060374335684,,1066,1156,349,,
+WPME dish any year / ME no food screen,Placebo cohort: election to ban,0.020929668531921384,0.019647286306548276,0.2874922172588491,,1066,1156,349,,
+WPME dish any year / ME no food screen,Placebo cohort: election minus prior year,0.017481466659042724,0.03490807197320403,0.6168384630616669,,1066,1156,349,,
