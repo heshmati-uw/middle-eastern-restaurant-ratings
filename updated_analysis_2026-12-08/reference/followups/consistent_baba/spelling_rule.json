@@ -1,0 +1,4 @@
+{
+  "ending": "(?:ghanoush|ganoush|ghanouj|ghannouj|ghannouge|gahnouge|ghannooj|ghanooj|ganuj|gahnooj|ghanoug|ghannuj|ghannuge|ghannoj|ghannouch|ganouj|gannouj|ganoosh|ghanush|ghanuj|gan+ou(?:j|sh)i?|ghan+ou(?:j|sh))",
+  "separator": "[\\s_\\-‐‑‒–—―−]*"
+}

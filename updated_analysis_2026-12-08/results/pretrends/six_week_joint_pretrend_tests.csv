@@ -1,0 +1,4 @@
+"model","ME","WPME","counties","reviews","pre_df","pre_F","pre_joint_p"
+"Trump-majority counties",74,138,104,6342,2,0.427899224473755,0.653030552986651
+"Other counties",588,941,232,55822,2,0.658458469457396,0.51861750260654
+"Continuous Trump share",662,1079,336,62164,2,0.229241634662752,0.795261007556324

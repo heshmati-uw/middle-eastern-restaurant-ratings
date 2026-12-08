@@ -1,0 +1,37 @@
+cuisine,group,secondary_n,review_phrase_n
+Algeria,ME,0,2
+Algeria,WPME,0,1
+Bahrain,ME,0,0
+Bahrain,WPME,0,0
+Cyprus,ME,0,0
+Cyprus,WPME,0,2
+Djibouti,ME,0,0
+Djibouti,WPME,0,0
+Iraq,ME,0,34
+Iraq,WPME,0,27
+Israel,ME,7,48
+Israel,WPME,18,72
+Jordan,ME,0,13
+Jordan,WPME,0,26
+Kuwait,ME,0,0
+Kuwait,WPME,0,0
+Libya,ME,0,0
+Libya,WPME,0,1
+Oman,ME,0,1
+Oman,WPME,0,0
+Palestine,ME,0,51
+Palestine,WPME,0,49
+Qatar,ME,0,0
+Qatar,WPME,0,0
+Saudi Arabia,ME,0,3
+Saudi Arabia,WPME,0,2
+Somalia,ME,0,1
+Somalia,WPME,0,0
+Sudan,ME,0,1
+Sudan,WPME,0,1
+Tunisia,ME,0,1
+Tunisia,WPME,1,6
+Turkey,ME,14,271
+Turkey,WPME,67,463
+United Arab Emirates,ME,0,0
+United Arab Emirates,WPME,0,0

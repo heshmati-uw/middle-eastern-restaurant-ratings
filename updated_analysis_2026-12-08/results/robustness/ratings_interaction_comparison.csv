@@ -1,0 +1,3 @@
+"screen","comparison","estimate","se","low","high","p","restaurants_ME","restaurants_WPME","counties","reviews_pre","reviews_post"
+"Original any-year five-dish screen","WPME x Trump vote share per 10 points",0.0276711003857085,0.0160639975917187,-0.00392791715064832,0.0592701179220653,0.0858921465929968,662,1079,336,25577,36587
+"Any-year five-dish screen or explicit Iraqi/Palestinian food","WPME x Trump vote share per 10 points",0.0257876410600439,0.015427769682579,-0.00455987125519727,0.056135153375285,0.0955551595469225,684,1101,336,26168,37430
