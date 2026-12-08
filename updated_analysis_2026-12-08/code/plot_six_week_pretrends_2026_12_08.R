@@ -175,9 +175,9 @@ draw_pretrends <- function(file, split, standalone = TRUE, error_bars = TRUE) {
         # Mark confidence intervals that extend beyond the fixed slide 12 scale.
         above <- x$high > lim[2]
         below <- x$low < lim[1]
-        if (any(above)) arrows(xx[above], lim[2] - .027, xx[above], lim[2] - .006,
+        if (error_bars && any(above)) arrows(xx[above], lim[2] - .027, xx[above], lim[2] - .006,
                                length = .065, col = cols[i], lwd = 1.2)
-        if (any(below)) arrows(xx[below], lim[1] + .027, xx[below], lim[1] + .006,
+        if (error_bars && any(below)) arrows(xx[below], lim[1] + .027, xx[below], lim[1] + .006,
                                length = .065, col = cols[i], lwd = 1.2)
     }
     legend_labels <- if (split) labels else sub(" Trump vote share$", "", labels)

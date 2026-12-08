@@ -1,6 +1,6 @@
 # Organization Science methods outline
 
-**Hiding Their True Colors · December 7, 2026 methods, with December 8 figure update**
+**Hiding Their True Colors · Methods outline · December 8, 2026**
 
 The archival study asks whether restaurants offering a shared culinary marker receive different evaluations under explicit Middle Eastern positioning and broader Mediterranean positioning, and whether the ratings gap changes more in counties with higher 2016 Trump vote share. The label-perception pilot establishes what the categories signal to potential diners. The planned experiment tests the effect of randomly assigning the label to the same restaurant.
 
@@ -96,32 +96,41 @@ Plot the six observed restaurant means, one per group and period, with equal res
 
 The paired-change tests are *p* = .150 for ME, .908 for WPME, and .947 for Other MED. The ordering in both periods is ME, WPME, then Other MED.
 
-### Observed weekly ratings and event studies — Figure 3
+### Pre-trends in the WPME–ME rating gap — slide 16
 
-- **Observed weekly lines.** Start with the same 1,741 restaurants. Within each of three date segments divided by the election and travel ban, aggregate ratings into seven-day bins so bins respect both event dates. Plot each bin at its midpoint. Average ratings first within restaurant and bin, then across restaurants with a rating in that bin. Plot ME and WPME separately and mark both events. The contributing restaurants can vary by week.
+Use all 62,164 ratings from the primary five-dish cohort of 1,741 restaurants (662 ME and 1,079 WPME) across 336 counties. Collapse ratings to restaurant-by-block means. Assign each restaurant total weight one across its observed blocks. Both models include restaurant and block fixed effects and the log of the block review count.
 
-#### Adjusted event-study panels
+| Blocks | Calendar dates, inclusive |
+|---|---|
+| Three before the election | Jul 9–Aug 15, Aug 16–Sep 26, and Sep 27–Nov 7, 2016 |
+| Two between the election and travel ban | Nov 8–Dec 19, 2016 and Dec 20, 2016–Jan 26, 2017 |
+| One after the travel ban | Jan 27–Mar 9, 2017 |
 
-Use restaurant means in event-aligned 14-day blocks, with shorter edge blocks where needed. The election panel covers July 9–January 26 and uses October 25–November 7 as the reference. The ban panel covers November 8–March 9 and uses January 13–26 as the reference. Each restaurant receives a total weight of one across its observed blocks within each model. Include restaurant and block fixed effects, log block review count, and the full block interactions with WPME and county Trump share.
+- **Left panel, county majority split.** Fit WPME-by-block interactions separately in counties with over 50% Trump vote share and in all other counties. For each county group, plot the fitted WPME–ME rating gap relative to its unweighted mean over the three pre-election blocks. Joint tests of equality among those three blocks give *p* = .653 in Trump-majority counties and *p* = .519 elsewhere.
+- **Right panel, continuous county vote share.** The pooled model includes block interactions with WPME, county Trump vote share, and their product. Combine the WPME-by-block term and the WPME-by-vote-share-by-block term to obtain the fitted WPME–ME gap at 25%, 50%, and 75%. Subtract the unweighted average gap over the three pre-election blocks at that same vote share. The joint test evaluates equality of the vote-share interaction coefficients over the pre-election blocks (*p* = .795). Slide 13 displays the same fitted series with shaded intervals.
+- **Display and inference.** The y-axis shows changes in the rating gap in stars, using the scale from slide 12. Positive values indicate a shift toward WPME relative to that series' pre-election average. Use the full county-clustered covariance matrix to compute pointwise 95% error bars. Plot each estimate at its block midpoint with a small horizontal offset to distinguish the bars. The arrow on slide 16 marks the interval at 75% vote share whose upper bound reaches +0.450 stars in the first post-election block.
 
-```text
-Mean starsᵢᵦ = restaurant FEᵢ + block FEᵦ + η ln(reviewsᵢᵦ)
-              + Σᵦ [aᵦ WPMEᵢ + bᵦ VoteShare₁₀,county + θᵦ WPMEᵢ × VoteShare₁₀,county] × 1(block = b)
-              + errorᵢᵦ
-```
+The joint tests detect no clear pre-election changes, and the intervals still allow meaningful pre-trends. The archival pattern motivates an experiment that varies the category label while holding the restaurant offering fixed.
 
-The sum omits the reference block. Plot each `θᵦ` at its block midpoint with a pointwise 95% county-clustered interval. The diamond marks the omitted block at zero. Joint tests evaluate whether the pre-event interaction coefficients are zero. Summarize the post-event coefficients with a linear contrast weighted by calendar days per block. The election post-event average is +0.050 (*p* = .186), and the ban post-event average is −0.007 (*p* = .880). Joint pre-trend tests yield *p* = .898 and .635, respectively. These tests allow meaningful pre-event departures given the precision of the estimates.
+### Pre-event dish-screen sensitivity — appendix slide 20
 
-#### December 8 deck update — slides 13, 16 and 20
+Require at least one qualifying review mention before the event shown, using the same five-dish rule for ME and WPME. Fit separate election and ban models in 14-day blocks, shortening blocks at the window edges where needed.
 
-- **Slide 16 cohort and calendar.** Use 62,164 ratings from the same 1,741 restaurants across 336 counties. Trump vote share comes from the same 2016 county returns. Fit three pre-election blocks, two election-to-ban blocks, and one post-ban block. Plot estimates at block midpoints. The blocks have 38, 42, 42, 42, 38 and 42 days. Dotted lines mark November 8, 2016 and January 27, 2017. Each observed restaurant-by-block cell has its own mean and log rating count.
-- **Slide 16 left panel.** In Trump-majority counties (strictly over 50%) and all other counties, regress restaurant-block mean ratings on positioning-by-block interactions, log block rating count, restaurant fixed effects and block fixed effects. Give each restaurant total weight one over its observed blocks. Plot each fitted WPME–ME gap after subtracting the average fitted gap across the three pre-election blocks within that county group. Joint tests of equality across the pre-election blocks yield *p* = .653 in Trump-majority counties and *p* = .519 elsewhere.
-- **Slide 16 right panel.** The pooled model includes the block-specific WPME and Trump-share terms and their interaction. Evaluate the WPME–ME gap at 25%, 50% and 75% county Trump vote share, subtracting the average pre-election gap at the same vote share. Use the full estimated county-clustered covariance matrix for each linear contrast and two-sided pointwise 95% confidence bars. The joint pre-trends test evaluates the pre-election vote-share interactions (*p* = .795). Both slide 16 panels use slide 12's displayed star scale. The arrow marks the single upper bound extending beyond it (+0.450 stars at 75% for November 8–December 19). Plot positions are slightly offset horizontally within each block to distinguish the bars.
-- **Slide 20.** Keep the two 14-day event models and pre-event food screens described above, using a separate reference block for each event. Plot the fitted WPME–ME gap change at 25%, 50% and 75% county Trump vote share by combining the WPME-by-block and WPME-by-vote-share-by-block terms. Use the full county-clustered covariance matrix. The diamonds mark the last 14 days before each event. Error bars share a wider star scale across the two appendix panels. The displayed *p* values, .911 and .409, are the joint tests on the pre-event vote-share interactions.
+| Panel | Analysis window | Reference block | ME / WPME | Counties | Joint pre-trends *p* |
+|---|---|---|---:|---:|---:|
+| Election | Jul 9, 2016–Jan 26, 2017 | Oct 25–Nov 7, 2016 | 245 / 352 | 208 | .911 |
+| Travel ban | Nov 8, 2016–Mar 9, 2017 | Jan 13–26, 2017 | 275 / 416 | 222 | .409 |
+
+- **Model.** Regress restaurant-block mean stars on restaurant and block fixed effects, log block review count, and block interactions with WPME, county Trump vote share, and their product. Each restaurant receives total weight one across its observed blocks. Omit the final pre-event block from the interactions.
+- **Display and inference.** Combine the WPME-by-block term and the WPME-by-vote-share-by-block term at 25%, 50%, and 75% vote share. Each fitted value is the change in the WPME–ME rating gap relative to the final 14 pre-event days. The diamond marks that reference at zero. Error bars use the full county-clustered covariance matrix and show pointwise 95% intervals. The appendix panels share a wider star scale to display the full intervals. The joint tests evaluate the pre-event vote-share interactions.
+
+### Earlier diagnostic figures
+
+- **Observed weekly ratings.** Start with the same 1,741 restaurants. Within the three segments divided by the election and ban, form seven-day bins and plot them at their midpoints. Average within restaurant and bin, then across restaurants with a rating in that bin. Plot ME and WPME separately. The contributing restaurants can vary by week.
+- **Any-review-year 14-day event models.** Under the same two event windows and reference blocks, the earlier diagnostic plotted the block-specific WPME-by-vote-share interaction in stars per 10 percentage points. Joint pre-trends tests give *p* = .898 for the election and *p* = .635 for the ban. The calendar-day-weighted post-event average interaction is +0.050 (*p* = .186) for the election and −0.007 (*p* = .880) for the ban.
 
 ### Appendix figures and sensitivity checks
 
-- **Pre-event dish screen.** Re-estimate the same event-study models after requiring a qualifying dish match before the event, identically for ME and WPME. The election check retains 245 ME and 352 WPME across 208 counties (joint pre-trends *p* = .911). The ban check retains 275 ME and 416 WPME across 222 counties (*p* = .409). Report as sensitivity to the timing of cuisine evidence.
 - **Dish algorithm.** Include the full five regex patterns, accepted spelling families, and the mutabbal context rule in a reproducibility appendix. Report matches by dish with overlapping counts. In the final ratings cohort, baba ghanoush appears for 598 ME and 1,067 WPME restaurants, kashk-e bademjan for 72 and 10, mutabbal for 11 and 21, mirza ghasemi for 30 and 2, and borani bademjan for 4 and 0.
 - **Palestinian and Iraqi cues.** The speaker notes ask whether explicit cuisine mentions could broaden the sample. In a subsequent check, applying this rule symmetrically added 22 ME and 22 WPME restaurants. The ratings interaction was +0.026 (*p* = .096), compared with +0.028 (*p* = .086) under the five-dish rule. Keep the five-dish definition primary. The expanded model uses the same outcome windows, weighting, and inference.
 

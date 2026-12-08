@@ -1,8 +1,8 @@
 # Hiding Their True Colors · December 8, 2026
 
-This snapshot contains the analysis behind the coauthor deck and the December 7 methods PDF. The December 8 update uses capped confidence intervals on slides 16 and 20. The main ratings estimate is **+0.0277 stars per 10 percentage points of county Trump vote share** (*p* = .086, 95% CI [−0.0039, +0.0593]) for the change in the WPME–ME gap. The sample includes **662 ME and 1,079 WPME restaurants**, **336 counties**, and **62,164 ratings**.
+This snapshot contains the analysis behind the coauthor deck and the December 8 methods PDF. Slides 16 and 20 use capped confidence bars. The main ratings estimate is **+0.0277 stars per 10 percentage points of county Trump vote share** (*p* = .086, 95% CI [−0.0039, +0.0593]) for the change in the WPME–ME gap. The sample includes **662 ME and 1,079 WPME restaurants**, **336 counties**, and **62,164 ratings**.
 
-- [Methods PDF shared with coauthors](methods/methods-outline_2026-12-07.pdf)
+- [Updated December 8 methods PDF with the slide 16 and 20 graphs](methods/methods-outline_2026-12-08.pdf)
 - [Methods outline with slide crosswalk](methods/methods-outline.md)
 - [Raw data sources and exact shared Dropbox paths](DATA_SOURCES.md)
 - [Current coauthor deck](page://page_2426fecb07d08191b52960bfe35e37f3)
@@ -52,4 +52,4 @@ The Palestinian/Iraqi robustness first scans candidate wording and then applies 
 
 ## Methods PDF and December 8 figures
 
-The December 7 PDF describes the separate election and ban event studies using 14-day blocks and plots the vote-share interaction on its own. The December 8 outline records the additions in the current deck. Slide 16 uses the final rating cohort across six roughly six-week blocks. Zero is each fitted series' average across the three pre-election blocks. Slide 20 keeps the separate event windows and pre-event dish screens and shows the fitted gap changes at 25%, 50%, and 75%, each relative to the last 14 days before the indicated event. The original joint interaction tests and the new fitted profiles are both archived.
+The December 8 methods PDF describes the six-block model on slide 16 and the two pre-event dish-screen checks on slide 20. It includes both sets of graphs. Slide 16 uses the final ratings cohort and sets zero at each fitted series' average across the three pre-election blocks. Slide 20 uses event-specific 14-day blocks and shows the fitted gap changes at 25%, 50%, and 75%, each relative to the last 14 days before that event. The original joint interaction tests and the new fitted profiles are both archived. The [December 7 PDF](methods/methods-outline_2026-12-07.pdf) records the earlier diagnostic figures.
