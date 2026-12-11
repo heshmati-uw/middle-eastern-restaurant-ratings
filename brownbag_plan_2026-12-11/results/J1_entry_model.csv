@@ -1,0 +1,5 @@
+note,term,estimate,se,low,high,p,n,counties
+"Linear probability that an entrant is WPME rather than ME. Entry = first review. Labels from 2021 snapshot, Nov 23 definitions.","Intercept (pre, 40%)",0.4925472499114343,0.02520820464473166,0.44293927608718753,0.542155223735681,2.3261873342861104e-55,1081,300
+"Linear probability that an entrant is WPME rather than ME. Entry = first review. Labels from 2021 snapshot, Nov 23 definitions.",Post-election entrant,-0.0023624675243350025,0.03020613417118264,-0.061806015147584034,0.057081080098914036,0.9377121160575049,1081,300
+"Linear probability that an entrant is WPME rather than ME. Entry = first review. Labels from 2021 snapshot, Nov 23 definitions.",Trump10,0.040779895307609115,0.017490125821718938,0.006360557787356627,0.0751992328278616,0.020386182128415854,1081,300
+"Linear probability that an entrant is WPME rather than ME. Entry = first review. Labels from 2021 snapshot, Nov 23 definitions.",Post x Trump10,-0.01256867104328551,0.018036941655407004,-0.048064103666167625,0.022926761579596604,0.48645096521512465,1081,300
