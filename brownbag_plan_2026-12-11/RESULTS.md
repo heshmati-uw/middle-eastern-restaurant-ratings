@@ -126,6 +126,31 @@ Review-level items. I1, the return to authenticity language within restaurants, 
 
 Caveats. Names, categories, offerings and the closed flag come from the 2021 snapshot. The G1 name dictionary has not been hand-checked. The halal flag combines the Offerings field and a halal category and covers about two thirds of the sample. Files are in `results/raw/`, with counts in `B1_counts.csv`, `B3_counts.csv` and `G_counts.csv`.
 
+## D1, D2 and D5. Reviewer histories (added December 11)
+
+A second pass through the raw review archives kept every review, at any business and in any year, by the 83,267 reviewers who rated a sample restaurant in the two windows (5.58 million reviews after removing duplicates). `code/raw/business_counties.py` places 4.94 million Google listings in counties from the 2021 metadata coordinates, and `code/raw/reviewer_runs.py` runs the items below. A reviewer's home county is the most common county among their other located reviews, excluding the focal restaurant, when there are at least three such reviews and the most common county is not tied. This identifies a home county for 51,644 of the 62,164 window reviews at ME and WPME restaurants (83 percent). About 59 percent of those reviews come from local reviewers, a share that is similar across groups and periods and a little lower in counties where Trump won (`D2_descriptives.csv`).
+
+Review-level models use restaurant-by-period fixed effects and county-clustered errors, so they compare reviewers of the same restaurant in the same window. The key term is the reviewer trait x Post x WPME x Trump10 interaction, which asks whether the December 8 pattern differs between kinds of reviewers. The restaurant-level rows rerun the December 8 model on the ratings of one kind of reviewer at a time, requiring at least one such rating in each window.
+
+| Item | Specification | Estimate | p | N |
+|---|---|---|---|---|
+| D1 | Local reviewer x Post x WPME x Trump10 | -0.029 | .36 | 51,644 reviews |
+| D1 | December 8 model, local reviewers only | +0.005 | .82 | 1,650 |
+| D1 | December 8 model, nonlocal reviewers only | +0.008 | .78 | 1,490 |
+| D1 | December 8 model, reviewers with a known home county | +0.009 | .61 | 1,727 |
+| D1 | December 8 model, reviewers with no known home county | +0.139 | .003 | 1,336 |
+| D1 | No known home county x Post x WPME x Trump10 | +0.076 | .042 | 62,164 reviews |
+| D2 | Pre-period share of reviews at candidate ME or Mediterranean listings x Post x WPME x Trump10 | -0.051 | .79 | 29,002 reviews |
+| D2 | Pre-period number of restaurant categories reviewed x Post x WPME x Trump10 | +0.0067 | .012 | 29,002 reviews |
+| D2 | First-time reviewer x Post x WPME x Trump10 | +0.015 | .62 | 62,164 reviews |
+| D2 | Change in the share of first-time reviewers, December 8 model | +0.006 | .51 | 1,741 |
+
+Reading. Local and nonlocal reviewers show the same pattern, and in both the December 8 interaction is close to zero. The relative change for WPME restaurants in higher-Trump counties is concentrated among reviewers whose home county cannot be identified. These are low-activity accounts (median two reviews in the whole archive, about a third with only the focal review), and they give one-star ratings about three times as often as reviewers with a known home (9 to 10 percent versus 3 percent, `D1_unknown_home_profile.csv`). In the review-level model this shows up as a lower pre-election rating from these accounts at WPME restaurants in higher-Trump counties (-0.065, p = .035) that disappears after the election (+0.076, p = .042). Among reviewers with a pre-period history, those who had reviewed a broader range of restaurant categories show a larger relative gain (one SD, about six categories, corresponds to about +0.04 per ten points of Trump share), while a prior taste for ME and Mediterranean food does not moderate the pattern. First-time reviewers rose from about 47 to 58 percent of window reviews in every group, with no difference by group or Trump share. Across the five reviewer-trait terms above, none survives a Holm adjustment (smallest adjusted p = .058).
+
+D5 distance part. Among one-star reviews whose author has a known home county, 43 to 61 percent come from nonlocal reviewers in each group, period and county type, with no consistent change after the election (`D5_one_star_distance.csv`). Cells in counties where Trump won hold 56 to 94 one-star reviews, of which about half to two thirds have a known home county, so these shares are imprecise.
+
+Caveats. Locations come from the 2021 metadata, so a reviewer's home county reflects where they reviewed over all years, not where they lived in 2016. Reviews at businesses missing from the metadata (about 0.3 percent) are left out of the home county count. The low-activity finding rests on a small share of reviews (17 percent) and a p-value near .04 in a set of exploratory tests, so it describes where the association sits in this sample rather than a mechanism. Files are in `results/raw/` (`D1_*`, `D2_*`, `D5_one_star_distance.csv`).
+
 ## F1. What the category field records (desk check)
 
 The UCSD dataset page describes the data as Google Maps reviews and business metadata up to September 2021 in the United States and describes `category` only as the "category of the business". It does not say when the metadata was collected or whether the first listed category is the owner's primary category. Google's help page on local listings says listing information comes from crawled web content, licensed third-party data, users and business owners who claim their listing, and Google's own interactions with the place. The field therefore cannot be documented as producer-selected from public sources alone. F2 (an earlier snapshot) and F3 (a hand audit) remain the way to validate it.
@@ -141,9 +166,8 @@ These items need the raw Google files in the shared Dropbox (local) or data we d
 |---|---|
 | A2 Italian or pizza benchmark (American is done above) | Local |
 | C3 ordered logit (C2 run for each star level instead) | Optional |
-| D1, D2 and the distance part of D5, which need each reviewer's reviews at all businesses | Local, second extract |
 | D4 hand coding of hostile and supportive language | Coding protocol |
-| E4 precinct Trump share | Local |
+| E4 precinct Trump share (the Dropbox precinct files hold vote counts but no precinct boundaries) | New, precinct boundaries |
 | G1 hand check of the name dictionary | Hand check |
 | E1 hate crimes, E3 Muslim population, K6 population change | New |
 | F2 earlier snapshot, F3 hand audit, J3 label changes | New |

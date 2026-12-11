@@ -29,6 +29,7 @@ valid, earliest = classify(first, first_text, strict_other=True, me_requires_pre
                            wpme_requires_pre_ban=False, exclude_zaalouk=True)
 census = pd.read_csv(work / "code/positioning_restart/metadata_food_businesses.csv", low_memory=False)
 ids = sorted(set(TARGETS.read_text(encoding="ascii").split()))
+census.set_index("gmap_id").primary_category.to_pickle(out / "food_primary_category.pkl")  # used by reviewer_runs.py (D2 breadth)
 rest = census.set_index("gmap_id").loc[ids, ["name", "primary_category", "all_categories", "latitude", "longitude"]]
 rest["med_first"] = rest.primary_category.str.casefold().eq("mediterranean restaurant")
 rest["group"] = valid.group.reindex(rest.index)
