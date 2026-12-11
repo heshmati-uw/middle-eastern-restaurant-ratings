@@ -1,0 +1,21 @@
+grp,name_me,name_med,restaurants,item,second_me,alcohol,halal,ban_label
+ME,0.0,0.0,447,G1 name,,,,
+ME,0.0,1.0,37,G1 name,,,,
+ME,1.0,0.0,178,G1 name,,,,
+WPME,0.0,0.0,611,G1 name,,,,
+WPME,0.0,1.0,390,G1 name,,,,
+WPME,1.0,0.0,78,G1 name,,,,
+ME,,,455,G2 secondary category,0.0,,,
+ME,,,207,G2 secondary category,1.0,,,
+WPME,,,619,G2 secondary category,0.0,,,
+WPME,,,460,G2 secondary category,1.0,,,
+ME,,,499,G3 alcohol,,0.0,,
+ME,,,163,G3 alcohol,,1.0,,
+WPME,,,801,G3 alcohol,,0.0,,
+WPME,,,278,G3 alcohol,,1.0,,
+ME,,,214,G3 halal,,,0.0,
+ME,,,448,G3 halal,,,1.0,
+WPME,,,365,G3 halal,,,0.0,
+WPME,,,714,G3 halal,,,1.0,
+ME,,,539,G4 ban label,,,,0.0
+ME,,,123,G4 ban label,,,,1.0

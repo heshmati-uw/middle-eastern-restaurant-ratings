@@ -9,3 +9,9 @@ No review text, reviewer IDs or business names are read or written here.
 ## A2 American benchmark (added December 11)
 
 `python3 -I code/build_american_pairs.py PATH` builds `results/A2_american_pairs.csv` from the November 23 review extract (`reviews_exact`, one gzipped CSV per state with restaurant, time and stars). The extract is not in the repo and the output carries no restaurant IDs. Then `python3 -I code/a2_benchmark.py` runs A2 and A5.
+
+## Raw-file items (added December 11)
+
+1. Rebuild the December 8 inputs in a scratch copy of `../updated_analysis_2026-12-08` with the commands in its README (census, roster and county linkage, both review scans, `prepare_122_day_figures_2026_12_04.py`). This needs pyshp, shapely and ripgrep. The review archives can first be filtered to the 7,854 eligible listing IDs, keeping whole lines and all years, because the scans read only those IDs.
+2. `python3 -I code/raw/build_private_tables.py DEC08_WORK META_DIR REVIEW_DIR PRIVATE_DIR` writes the private restaurant and review tables and the cohort ID list outside the repo.
+3. `python3 -I code/raw/raw_runs.py PRIVATE_DIR` runs the items and writes aggregate CSVs to `results/raw/`.

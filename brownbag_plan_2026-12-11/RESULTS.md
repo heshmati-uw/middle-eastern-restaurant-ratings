@@ -95,6 +95,37 @@ A5. In counties above 50 percent Trump, American restaurants gained +0.092 (p < 
 
 Caveats. The American group comes from the November 23 sample, whose filters differ from the December 8 ME sample (no dish requirement applies, and the November 23 de-duplication used reviewer IDs, which the extract does not carry, so ratings are de-duplicated on restaurant, time and stars as in December 8). Italian and pizza restaurants are not in the November 23 sample and were not run. Files `results/A2_american_benchmark.csv`, `results/A2_sample_by_group.csv`, `results/A5_red_counties_vs_american.csv`, and the restaurant-level input without IDs `results/A2_american_pairs.csv`.
 
+## Raw-file items (added December 11)
+
+The December 8 sample was rebuilt from the raw Google files in a scratch copy of `../updated_analysis_2026-12-08`, following its README. The restaurant census (622,667), the 7,854 eligible listings, the group counts (662 ME, 1,079 WPME, 1,238 Other MED) and all four model input files match the archived versions exactly. `code/raw/build_private_tables.py` then writes private restaurant and review tables outside the repo, and `code/raw/raw_runs.py` runs the items below from them and first checks that it reproduces the December 8 estimate (+0.0277, p = .086). Outputs are in `results/raw/` and hold no business IDs, names, reviewer IDs or review text. Unless noted, each row reports the WPME x Trump10 term of the December 8 model.
+
+| Item | Specification | Estimate | p | N |
+|---|---|---|---|---|
+| B1 | All eligible listings, Mediterranean-first versus ME-first, no dish rule | +0.026 | .019 | 3,449 |
+| B1 | Same, among listings with no dish mention | +0.023 | .21 | 1,708 |
+| B3 | At least one rating before and after | +0.030 | .054 | 2,137 |
+| B3 | Full-rule sample weighted by 1/P(meeting the rule) | +0.046 | .058 | 1,741 |
+| C2 | Change in share of one-star ratings | -0.005 | .12 | 1,741 |
+| C2 | Change in share of five-star ratings | +0.010 | .22 | 1,741 |
+| C2 | Change in within-restaurant SD | -0.006 | .69 | 1,741 |
+| G1 | WPME with a Middle Eastern name (78), extra slope relative to other WPME | -0.059 | .13 | 1,741 |
+| G2 | WPME with a Middle Eastern secondary category (460), extra slope | -0.006 | .80 | 1,741 |
+| G3 | Alcohol flag x WPME x Trump10 | -0.058 | .11 | 1,741 |
+| G3 | Halal flag x WPME x Trump10 | +0.002 | .95 | 1,741 |
+| G4 | Within ME, travel-ban label (123) x Trump10 | +0.010 | .77 | 662 |
+| J4 | Change in share of reviews with an owner reply | +0.008 | .005 | 1,741 |
+| K1 | Placebo windows around November 8, 2015 | -0.053 | .25 | 694 |
+| K1 | Placebo windows around November 8, 2017 | +0.012 | .35 | 2,221 |
+| K3 | With WPME x log population and WPME x log count of ME and Mediterranean listings | +0.009 | .66 | 1,741 |
+
+Reading. The sign and size of the main interaction hold without the dish rule (B1) and under a looser coverage rule (B3), and weighting for selection into the full rule makes it larger but less precise. The dish moderator in B1 does not distinguish the two subsamples (Dish x MedFirst x Trump10 +0.004, p = .88), so the dish rule mainly removes listings rather than changing the estimate. Nothing in the rating distribution (C2, and each star share in `C2_C3_distribution.csv`) shows the two-tailed movement that polarization would predict. Among the positioning signals (G1 to G4), no moderator is distinguishable from zero. The WPME restaurants with Middle Eastern names and those listing alcohol lean toward the ME pattern, but these cells are small. Adding market size and the county count of competing listings (K3) cuts the interaction to a third of its size. In this sample, Trump share is correlated with smaller markets with fewer Mediterranean-family competitors, so K3 and the E5 county controls point in the same direction.
+
+The placebo dates give a mixed picture. In 2015 the sample is small and the estimate is noisy. In 2017 and 2018 it is close to zero. Across 86 placebo dates every two weeks from 2014 to 2019 whose windows do not overlap the event windows (K2), 20 percent of estimates are at least as large in absolute value as +0.0277. Among the 55 dates with at least 1,000 restaurants, mostly from 2017 on, 2 percent are. Because samples grow over time, the second comparison uses placebos with more precision than the actual estimate, and the first uses placebos with less, so neither is a clean permutation test.
+
+Review-level items. I1, the return to authenticity language within restaurants, is positive in all three groups (about +0.23 to +0.26 stars per unit of the score) and does not change after the election or with Trump share in any group. D3 shows that reviews naming a distinctive dish are 1 to 6 percent of reviews in each cell, with mean ratings within a few tenths of a star of other reviews in the same cell. D4 finds identity or political terms in about 0.2 percent of text reviews in every group and period, too few for the planned coding to support group-by-period comparisons. D5 (one-star reviews with no text) moves by a few points in small cells with no consistent pattern. J2 finds no difference in exit by group or Trump share, whether exit is measured as no review in the year before March 2020 or as a permanently closed listing in 2021. J4 finds a small rise in owner replies at WPME restaurants in higher-Trump counties, but reply dates are not recorded, so replies may have been written years later.
+
+Caveats. Names, categories, offerings and the closed flag come from the 2021 snapshot. The G1 name dictionary has not been hand-checked. The halal flag combines the Offerings field and a halal category and covers about two thirds of the sample. Files are in `results/raw/`, with counts in `B1_counts.csv`, `B3_counts.csv` and `G_counts.csv`.
+
 ## F1. What the category field records (desk check)
 
 The UCSD dataset page describes the data as Google Maps reviews and business metadata up to September 2021 in the United States and describes `category` only as the "category of the business". It does not say when the metadata was collected or whether the first listed category is the owner's primary category. Google's help page on local listings says listing information comes from crawled web content, licensed third-party data, users and business owners who claim their listing, and Google's own interactions with the place. The field therefore cannot be documented as producer-selected from public sources alone. F2 (an earlier snapshot) and F3 (a hand audit) remain the way to validate it.
@@ -109,14 +140,11 @@ These items need the raw Google files in the shared Dropbox (local) or data we d
 | Item | Needs |
 |---|---|
 | A2 Italian or pizza benchmark (American is done above) | Local |
-| B1 no dish requirement, B3 looser coverage | Local |
-| C2 one-star and five-star shares, C3 full distribution | Local |
-| D1 to D5 reviewer and review-content analyses | Local |
+| C3 ordered logit (C2 run for each star level instead) | Optional |
+| D1, D2 and the distance part of D5, which need each reviewer's reviews at all businesses | Local, second extract |
+| D4 hand coding of hostile and supportive language | Coding protocol |
 | E4 precinct Trump share | Local |
-| G1 to G4 names, secondary categories, alcohol and halal, ban countries | Local |
-| I1 review-level returns to authenticity | Local |
-| J2 exit, J4 owner responses | Local |
-| K1 calendar placebo, K2 date permutation, K3 restaurant counts | Local |
+| G1 hand check of the name dictionary | Hand check |
 | E1 hate crimes, E3 Muslim population, K6 population change | New |
 | F2 earlier snapshot, F3 hand audit, J3 label changes | New |
 | H race versus religion pilot items | New |
