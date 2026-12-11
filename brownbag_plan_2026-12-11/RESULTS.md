@@ -72,6 +72,29 @@ The change in the restaurant-level authenticity score does not vary with Trump s
 
 Using the November 23 definitions (ME national label versus WPME) and first review date as the entry date, 47 percent of the 1,081 entrants between July 2015 and June 2018 are WPME. The WPME share does not change after the election (-0.002, p = .94), and the post-election change does not vary with Trump share (-0.013, p = .49). WPME is more common among entrants in higher-Trump counties throughout (+0.041 per 10 points, p = .020). Labels come from the 2021 snapshot, so restaurants that closed before 2021 are missing and a later relabel would look like an entry-time choice. Files `results/J1_entry_model.csv`, `results/J1_entry_by_quarter.csv`.
 
+## A2 and A5. American restaurants as an outside benchmark (added December 11)
+
+American-first restaurants from the November 23 sample are built with the December 8 windows, coverage rule and de-duplication (`code/build_american_pairs.py`, run on the November 23 review extract, which stays outside the repo). 18,696 American restaurants in 2,050 counties meet the rule and have a Trump share. They enter the A1 model as a fourth group (`code/a2_benchmark.py`). The table uses all counties. Keeping only the 441 counties of the December 8 sample changes the estimates by less than .005.
+
+| Term | Estimate | SE | p |
+|---|---|---|---|
+| American fitted change at 35% Trump | +0.061 | .006 | < .001 |
+| American slope per 10 pts | +0.006 | .003 | .016 |
+| ME slope minus American slope | -0.011 | .013 | .39 |
+| WPME slope minus American slope | +0.017 | .012 | .15 |
+| MED slope minus American slope | +0.008 | .010 | .45 |
+| ME minus American at 20% Trump | -0.007 | .019 | .72 |
+| WPME minus American at 20% Trump | -0.065 | .023 | .005 |
+| MED minus American at 20% Trump | -0.032 | .023 | .17 |
+| ME minus American at 65% Trump | -0.057 | .051 | .26 |
+| WPME minus American at 65% Trump | +0.010 | .038 | .80 |
+
+Reading. American ratings rose by about .05 stars across the two windows and rose slightly more in higher-Trump counties. Against this benchmark ME tracks American restaurants in low-Trump counties and falls below them as Trump share rises, though no single ME contrast is distinguishable from zero. WPME sits below American restaurants in low-Trump counties (-0.065, p = .005) and reaches them by about 50 percent Trump. The within-family WPME-ME gap at low Trump share is therefore associated with WPME doing worse than the benchmark there, not with ME doing better. None of the three slopes differs from the American slope at conventional levels, so the A2 evidence for a Trump-share gradient specific to Middle Eastern restaurants is weak in this sample.
+
+A5. In counties above 50 percent Trump, American restaurants gained +0.092 (p < .001). ME (+0.017), WPME (+0.034) and MED (+0.031) gained less, by -0.075 (p = .26), -0.058 (p = .20) and -0.061 (p = .09). All three Mediterranean-family groups lag the benchmark by similar amounts there, which fits a pattern shared across the family more than one specific to the explicit ME label.
+
+Caveats. The American group comes from the November 23 sample, whose filters differ from the December 8 ME sample (no dish requirement applies, and the November 23 de-duplication used reviewer IDs, which the extract does not carry, so ratings are de-duplicated on restaurant, time and stars as in December 8). Italian and pizza restaurants are not in the November 23 sample and were not run. Files `results/A2_american_benchmark.csv`, `results/A2_sample_by_group.csv`, `results/A5_red_counties_vs_american.csv`, and the restaurant-level input without IDs `results/A2_american_pairs.csv`.
+
 ## F1. What the category field records (desk check)
 
 The UCSD dataset page describes the data as Google Maps reviews and business metadata up to September 2021 in the United States and describes `category` only as the "category of the business". It does not say when the metadata was collected or whether the first listed category is the owner's primary category. Google's help page on local listings says listing information comes from crawled web content, licensed third-party data, users and business owners who claim their listing, and Google's own interactions with the place. The field therefore cannot be documented as producer-selected from public sources alone. F2 (an earlier snapshot) and F3 (a hand audit) remain the way to validate it.
@@ -85,7 +108,7 @@ These items need the raw Google files in the shared Dropbox (local) or data we d
 
 | Item | Needs |
 |---|---|
-| A2 outside benchmark (American, Italian or pizza) | Local |
+| A2 Italian or pizza benchmark (American is done above) | Local |
 | B1 no dish requirement, B3 looser coverage | Local |
 | C2 one-star and five-star shares, C3 full distribution | Local |
 | D1 to D5 reviewer and review-content analyses | Local |
@@ -98,4 +121,3 @@ These items need the raw Google files in the shared Dropbox (local) or data we d
 | F2 earlier snapshot, F3 hand audit, J3 label changes | New |
 | H race versus religion pilot items | New |
 
-A2 is the most useful next run, because the A1 and A3 patterns cannot be read in absolute terms without it.
