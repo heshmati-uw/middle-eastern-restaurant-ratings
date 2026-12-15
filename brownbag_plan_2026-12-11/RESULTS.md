@@ -70,7 +70,7 @@ The change in the restaurant-level authenticity score does not vary with Trump s
 
 ## J1. Entry by label
 
-Using the November 23 definitions (ME national label versus WPME) and first review date as the entry date, 47 percent of the 1,081 entrants between July 2015 and June 2018 are WPME. The WPME share does not change after the election (-0.002, p = .94), and the post-election change does not vary with Trump share (-0.013, p = .49). WPME is more common among entrants in higher-Trump counties throughout (+0.041 per 10 points, p = .020). Labels come from the 2021 snapshot, so restaurants that closed before 2021 are missing and a later relabel would look like an entry-time choice. Files `results/J1_entry_model.csv`, `results/J1_entry_by_quarter.csv`.
+Using the November 23 definitions (ME national label versus WPME) and first review date as the entry date, 48 percent of the 1,081 entrants between July 2015 and June 2018 are WPME. The WPME share does not change after the election (-0.002, p = .94), and the post-election change does not vary with Trump share (-0.013, p = .49). WPME is more common among entrants in higher-Trump counties throughout (+0.041 per 10 points, p = .020). Labels come from the 2021 snapshot, so restaurants that closed before 2021 are missing and a later relabel would look like an entry-time choice. Files `results/J1_entry_model.csv`, `results/J1_entry_by_quarter.csv`.
 
 ## A2 and A5. American restaurants as an outside benchmark (added December 11)
 
