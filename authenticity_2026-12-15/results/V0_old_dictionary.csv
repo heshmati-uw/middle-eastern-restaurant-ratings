@@ -1,0 +1,2 @@
+text_reviews,matched_reviews,matched_share,share_matched_only_generic,matched_on_original_in_translated,top1,top1_n,top2,top2_n,top3,top3_n,coded_matched,coded_matched_with_judgment,dev_sample_coded,dev_agreement,dev_kappa
+858388,264365,0.3079784433146782,0.7592533050895542,19182,delicious,121674,fresh,62806,awesome,36098,80,8,600,0.9883333333333333,0.9757825969128576
