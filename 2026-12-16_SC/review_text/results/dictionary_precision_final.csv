@@ -1,0 +1,14 @@
+topic,round,dictionary_version,n_checked,n_correct,note,precision
+me_dish,1,first,30,30,all name an ME dish; most hits are baba ghanoush (which the dictionary counts as distinctive),1.0
+med_dish,2,revised,30,30,,1.0
+no_dish,2,revised,30,30,no listed ME or Mediterranean dish in any of the 30; 4 named another food (prime rib; rice; crepes; sweets),1.0
+owner_staff,1,first,30,30,,1.0
+identity,1,first,30,30,includes regional labels (Middle Eastern; Arabic) as well as national ones,1.0
+religion,1,first,30,30,includes kosher,1.0
+alcohol,2,revised,30,29,one cocktail wrap (a food),0.97
+authenticity,1,first,30,29,one tastes like homemade; authenticity coding reuses authenticity_2026-12-15/code/measure.py,0.97
+politics,2,revised,30,27,wrong: trump as a verb; an immigration-services business; DC is more than politics. Of the 27: 12 political statements or complaints about political talk or displays; 8 descriptive mentions of immigrant owners or reviewers; 6 Trump jokes or comparisons; 1 election day,0.9
+discrimination,2,revised,30,29,one discrimination in portion sizes (not about people),0.97
+service,2,revised,30,30,,1.0
+price,2,revised,30,30,,1.0
+ambiance,2,revised,30,30,hookah counts as ambiance,1.0

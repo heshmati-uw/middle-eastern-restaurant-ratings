@@ -1,0 +1,503 @@
+term,estimate,se,p,N,spec,outcome,window,n_rest_ME,n_rest_MED
+MEgE,-0.007348,0.003425,0.031971,78258,"restaurant + month FE, cluster restaurant",me_dish,main,1559,3015
+MEgEZ,-0.0020336,0.0024323,0.40314,78258,"restaurant + month FE, cluster restaurant",me_dish,main,1559,3015
+MEgB,-0.0040015,0.0031074,0.19791,78258,"restaurant + month FE, cluster restaurant",me_dish,main,1559,3015
+MEgBZ,0.0010272,0.002141,0.63143,78258,"restaurant + month FE, cluster restaurant",me_dish,main,1559,3015
+EZ,0.00048999,0.0011899,0.68052,78258,"restaurant + month FE, cluster restaurant",me_dish,main,1559,3015
+BZ,-0.0021128,0.00095491,0.026979,78258,"restaurant + month FE, cluster restaurant",me_dish,main,1559,3015
+MEgE,-0.010816,0.0043003,0.012211,78258,"restaurant + county x period FE, cluster county",me_dish,main,1559,3015
+MEgEZ,-0.002251,0.0026473,0.39558,78258,"restaurant + county x period FE, cluster county",me_dish,main,1559,3015
+MEgB,-0.0073225,0.0034332,0.033429,78258,"restaurant + county x period FE, cluster county",me_dish,main,1559,3015
+MEgBZ,-0.00023297,0.0021948,0.91551,78258,"restaurant + county x period FE, cluster county",me_dish,main,1559,3015
+MEgE,-0.0067154,0.0034116,0.049082,78258,"restaurant + month FE + log review length, cluster restaurant",me_dish,main,1559,3015
+MEgEZ,-0.0020612,0.0024167,0.39375,78258,"restaurant + month FE + log review length, cluster restaurant",me_dish,main,1559,3015
+MEgB,-0.0043092,0.0030757,0.16127,78258,"restaurant + month FE + log review length, cluster restaurant",me_dish,main,1559,3015
+MEgBZ,0.00062275,0.0021175,0.7687,78258,"restaurant + month FE + log review length, cluster restaurant",me_dish,main,1559,3015
+EZ,0.00038244,0.0011758,0.745,78258,"restaurant + month FE + log review length, cluster restaurant",me_dish,main,1559,3015
+BZ,-0.0020014,0.00094959,0.035118,78258,"restaurant + month FE + log review length, cluster restaurant",me_dish,main,1559,3015
+lw,0.019251,0.0007642,3.0922e-131,78258,"restaurant + month FE + log review length, cluster restaurant",me_dish,main,1559,3015
+MEgE,-0.0054191,0.0096748,0.57542,78258,"restaurant + month FE, cluster restaurant",med_dish,main,1559,3015
+MEgEZ,-0.0022202,0.0064792,0.73187,78258,"restaurant + month FE, cluster restaurant",med_dish,main,1559,3015
+MEgB,-0.001623,0.0088941,0.85521,78258,"restaurant + month FE, cluster restaurant",med_dish,main,1559,3015
+MEgBZ,-0.0021528,0.0058131,0.71114,78258,"restaurant + month FE, cluster restaurant",med_dish,main,1559,3015
+EZ,0.0013551,0.003936,0.73065,78258,"restaurant + month FE, cluster restaurant",med_dish,main,1559,3015
+BZ,-0.0020875,0.0034628,0.54665,78258,"restaurant + month FE, cluster restaurant",med_dish,main,1559,3015
+MEgE,0.0036576,0.012474,0.76948,78258,"restaurant + county x period FE, cluster county",med_dish,main,1559,3015
+MEgEZ,0.0021262,0.0078422,0.78641,78258,"restaurant + county x period FE, cluster county",med_dish,main,1559,3015
+MEgB,-0.0011842,0.0096011,0.90188,78258,"restaurant + county x period FE, cluster county",med_dish,main,1559,3015
+MEgBZ,-0.0063552,0.0052883,0.23004,78258,"restaurant + county x period FE, cluster county",med_dish,main,1559,3015
+MEgE,-0.00085226,0.0089158,0.92385,78258,"restaurant + month FE + log review length, cluster restaurant",med_dish,main,1559,3015
+MEgEZ,-0.0024194,0.0060851,0.69095,78258,"restaurant + month FE + log review length, cluster restaurant",med_dish,main,1559,3015
+MEgB,-0.003844,0.008375,0.64627,78258,"restaurant + month FE + log review length, cluster restaurant",med_dish,main,1559,3015
+MEgBZ,-0.0050722,0.0055262,0.35876,78258,"restaurant + month FE + log review length, cluster restaurant",med_dish,main,1559,3015
+EZ,0.00057868,0.0037348,0.87687,78258,"restaurant + month FE + log review length, cluster restaurant",med_dish,main,1559,3015
+BZ,-0.0012834,0.0033912,0.70513,78258,"restaurant + month FE + log review length, cluster restaurant",med_dish,main,1559,3015
+lw,0.13897,0.0017913,0,78258,"restaurant + month FE + log review length, cluster restaurant",med_dish,main,1559,3015
+MEgE,0.0062221,0.0096344,0.51843,78258,"restaurant + month FE, cluster restaurant",no_dish,main,1559,3015
+MEgEZ,0.0038816,0.0064465,0.54712,78258,"restaurant + month FE, cluster restaurant",no_dish,main,1559,3015
+MEgB,0.0018428,0.0089325,0.83657,78258,"restaurant + month FE, cluster restaurant",no_dish,main,1559,3015
+MEgBZ,0.001304,0.0058375,0.82324,78258,"restaurant + month FE, cluster restaurant",no_dish,main,1559,3015
+EZ,-0.0011664,0.003913,0.76565,78258,"restaurant + month FE, cluster restaurant",no_dish,main,1559,3015
+BZ,0.0026272,0.0034657,0.44845,78258,"restaurant + month FE, cluster restaurant",no_dish,main,1559,3015
+MEgE,-0.0034067,0.012056,0.77762,78258,"restaurant + county x period FE, cluster county",no_dish,main,1559,3015
+MEgEZ,-0.0012001,0.0074432,0.87197,78258,"restaurant + county x period FE, cluster county",no_dish,main,1559,3015
+MEgB,-3.0634e-05,0.0096738,0.99747,78258,"restaurant + county x period FE, cluster county",no_dish,main,1559,3015
+MEgBZ,0.0047152,0.0054965,0.39139,78258,"restaurant + county x period FE, cluster county",no_dish,main,1559,3015
+MEgE,0.0015366,0.0088865,0.86272,78258,"restaurant + month FE + log review length, cluster restaurant",no_dish,main,1559,3015
+MEgEZ,0.004086,0.0060465,0.49923,78258,"restaurant + month FE + log review length, cluster restaurant",no_dish,main,1559,3015
+MEgB,0.0041214,0.0084395,0.62533,78258,"restaurant + month FE + log review length, cluster restaurant",no_dish,main,1559,3015
+MEgBZ,0.0042991,0.0055564,0.43914,78258,"restaurant + month FE + log review length, cluster restaurant",no_dish,main,1559,3015
+EZ,-0.00036988,0.0036949,0.92026,78258,"restaurant + month FE + log review length, cluster restaurant",no_dish,main,1559,3015
+BZ,0.0018022,0.0033833,0.59428,78258,"restaurant + month FE + log review length, cluster restaurant",no_dish,main,1559,3015
+lw,-0.14257,0.0017905,0,78258,"restaurant + month FE + log review length, cluster restaurant",no_dish,main,1559,3015
+MEgE,-0.0048322,0.0087531,0.58094,78258,"restaurant + month FE, cluster restaurant",owner_staff,main,1559,3015
+MEgEZ,-0.0033741,0.0059167,0.56852,78258,"restaurant + month FE, cluster restaurant",owner_staff,main,1559,3015
+MEgB,0.006634,0.0084149,0.43053,78258,"restaurant + month FE, cluster restaurant",owner_staff,main,1559,3015
+MEgBZ,0.0071569,0.0054328,0.18779,78258,"restaurant + month FE, cluster restaurant",owner_staff,main,1559,3015
+EZ,0.00065922,0.0034371,0.84791,78258,"restaurant + month FE, cluster restaurant",owner_staff,main,1559,3015
+BZ,-0.0035219,0.0031518,0.26387,78258,"restaurant + month FE, cluster restaurant",owner_staff,main,1559,3015
+MEgE,-0.0026857,0.010325,0.79489,78258,"restaurant + county x period FE, cluster county",owner_staff,main,1559,3015
+MEgEZ,-0.0036238,0.0075914,0.63332,78258,"restaurant + county x period FE, cluster county",owner_staff,main,1559,3015
+MEgB,-0.0023145,0.0079081,0.7699,78258,"restaurant + county x period FE, cluster county",owner_staff,main,1559,3015
+MEgBZ,-7.1786e-05,0.0050773,0.98873,78258,"restaurant + county x period FE, cluster county",owner_staff,main,1559,3015
+MEgE,-0.00080559,0.0080821,0.92061,78258,"restaurant + month FE + log review length, cluster restaurant",owner_staff,main,1559,3015
+MEgEZ,-0.0035498,0.0055074,0.51926,78258,"restaurant + month FE + log review length, cluster restaurant",owner_staff,main,1559,3015
+MEgB,0.0046758,0.0077693,0.54732,78258,"restaurant + month FE + log review length, cluster restaurant",owner_staff,main,1559,3015
+MEgBZ,0.0045829,0.005005,0.35989,78258,"restaurant + month FE + log review length, cluster restaurant",owner_staff,main,1559,3015
+EZ,-2.5332e-05,0.0032828,0.99384,78258,"restaurant + month FE + log review length, cluster restaurant",owner_staff,main,1559,3015
+BZ,-0.0028129,0.0029832,0.34578,78258,"restaurant + month FE + log review length, cluster restaurant",owner_staff,main,1559,3015
+lw,0.12253,0.0016069,0,78258,"restaurant + month FE + log review length, cluster restaurant",owner_staff,main,1559,3015
+MEgE,0.0023931,0.008017,0.76533,78258,"restaurant + month FE, cluster restaurant",identity,main,1559,3015
+MEgEZ,0.0037599,0.0053832,0.48493,78258,"restaurant + month FE, cluster restaurant",identity,main,1559,3015
+MEgB,-0.015155,0.0065273,0.020284,78258,"restaurant + month FE, cluster restaurant",identity,main,1559,3015
+MEgBZ,-0.0017134,0.0041041,0.67634,78258,"restaurant + month FE, cluster restaurant",identity,main,1559,3015
+EZ,0.001221,0.0020359,0.54872,78258,"restaurant + month FE, cluster restaurant",identity,main,1559,3015
+BZ,0.0015074,0.0017181,0.38034,78258,"restaurant + month FE, cluster restaurant",identity,main,1559,3015
+MEgE,-0.0019929,0.011087,0.85742,78258,"restaurant + county x period FE, cluster county",identity,main,1559,3015
+MEgEZ,0.00097444,0.0065235,0.88132,78258,"restaurant + county x period FE, cluster county",identity,main,1559,3015
+MEgB,-0.014513,0.0078144,0.063875,78258,"restaurant + county x period FE, cluster county",identity,main,1559,3015
+MEgBZ,-0.0021175,0.0042294,0.61683,78258,"restaurant + county x period FE, cluster county",identity,main,1559,3015
+MEgE,0.0039639,0.0078081,0.61172,78258,"restaurant + month FE + log review length, cluster restaurant",identity,main,1559,3015
+MEgEZ,0.0036914,0.0052832,0.48477,78258,"restaurant + month FE + log review length, cluster restaurant",identity,main,1559,3015
+MEgB,-0.015919,0.0065073,0.014467,78258,"restaurant + month FE + log review length, cluster restaurant",identity,main,1559,3015
+MEgBZ,-0.0027175,0.0040827,0.5057,78258,"restaurant + month FE + log review length, cluster restaurant",identity,main,1559,3015
+EZ,0.00095396,0.0020625,0.64372,78258,"restaurant + month FE + log review length, cluster restaurant",identity,main,1559,3015
+BZ,0.0017839,0.0017128,0.29769,78258,"restaurant + month FE + log review length, cluster restaurant",identity,main,1559,3015
+lw,0.047796,0.0013415,1.386e-245,78258,"restaurant + month FE + log review length, cluster restaurant",identity,main,1559,3015
+MEgE,0.0017561,0.0021604,0.41633,78258,"restaurant + month FE, cluster restaurant",religion,main,1559,3015
+MEgEZ,0.0019419,0.0013963,0.16438,78258,"restaurant + month FE, cluster restaurant",religion,main,1559,3015
+MEgB,0.0020232,0.0020103,0.31428,78258,"restaurant + month FE, cluster restaurant",religion,main,1559,3015
+MEgBZ,0.0013639,0.0011957,0.25409,78258,"restaurant + month FE, cluster restaurant",religion,main,1559,3015
+EZ,-0.001052,0.00077106,0.17252,78258,"restaurant + month FE, cluster restaurant",religion,main,1559,3015
+BZ,-0.00016126,0.0007375,0.82693,78258,"restaurant + month FE, cluster restaurant",religion,main,1559,3015
+MEgE,0.00059288,0.002382,0.80354,78258,"restaurant + county x period FE, cluster county",religion,main,1559,3015
+MEgEZ,0.001618,0.0016762,0.33489,78258,"restaurant + county x period FE, cluster county",religion,main,1559,3015
+MEgB,0.0011455,0.0023608,0.62772,78258,"restaurant + county x period FE, cluster county",religion,main,1559,3015
+MEgBZ,0.001003,0.0015026,0.50475,78258,"restaurant + county x period FE, cluster county",religion,main,1559,3015
+MEgE,0.0018864,0.0021559,0.38161,78258,"restaurant + month FE + log review length, cluster restaurant",religion,main,1559,3015
+MEgEZ,0.0019362,0.0013948,0.16516,78258,"restaurant + month FE + log review length, cluster restaurant",religion,main,1559,3015
+MEgB,0.0019598,0.0020077,0.32904,78258,"restaurant + month FE + log review length, cluster restaurant",religion,main,1559,3015
+MEgBZ,0.0012806,0.0011956,0.2842,78258,"restaurant + month FE + log review length, cluster restaurant",religion,main,1559,3015
+EZ,-0.0010741,0.00077046,0.16333,78258,"restaurant + month FE + log review length, cluster restaurant",religion,main,1559,3015
+BZ,-0.00013832,0.00073918,0.85157,78258,"restaurant + month FE + log review length, cluster restaurant",religion,main,1559,3015
+lw,0.0039647,0.0004621,1.2838e-17,78258,"restaurant + month FE + log review length, cluster restaurant",religion,main,1559,3015
+MEgE,-0.001092,0.0028611,0.70272,78258,"restaurant + month FE, cluster restaurant",alcohol,main,1559,3015
+MEgEZ,-0.0015757,0.0024033,0.51208,78258,"restaurant + month FE, cluster restaurant",alcohol,main,1559,3015
+MEgB,-0.0014323,0.0027516,0.6027,78258,"restaurant + month FE, cluster restaurant",alcohol,main,1559,3015
+MEgBZ,-0.00058414,0.0023298,0.80204,78258,"restaurant + month FE, cluster restaurant",alcohol,main,1559,3015
+EZ,0.0023405,0.0016371,0.15288,78258,"restaurant + month FE, cluster restaurant",alcohol,main,1559,3015
+BZ,-0.00093653,0.0016948,0.58057,78258,"restaurant + month FE, cluster restaurant",alcohol,main,1559,3015
+MEgE,-0.00029356,0.0031211,0.9251,78258,"restaurant + county x period FE, cluster county",alcohol,main,1559,3015
+MEgEZ,-0.0013535,0.0033521,0.68656,78258,"restaurant + county x period FE, cluster county",alcohol,main,1559,3015
+MEgB,-0.0016194,0.003171,0.6098,78258,"restaurant + county x period FE, cluster county",alcohol,main,1559,3015
+MEgBZ,-0.0011211,0.0024059,0.64142,78258,"restaurant + county x period FE, cluster county",alcohol,main,1559,3015
+MEgE,-0.00052516,0.0028303,0.85281,78258,"restaurant + month FE + log review length, cluster restaurant",alcohol,main,1559,3015
+MEgEZ,-0.0016005,0.0023881,0.50278,78258,"restaurant + month FE + log review length, cluster restaurant",alcohol,main,1559,3015
+MEgB,-0.001708,0.0027372,0.53266,78258,"restaurant + month FE + log review length, cluster restaurant",alcohol,main,1559,3015
+MEgBZ,-0.00094649,0.0023118,0.68226,78258,"restaurant + month FE + log review length, cluster restaurant",alcohol,main,1559,3015
+EZ,0.0022441,0.0016365,0.17035,78258,"restaurant + month FE + log review length, cluster restaurant",alcohol,main,1559,3015
+BZ,-0.00083671,0.0016801,0.61851,78258,"restaurant + month FE + log review length, cluster restaurant",alcohol,main,1559,3015
+lw,0.017249,0.00083667,2.2597e-90,78258,"restaurant + month FE + log review length, cluster restaurant",alcohol,main,1559,3015
+MEgE,0.0013091,0.0048717,0.78816,78258,"restaurant + month FE, cluster restaurant",authenticity,main,1559,3015
+MEgEZ,-0.0021917,0.0031327,0.48419,78258,"restaurant + month FE, cluster restaurant",authenticity,main,1559,3015
+MEgB,0.0032252,0.004291,0.45231,78258,"restaurant + month FE, cluster restaurant",authenticity,main,1559,3015
+MEgBZ,-0.0016525,0.0026854,0.53835,78258,"restaurant + month FE, cluster restaurant",authenticity,main,1559,3015
+EZ,9.7622e-05,0.0015701,0.95043,78258,"restaurant + month FE, cluster restaurant",authenticity,main,1559,3015
+BZ,-0.00054786,0.0013402,0.6827,78258,"restaurant + month FE, cluster restaurant",authenticity,main,1559,3015
+MEgE,0.0030652,0.0060326,0.61161,78258,"restaurant + county x period FE, cluster county",authenticity,main,1559,3015
+MEgEZ,-0.0026876,0.0032657,0.41092,78258,"restaurant + county x period FE, cluster county",authenticity,main,1559,3015
+MEgB,0.0024658,0.0046247,0.59415,78258,"restaurant + county x period FE, cluster county",authenticity,main,1559,3015
+MEgBZ,-0.0016143,0.0030735,0.59965,78258,"restaurant + county x period FE, cluster county",authenticity,main,1559,3015
+MEgE,0.0018602,0.0048631,0.7021,78258,"restaurant + month FE + log review length, cluster restaurant",authenticity,main,1559,3015
+MEgEZ,-0.0022158,0.0031248,0.4783,78258,"restaurant + month FE + log review length, cluster restaurant",authenticity,main,1559,3015
+MEgB,0.0029572,0.0042743,0.48906,78258,"restaurant + month FE + log review length, cluster restaurant",authenticity,main,1559,3015
+MEgBZ,-0.0020048,0.0026783,0.45418,78258,"restaurant + month FE + log review length, cluster restaurant",authenticity,main,1559,3015
+EZ,3.9323e-06,0.0015609,0.99799,78258,"restaurant + month FE + log review length, cluster restaurant",authenticity,main,1559,3015
+BZ,-0.00045083,0.0013321,0.73505,78258,"restaurant + month FE + log review length, cluster restaurant",authenticity,main,1559,3015
+lw,0.016769,0.0008104,5.2818e-91,78258,"restaurant + month FE + log review length, cluster restaurant",authenticity,main,1559,3015
+MEgE,-0.00024074,0.00024354,0.32294,78258,"restaurant + month FE, cluster restaurant",politics,main,1559,3015
+MEgEZ,-0.00031453,0.00033144,0.34268,78258,"restaurant + month FE, cluster restaurant",politics,main,1559,3015
+MEgB,0.00039857,0.00038131,0.29596,78258,"restaurant + month FE, cluster restaurant",politics,main,1559,3015
+MEgBZ,0.0002549,0.00024352,0.29529,78258,"restaurant + month FE, cluster restaurant",politics,main,1559,3015
+EZ,-4.6206e-05,0.00019848,0.81593,78258,"restaurant + month FE, cluster restaurant",politics,main,1559,3015
+BZ,-2.0217e-05,3.9121e-05,0.60534,78258,"restaurant + month FE, cluster restaurant",politics,main,1559,3015
+MEgE,-0.00085452,0.00054529,0.11773,78258,"restaurant + county x period FE, cluster county",politics,main,1559,3015
+MEgEZ,-0.00046801,0.00044694,0.29556,78258,"restaurant + county x period FE, cluster county",politics,main,1559,3015
+MEgB,0.00015402,0.00034283,0.65345,78258,"restaurant + county x period FE, cluster county",politics,main,1559,3015
+MEgBZ,0.0001091,0.00022277,0.62452,78258,"restaurant + county x period FE, cluster county",politics,main,1559,3015
+MEgE,-0.00022554,0.0002426,0.35257,78258,"restaurant + month FE + log review length, cluster restaurant",politics,main,1559,3015
+MEgEZ,-0.00031519,0.00033097,0.34098,78258,"restaurant + month FE + log review length, cluster restaurant",politics,main,1559,3015
+MEgB,0.00039118,0.00038073,0.30427,78258,"restaurant + month FE + log review length, cluster restaurant",politics,main,1559,3015
+MEgBZ,0.00024518,0.00024286,0.31277,78258,"restaurant + month FE + log review length, cluster restaurant",politics,main,1559,3015
+EZ,-4.879e-05,0.00019854,0.80589,78258,"restaurant + month FE + log review length, cluster restaurant",politics,main,1559,3015
+BZ,-1.754e-05,3.9116e-05,0.65387,78258,"restaurant + month FE + log review length, cluster restaurant",politics,main,1559,3015
+lw,0.00046253,0.0001161,6.8826e-05,78258,"restaurant + month FE + log review length, cluster restaurant",politics,main,1559,3015
+MEgE,-0.00059806,0.00037399,0.10986,78258,"restaurant + month FE, cluster restaurant",discrimination,main,1559,3015
+MEgEZ,-0.00051935,0.0002413,0.031424,78258,"restaurant + month FE, cluster restaurant",discrimination,main,1559,3015
+MEgB,0.00030474,0.00049094,0.53481,78258,"restaurant + month FE, cluster restaurant",discrimination,main,1559,3015
+MEgBZ,-0.00023636,0.00038229,0.53643,78258,"restaurant + month FE, cluster restaurant",discrimination,main,1559,3015
+EZ,0.00042301,0.00018548,0.022618,78258,"restaurant + month FE, cluster restaurant",discrimination,main,1559,3015
+BZ,7.2305e-05,0.0001463,0.62117,78258,"restaurant + month FE, cluster restaurant",discrimination,main,1559,3015
+MEgE,-0.0010249,0.00063348,0.10632,78258,"restaurant + county x period FE, cluster county",discrimination,main,1559,3015
+MEgEZ,-0.00068118,0.00037357,0.068846,78258,"restaurant + county x period FE, cluster county",discrimination,main,1559,3015
+MEgB,0.00028071,0.00055397,0.61258,78258,"restaurant + county x period FE, cluster county",discrimination,main,1559,3015
+MEgBZ,-0.00017051,0.00047261,0.71843,78258,"restaurant + county x period FE, cluster county",discrimination,main,1559,3015
+MEgE,-0.00057988,0.00037253,0.11964,78258,"restaurant + month FE + log review length, cluster restaurant",discrimination,main,1559,3015
+MEgEZ,-0.00052014,0.00024137,0.031219,78258,"restaurant + month FE + log review length, cluster restaurant",discrimination,main,1559,3015
+MEgB,0.0002959,0.00049042,0.5463,78258,"restaurant + month FE + log review length, cluster restaurant",discrimination,main,1559,3015
+MEgBZ,-0.00024798,0.00038218,0.51647,78258,"restaurant + month FE + log review length, cluster restaurant",discrimination,main,1559,3015
+EZ,0.00041992,0.00018523,0.023435,78258,"restaurant + month FE + log review length, cluster restaurant",discrimination,main,1559,3015
+BZ,7.5506e-05,0.00014667,0.6067,78258,"restaurant + month FE + log review length, cluster restaurant",discrimination,main,1559,3015
+lw,0.00055315,0.00013679,5.3484e-05,78258,"restaurant + month FE + log review length, cluster restaurant",discrimination,main,1559,3015
+MEgE,-0.027353,0.01045,0.0088865,78258,"restaurant + month FE, cluster restaurant",service,main,1559,3015
+MEgEZ,-0.0075299,0.0072456,0.29875,78258,"restaurant + month FE, cluster restaurant",service,main,1559,3015
+MEgB,-0.0085323,0.010142,0.40024,78258,"restaurant + month FE, cluster restaurant",service,main,1559,3015
+MEgBZ,-0.0049495,0.0065691,0.45121,78258,"restaurant + month FE, cluster restaurant",service,main,1559,3015
+EZ,0.0044979,0.0043204,0.2979,78258,"restaurant + month FE, cluster restaurant",service,main,1559,3015
+BZ,0.0047177,0.0037714,0.21103,78258,"restaurant + month FE, cluster restaurant",service,main,1559,3015
+MEgE,-0.030188,0.013595,0.026834,78258,"restaurant + county x period FE, cluster county",service,main,1559,3015
+MEgEZ,-0.013376,0.0088896,0.13304,78258,"restaurant + county x period FE, cluster county",service,main,1559,3015
+MEgB,-0.011579,0.012238,0.34453,78258,"restaurant + county x period FE, cluster county",service,main,1559,3015
+MEgBZ,-0.0062755,0.007271,0.38851,78258,"restaurant + county x period FE, cluster county",service,main,1559,3015
+MEgE,-0.023022,0.009887,0.019928,78258,"restaurant + month FE + log review length, cluster restaurant",service,main,1559,3015
+MEgEZ,-0.0077188,0.006804,0.25666,78258,"restaurant + month FE + log review length, cluster restaurant",service,main,1559,3015
+MEgB,-0.010639,0.0095729,0.26648,78258,"restaurant + month FE + log review length, cluster restaurant",service,main,1559,3015
+MEgBZ,-0.0077184,0.0062429,0.21639,78258,"restaurant + month FE + log review length, cluster restaurant",service,main,1559,3015
+EZ,0.0037615,0.0041257,0.36197,78258,"restaurant + month FE + log review length, cluster restaurant",service,main,1559,3015
+BZ,0.0054804,0.0036647,0.13486,78258,"restaurant + month FE + log review length, cluster restaurant",service,main,1559,3015
+lw,0.13181,0.0016457,0,78258,"restaurant + month FE + log review length, cluster restaurant",service,main,1559,3015
+MEgE,-0.00070876,0.0077068,0.92673,78258,"restaurant + month FE, cluster restaurant",price,main,1559,3015
+MEgEZ,0.012931,0.0054974,0.018709,78258,"restaurant + month FE, cluster restaurant",price,main,1559,3015
+MEgB,-0.014667,0.0073698,0.046633,78258,"restaurant + month FE, cluster restaurant",price,main,1559,3015
+MEgBZ,-0.0034299,0.0048859,0.48271,78258,"restaurant + month FE, cluster restaurant",price,main,1559,3015
+EZ,-0.0076714,0.0031045,0.013509,78258,"restaurant + month FE, cluster restaurant",price,main,1559,3015
+BZ,-0.00073785,0.0029173,0.80034,78258,"restaurant + month FE, cluster restaurant",price,main,1559,3015
+MEgE,-0.001797,0.010514,0.86436,78258,"restaurant + county x period FE, cluster county",price,main,1559,3015
+MEgEZ,0.010895,0.006202,0.079604,78258,"restaurant + county x period FE, cluster county",price,main,1559,3015
+MEgB,-0.012335,0.0099558,0.21595,78258,"restaurant + county x period FE, cluster county",price,main,1559,3015
+MEgBZ,-0.004006,0.0056451,0.47826,78258,"restaurant + county x period FE, cluster county",price,main,1559,3015
+MEgE,0.0014067,0.0076541,0.85419,78258,"restaurant + month FE + log review length, cluster restaurant",price,main,1559,3015
+MEgEZ,0.012838,0.0055076,0.019796,78258,"restaurant + month FE + log review length, cluster restaurant",price,main,1559,3015
+MEgB,-0.015696,0.0072636,0.030756,78258,"restaurant + month FE + log review length, cluster restaurant",price,main,1559,3015
+MEgBZ,-0.0047822,0.0048168,0.32085,78258,"restaurant + month FE + log review length, cluster restaurant",price,main,1559,3015
+EZ,-0.008031,0.0030482,0.0084507,78258,"restaurant + month FE + log review length, cluster restaurant",price,main,1559,3015
+BZ,-0.00036535,0.0028585,0.8983,78258,"restaurant + month FE + log review length, cluster restaurant",price,main,1559,3015
+lw,0.064373,0.0013703,0,78258,"restaurant + month FE + log review length, cluster restaurant",price,main,1559,3015
+MEgE,-0.01393,0.0069331,0.044582,78258,"restaurant + month FE, cluster restaurant",ambiance,main,1559,3015
+MEgEZ,-0.0094585,0.005031,0.060165,78258,"restaurant + month FE, cluster restaurant",ambiance,main,1559,3015
+MEgB,-0.0074289,0.0065497,0.25676,78258,"restaurant + month FE, cluster restaurant",ambiance,main,1559,3015
+MEgBZ,-0.0029623,0.0046308,0.5224,78258,"restaurant + month FE, cluster restaurant",ambiance,main,1559,3015
+EZ,0.0038453,0.0028612,0.17903,78258,"restaurant + month FE, cluster restaurant",ambiance,main,1559,3015
+BZ,0.0030235,0.0026192,0.2484,78258,"restaurant + month FE, cluster restaurant",ambiance,main,1559,3015
+MEgE,-0.0088249,0.007944,0.26716,78258,"restaurant + county x period FE, cluster county",ambiance,main,1559,3015
+MEgEZ,-0.0090065,0.0062601,0.15086,78258,"restaurant + county x period FE, cluster county",ambiance,main,1559,3015
+MEgB,-0.0059752,0.0076382,0.43443,78258,"restaurant + county x period FE, cluster county",ambiance,main,1559,3015
+MEgBZ,-0.00503,0.0051386,0.32812,78258,"restaurant + county x period FE, cluster county",ambiance,main,1559,3015
+MEgE,-0.012129,0.0068278,0.075738,78258,"restaurant + month FE + log review length, cluster restaurant",ambiance,main,1559,3015
+MEgEZ,-0.009537,0.0049643,0.054777,78258,"restaurant + month FE + log review length, cluster restaurant",ambiance,main,1559,3015
+MEgB,-0.0083046,0.0063912,0.19388,78258,"restaurant + month FE + log review length, cluster restaurant",ambiance,main,1559,3015
+MEgBZ,-0.0041134,0.0045007,0.36079,78258,"restaurant + month FE + log review length, cluster restaurant",ambiance,main,1559,3015
+EZ,0.0035392,0.002853,0.21486,78258,"restaurant + month FE + log review length, cluster restaurant",ambiance,main,1559,3015
+BZ,0.0033406,0.0025735,0.19431,78258,"restaurant + month FE + log review length, cluster restaurant",ambiance,main,1559,3015
+lw,0.054797,0.0013119,1.1125369292536e-308,78258,"restaurant + month FE + log review length, cluster restaurant",ambiance,main,1559,3015
+MEgE,-0.0032277,0.0041401,0.43565,115610,"restaurant + month FE, cluster restaurant",star1,main,1568,3029
+MEgEZ,0.0032813,0.0026136,0.20937,115610,"restaurant + month FE, cluster restaurant",star1,main,1568,3029
+MEgB,-0.0023925,0.0038104,0.53011,115610,"restaurant + month FE, cluster restaurant",star1,main,1568,3029
+MEgBZ,0.0035347,0.0024084,0.14227,115610,"restaurant + month FE, cluster restaurant",star1,main,1568,3029
+EZ,-0.0028899,0.0013897,0.037621,115610,"restaurant + month FE, cluster restaurant",star1,main,1568,3029
+BZ,-0.0025382,0.0014084,0.071572,115610,"restaurant + month FE, cluster restaurant",star1,main,1568,3029
+MEgE,-0.0062103,0.0057328,0.2792,115610,"restaurant + county x period FE, cluster county",star1,main,1568,3029
+MEgEZ,0.0032842,0.0026954,0.22364,115610,"restaurant + county x period FE, cluster county",star1,main,1568,3029
+MEgB,-0.00062901,0.0047924,0.89563,115610,"restaurant + county x period FE, cluster county",star1,main,1568,3029
+MEgBZ,0.0042207,0.0028004,0.1324,115610,"restaurant + county x period FE, cluster county",star1,main,1568,3029
+MEgE,-0.0041341,0.0090733,0.64868,115610,"restaurant + month FE, cluster restaurant",star5,main,1568,3029
+MEgEZ,-0.0014181,0.0058388,0.8081,115610,"restaurant + month FE, cluster restaurant",star5,main,1568,3029
+MEgB,0.001169,0.0088303,0.89469,115610,"restaurant + month FE, cluster restaurant",star5,main,1568,3029
+MEgBZ,-0.0055172,0.0056967,0.33285,115610,"restaurant + month FE, cluster restaurant",star5,main,1568,3029
+EZ,0.004028,0.0034766,0.24668,115610,"restaurant + month FE, cluster restaurant",star5,main,1568,3029
+BZ,-0.00021885,0.0033203,0.94745,115610,"restaurant + month FE, cluster restaurant",star5,main,1568,3029
+MEgE,-0.0034,0.0096559,0.7249,115610,"restaurant + county x period FE, cluster county",star5,main,1568,3029
+MEgEZ,-0.0031068,0.0063028,0.62228,115610,"restaurant + county x period FE, cluster county",star5,main,1568,3029
+MEgB,0.00080918,0.009651,0.93321,115610,"restaurant + county x period FE, cluster county",star5,main,1568,3029
+MEgBZ,-0.0057797,0.0060056,0.33633,115610,"restaurant + county x period FE, cluster county",star5,main,1568,3029
+MEgE,0.0063848,0.01981,0.74724,115610,"restaurant + month FE, cluster restaurant",rating,main,1568,3029
+MEgEZ,-0.017828,0.01264,0.15848,115610,"restaurant + month FE, cluster restaurant",rating,main,1568,3029
+MEgB,0.013742,0.019301,0.4765,115610,"restaurant + month FE, cluster restaurant",rating,main,1568,3029
+MEgBZ,-0.012651,0.012138,0.29732,115610,"restaurant + month FE, cluster restaurant",rating,main,1568,3029
+EZ,0.020563,0.0071811,0.0042083,115610,"restaurant + month FE, cluster restaurant",rating,main,1568,3029
+BZ,0.0048489,0.0070495,0.49159,115610,"restaurant + month FE, cluster restaurant",rating,main,1568,3029
+MEgE,0.011182,0.022237,0.61528,115610,"restaurant + county x period FE, cluster county",rating,main,1568,3029
+MEgEZ,-0.01813,0.01268,0.15341,115610,"restaurant + county x period FE, cluster county",rating,main,1568,3029
+MEgB,0.0090833,0.023929,0.70442,115610,"restaurant + county x period FE, cluster county",rating,main,1568,3029
+MEgBZ,-0.013868,0.015599,0.37441,115610,"restaurant + county x period FE, cluster county",rating,main,1568,3029
+MEgE,-0.0062087,0.00257,0.015733,290790,"restaurant + month FE, cluster restaurant",me_dish,long,1742,3492
+MEgEZ,-0.00041524,0.0017988,0.81745,290790,"restaurant + month FE, cluster restaurant",me_dish,long,1742,3492
+MEgB,-0.0041865,0.001887,0.026556,290790,"restaurant + month FE, cluster restaurant",me_dish,long,1742,3492
+MEgBZ,0.00017937,0.0012647,0.88722,290790,"restaurant + month FE, cluster restaurant",me_dish,long,1742,3492
+EZ,0.00044951,0.0008462,0.5953,290790,"restaurant + month FE, cluster restaurant",me_dish,long,1742,3492
+BZ,0.00017906,0.00062468,0.7744,290790,"restaurant + month FE, cluster restaurant",me_dish,long,1742,3492
+MEgE,-0.0098051,0.0034381,0.0045164,290790,"restaurant + county x period FE, cluster county",me_dish,long,1742,3492
+MEgEZ,-0.0022042,0.0025144,0.38107,290790,"restaurant + county x period FE, cluster county",me_dish,long,1742,3492
+MEgB,-0.0057061,0.0022666,0.012116,290790,"restaurant + county x period FE, cluster county",me_dish,long,1742,3492
+MEgBZ,-0.00025199,0.0017125,0.88307,290790,"restaurant + county x period FE, cluster county",me_dish,long,1742,3492
+MEgE,-0.0063799,0.002541,0.012075,290790,"restaurant + month FE + log review length, cluster restaurant",me_dish,long,1742,3492
+MEgEZ,-0.00062173,0.0017791,0.72676,290790,"restaurant + month FE + log review length, cluster restaurant",me_dish,long,1742,3492
+MEgB,-0.0043838,0.0018597,0.018447,290790,"restaurant + month FE + log review length, cluster restaurant",me_dish,long,1742,3492
+MEgBZ,0.00011312,0.0012384,0.92722,290790,"restaurant + month FE + log review length, cluster restaurant",me_dish,long,1742,3492
+EZ,0.00050514,0.00083735,0.54636,290790,"restaurant + month FE + log review length, cluster restaurant",me_dish,long,1742,3492
+BZ,0.00039351,0.00061495,0.52226,290790,"restaurant + month FE + log review length, cluster restaurant",me_dish,long,1742,3492
+lw,0.019202,0.00049127,2.0119e-293,290790,"restaurant + month FE + log review length, cluster restaurant",me_dish,long,1742,3492
+MEgE,-0.0066237,0.0071532,0.3545,290790,"restaurant + month FE, cluster restaurant",med_dish,long,1742,3492
+MEgEZ,-0.0031062,0.0047132,0.5099,290790,"restaurant + month FE, cluster restaurant",med_dish,long,1742,3492
+MEgB,-0.0030532,0.0049677,0.53884,290790,"restaurant + month FE, cluster restaurant",med_dish,long,1742,3492
+MEgBZ,-0.0039204,0.0032192,0.22334,290790,"restaurant + month FE, cluster restaurant",med_dish,long,1742,3492
+EZ,0.0013962,0.0028294,0.62172,290790,"restaurant + month FE, cluster restaurant",med_dish,long,1742,3492
+BZ,0.00045152,0.0019311,0.81514,290790,"restaurant + month FE, cluster restaurant",med_dish,long,1742,3492
+MEgE,-0.0029711,0.0085085,0.72708,290790,"restaurant + county x period FE, cluster county",med_dish,long,1742,3492
+MEgEZ,-0.0001006,0.0050113,0.98399,290790,"restaurant + county x period FE, cluster county",med_dish,long,1742,3492
+MEgB,-0.00084454,0.0053272,0.8741,290790,"restaurant + county x period FE, cluster county",med_dish,long,1742,3492
+MEgBZ,-0.0038162,0.0037938,0.31493,290790,"restaurant + county x period FE, cluster county",med_dish,long,1742,3492
+MEgE,-0.0078759,0.0066448,0.23597,290790,"restaurant + month FE + log review length, cluster restaurant",med_dish,long,1742,3492
+MEgEZ,-0.0046165,0.0044279,0.29718,290790,"restaurant + month FE + log review length, cluster restaurant",med_dish,long,1742,3492
+MEgB,-0.0044961,0.0046457,0.33319,290790,"restaurant + month FE + log review length, cluster restaurant",med_dish,long,1742,3492
+MEgBZ,-0.004405,0.0030074,0.14305,290790,"restaurant + month FE + log review length, cluster restaurant",med_dish,long,1742,3492
+EZ,0.0018031,0.0027031,0.50478,290790,"restaurant + month FE + log review length, cluster restaurant",med_dish,long,1742,3492
+BZ,0.0020201,0.0018476,0.2743,290790,"restaurant + month FE + log review length, cluster restaurant",med_dish,long,1742,3492
+lw,0.14045,0.0011519,0,290790,"restaurant + month FE + log review length, cluster restaurant",med_dish,long,1742,3492
+MEgE,0.0076692,0.0071451,0.28316,290790,"restaurant + month FE, cluster restaurant",no_dish,long,1742,3492
+MEgEZ,0.0036194,0.0047317,0.44435,290790,"restaurant + month FE, cluster restaurant",no_dish,long,1742,3492
+MEgB,0.0048121,0.0050056,0.33642,290790,"restaurant + month FE, cluster restaurant",no_dish,long,1742,3492
+MEgBZ,0.004479,0.0032596,0.16947,290790,"restaurant + month FE, cluster restaurant",no_dish,long,1742,3492
+EZ,-0.0016858,0.0028224,0.55034,290790,"restaurant + month FE, cluster restaurant",no_dish,long,1742,3492
+BZ,-0.00086159,0.0019474,0.6582,290790,"restaurant + month FE, cluster restaurant",no_dish,long,1742,3492
+MEgE,0.0033654,0.008126,0.67894,290790,"restaurant + county x period FE, cluster county",no_dish,long,1742,3492
+MEgEZ,0.0002888,0.0047212,0.95125,290790,"restaurant + county x period FE, cluster county",no_dish,long,1742,3492
+MEgB,0.0023938,0.0052124,0.64624,290790,"restaurant + county x period FE, cluster county",no_dish,long,1742,3492
+MEgBZ,0.0039289,0.0036959,0.28825,290790,"restaurant + county x period FE, cluster county",no_dish,long,1742,3492
+MEgE,0.0089563,0.0066122,0.17563,290790,"restaurant + month FE + log review length, cluster restaurant",no_dish,long,1742,3492
+MEgEZ,0.0051717,0.0044402,0.24418,290790,"restaurant + month FE + log review length, cluster restaurant",no_dish,long,1742,3492
+MEgB,0.0062952,0.0046732,0.17802,290790,"restaurant + month FE + log review length, cluster restaurant",no_dish,long,1742,3492
+MEgBZ,0.004977,0.0030239,0.099847,290790,"restaurant + month FE + log review length, cluster restaurant",no_dish,long,1742,3492
+EZ,-0.002104,0.0026948,0.43498,290790,"restaurant + month FE + log review length, cluster restaurant",no_dish,long,1742,3492
+BZ,-0.0024738,0.0018486,0.18088,290790,"restaurant + month FE + log review length, cluster restaurant",no_dish,long,1742,3492
+lw,-0.14435,0.0011541,0,290790,"restaurant + month FE + log review length, cluster restaurant",no_dish,long,1742,3492
+MEgE,0.0067003,0.0065571,0.3069,290790,"restaurant + month FE, cluster restaurant",owner_staff,long,1742,3492
+MEgEZ,0.00023178,0.0043926,0.95792,290790,"restaurant + month FE, cluster restaurant",owner_staff,long,1742,3492
+MEgB,0.0030243,0.004578,0.50889,290790,"restaurant + month FE, cluster restaurant",owner_staff,long,1742,3492
+MEgBZ,-0.001374,0.0028236,0.62656,290790,"restaurant + month FE, cluster restaurant",owner_staff,long,1742,3492
+EZ,-0.0011862,0.0025559,0.64258,290790,"restaurant + month FE, cluster restaurant",owner_staff,long,1742,3492
+BZ,-0.0026616,0.0016815,0.11351,290790,"restaurant + month FE, cluster restaurant",owner_staff,long,1742,3492
+MEgE,0.0049567,0.0074229,0.50458,290790,"restaurant + county x period FE, cluster county",owner_staff,long,1742,3492
+MEgEZ,0.0004672,0.004781,0.92219,290790,"restaurant + county x period FE, cluster county",owner_staff,long,1742,3492
+MEgB,-0.000459,0.0046866,0.92202,290790,"restaurant + county x period FE, cluster county",owner_staff,long,1742,3492
+MEgBZ,-0.0019337,0.0023236,0.40568,290790,"restaurant + county x period FE, cluster county",owner_staff,long,1742,3492
+MEgE,0.0056204,0.0061018,0.35704,290790,"restaurant + month FE + log review length, cluster restaurant",owner_staff,long,1742,3492
+MEgEZ,-0.0010707,0.0040486,0.79143,290790,"restaurant + month FE + log review length, cluster restaurant",owner_staff,long,1742,3492
+MEgB,0.0017799,0.0041611,0.66885,290790,"restaurant + month FE + log review length, cluster restaurant",owner_staff,long,1742,3492
+MEgBZ,-0.0017919,0.0025594,0.48388,290790,"restaurant + month FE + log review length, cluster restaurant",owner_staff,long,1742,3492
+EZ,-0.00083531,0.0023967,0.72746,290790,"restaurant + month FE + log review length, cluster restaurant",owner_staff,long,1742,3492
+BZ,-0.0013088,0.001542,0.39604,290790,"restaurant + month FE + log review length, cluster restaurant",owner_staff,long,1742,3492
+lw,0.12112,0.00096806,0,290790,"restaurant + month FE + log review length, cluster restaurant",owner_staff,long,1742,3492
+MEgE,-0.0087281,0.005343,0.10241,290790,"restaurant + month FE, cluster restaurant",identity,long,1742,3492
+MEgEZ,0.00095549,0.00361,0.79126,290790,"restaurant + month FE, cluster restaurant",identity,long,1742,3492
+MEgB,-0.012606,0.003683,0.00062461,290790,"restaurant + month FE, cluster restaurant",identity,long,1742,3492
+MEgBZ,0.0011878,0.002391,0.61936,290790,"restaurant + month FE, cluster restaurant",identity,long,1742,3492
+EZ,0.00027981,0.001444,0.84636,290790,"restaurant + month FE, cluster restaurant",identity,long,1742,3492
+BZ,0.00074673,0.00098167,0.44689,290790,"restaurant + month FE, cluster restaurant",identity,long,1742,3492
+MEgE,-0.010816,0.007599,0.15522,290790,"restaurant + county x period FE, cluster county",identity,long,1742,3492
+MEgEZ,0.00019249,0.0043221,0.96449,290790,"restaurant + county x period FE, cluster county",identity,long,1742,3492
+MEgB,-0.01197,0.0045006,0.0080583,290790,"restaurant + county x period FE, cluster county",identity,long,1742,3492
+MEgBZ,0.0011874,0.0027546,0.66659,290790,"restaurant + county x period FE, cluster county",identity,long,1742,3492
+MEgE,-0.0091492,0.0052552,0.081748,290790,"restaurant + month FE + log review length, cluster restaurant",identity,long,1742,3492
+MEgEZ,0.00044758,0.0035916,0.90083,290790,"restaurant + month FE + log review length, cluster restaurant",identity,long,1742,3492
+MEgB,-0.013091,0.0036396,0.00032489,290790,"restaurant + month FE + log review length, cluster restaurant",identity,long,1742,3492
+MEgBZ,0.0010248,0.0023562,0.66362,290790,"restaurant + month FE + log review length, cluster restaurant",identity,long,1742,3492
+EZ,0.00041665,0.0014389,0.77216,290790,"restaurant + month FE + log review length, cluster restaurant",identity,long,1742,3492
+BZ,0.0012742,0.00097708,0.19225,290790,"restaurant + month FE + log review length, cluster restaurant",identity,long,1742,3492
+lw,0.047231,0.00089925,0,290790,"restaurant + month FE + log review length, cluster restaurant",identity,long,1742,3492
+MEgE,-3.2883e-05,0.0014938,0.98244,290790,"restaurant + month FE, cluster restaurant",religion,long,1742,3492
+MEgEZ,0.00058216,0.00099389,0.55808,290790,"restaurant + month FE, cluster restaurant",religion,long,1742,3492
+MEgB,0.00061399,0.0011079,0.57946,290790,"restaurant + month FE, cluster restaurant",religion,long,1742,3492
+MEgBZ,0.00027514,0.00071034,0.69852,290790,"restaurant + month FE, cluster restaurant",religion,long,1742,3492
+EZ,-0.00059922,0.00054491,0.27153,290790,"restaurant + month FE, cluster restaurant",religion,long,1742,3492
+BZ,-0.00019954,0.0003898,0.60875,290790,"restaurant + month FE, cluster restaurant",religion,long,1742,3492
+MEgE,7.6597e-05,0.0014648,0.95831,290790,"restaurant + county x period FE, cluster county",religion,long,1742,3492
+MEgEZ,0.00096879,0.0011552,0.40207,290790,"restaurant + county x period FE, cluster county",religion,long,1742,3492
+MEgB,-7.9003e-05,0.0014321,0.95603,290790,"restaurant + county x period FE, cluster county",religion,long,1742,3492
+MEgBZ,-3.0057e-05,0.00086063,0.97215,290790,"restaurant + county x period FE, cluster county",religion,long,1742,3492
+MEgE,-6.9625e-05,0.0014935,0.96282,290790,"restaurant + month FE + log review length, cluster restaurant",religion,long,1742,3492
+MEgEZ,0.00053784,0.0009925,0.5879,290790,"restaurant + month FE + log review length, cluster restaurant",religion,long,1742,3492
+MEgB,0.00057166,0.0011069,0.60556,290790,"restaurant + month FE + log review length, cluster restaurant",religion,long,1742,3492
+MEgBZ,0.00026092,0.00071075,0.71355,290790,"restaurant + month FE + log review length, cluster restaurant",religion,long,1742,3492
+EZ,-0.00058728,0.00054458,0.2809,290790,"restaurant + month FE + log review length, cluster restaurant",religion,long,1742,3492
+BZ,-0.00015351,0.00038983,0.69375,290790,"restaurant + month FE + log review length, cluster restaurant",religion,long,1742,3492
+lw,0.0041209,0.00029115,1.1682e-44,290790,"restaurant + month FE + log review length, cluster restaurant",religion,long,1742,3492
+MEgE,-0.001915,0.0020306,0.3457,290790,"restaurant + month FE, cluster restaurant",alcohol,long,1742,3492
+MEgEZ,-0.0011705,0.0018053,0.51678,290790,"restaurant + month FE, cluster restaurant",alcohol,long,1742,3492
+MEgB,0.002333,0.0014957,0.11886,290790,"restaurant + month FE, cluster restaurant",alcohol,long,1742,3492
+MEgBZ,-0.0010805,0.0012186,0.37532,290790,"restaurant + month FE, cluster restaurant",alcohol,long,1742,3492
+EZ,0.0014242,0.0013086,0.27649,290790,"restaurant + month FE, cluster restaurant",alcohol,long,1742,3492
+BZ,0.0018557,0.00087291,0.03356,290790,"restaurant + month FE, cluster restaurant",alcohol,long,1742,3492
+MEgE,-0.0014668,0.0022908,0.52226,290790,"restaurant + county x period FE, cluster county",alcohol,long,1742,3492
+MEgEZ,-0.0006804,0.0032452,0.83401,290790,"restaurant + county x period FE, cluster county",alcohol,long,1742,3492
+MEgB,0.0018439,0.001503,0.22042,290790,"restaurant + county x period FE, cluster county",alcohol,long,1742,3492
+MEgBZ,-0.0014807,0.0012236,0.2268,290790,"restaurant + county x period FE, cluster county",alcohol,long,1742,3492
+MEgE,-0.0020631,0.0019994,0.30217,290790,"restaurant + month FE + log review length, cluster restaurant",alcohol,long,1742,3492
+MEgEZ,-0.0013492,0.0017874,0.45038,290790,"restaurant + month FE + log review length, cluster restaurant",alcohol,long,1742,3492
+MEgB,0.0021623,0.0014864,0.14583,290790,"restaurant + month FE + log review length, cluster restaurant",alcohol,long,1742,3492
+MEgBZ,-0.0011378,0.0012062,0.34556,290790,"restaurant + month FE + log review length, cluster restaurant",alcohol,long,1742,3492
+EZ,0.0014724,0.0013025,0.25836,290790,"restaurant + month FE + log review length, cluster restaurant",alcohol,long,1742,3492
+BZ,0.0020413,0.00086226,0.017953,290790,"restaurant + month FE + log review length, cluster restaurant",alcohol,long,1742,3492
+lw,0.016616,0.0005657,1.1633e-175,290790,"restaurant + month FE + log review length, cluster restaurant",alcohol,long,1742,3492
+MEgE,-0.0015726,0.0034083,0.64453,290790,"restaurant + month FE, cluster restaurant",authenticity,long,1742,3492
+MEgEZ,-1.4361e-05,0.0022106,0.99482,290790,"restaurant + month FE, cluster restaurant",authenticity,long,1742,3492
+MEgB,0.00033026,0.0023568,0.88856,290790,"restaurant + month FE, cluster restaurant",authenticity,long,1742,3492
+MEgBZ,0.0005467,0.0014687,0.70973,290790,"restaurant + month FE, cluster restaurant",authenticity,long,1742,3492
+EZ,-0.00080102,0.0012006,0.50467,290790,"restaurant + month FE, cluster restaurant",authenticity,long,1742,3492
+BZ,-0.0011891,0.00075616,0.1159,290790,"restaurant + month FE, cluster restaurant",authenticity,long,1742,3492
+MEgE,-0.0016613,0.0040397,0.68106,290790,"restaurant + county x period FE, cluster county",authenticity,long,1742,3492
+MEgEZ,-0.00043346,0.002338,0.85299,290790,"restaurant + county x period FE, cluster county",authenticity,long,1742,3492
+MEgB,0.0006083,0.0025369,0.8106,290790,"restaurant + county x period FE, cluster county",authenticity,long,1742,3492
+MEgBZ,0.00064006,0.0012966,0.62176,290790,"restaurant + county x period FE, cluster county",authenticity,long,1742,3492
+MEgE,-0.0017172,0.0034181,0.61543,290790,"restaurant + month FE + log review length, cluster restaurant",authenticity,long,1742,3492
+MEgEZ,-0.00018875,0.0022157,0.93212,290790,"restaurant + month FE + log review length, cluster restaurant",authenticity,long,1742,3492
+MEgB,0.00016365,0.0023449,0.94436,290790,"restaurant + month FE + log review length, cluster restaurant",authenticity,long,1742,3492
+MEgBZ,0.00049075,0.0014625,0.73722,290790,"restaurant + month FE + log review length, cluster restaurant",authenticity,long,1742,3492
+EZ,-0.00075403,0.0011955,0.52823,290790,"restaurant + month FE + log review length, cluster restaurant",authenticity,long,1742,3492
+BZ,-0.0010079,0.00074991,0.17898,290790,"restaurant + month FE + log review length, cluster restaurant",authenticity,long,1742,3492
+lw,0.016217,0.00041934,5.4711e-288,290790,"restaurant + month FE + log review length, cluster restaurant",authenticity,long,1742,3492
+MEgE,0.00018728,0.00029612,0.52713,290790,"restaurant + month FE, cluster restaurant",politics,long,1742,3492
+MEgEZ,-6.4096e-05,0.00026039,0.80557,290790,"restaurant + month FE, cluster restaurant",politics,long,1742,3492
+MEgB,0.00016582,0.00018945,0.38147,290790,"restaurant + month FE, cluster restaurant",politics,long,1742,3492
+MEgBZ,6.5487e-05,0.00012976,0.61382,290790,"restaurant + month FE, cluster restaurant",politics,long,1742,3492
+EZ,-0.00012161,0.00011101,0.27333,290790,"restaurant + month FE, cluster restaurant",politics,long,1742,3492
+BZ,-0.00015498,6.9778e-05,0.026395,290790,"restaurant + month FE, cluster restaurant",politics,long,1742,3492
+MEgE,-0.00033313,0.00035919,0.35411,290790,"restaurant + county x period FE, cluster county",politics,long,1742,3492
+MEgEZ,-0.00029044,0.00027293,0.28775,290790,"restaurant + county x period FE, cluster county",politics,long,1742,3492
+MEgB,0.00019652,0.00026694,0.46193,290790,"restaurant + county x period FE, cluster county",politics,long,1742,3492
+MEgBZ,9.2393e-05,0.00017115,0.58954,290790,"restaurant + county x period FE, cluster county",politics,long,1742,3492
+MEgE,0.00018315,0.00029559,0.53554,290790,"restaurant + month FE + log review length, cluster restaurant",politics,long,1742,3492
+MEgEZ,-6.907e-05,0.00026003,0.79054,290790,"restaurant + month FE + log review length, cluster restaurant",politics,long,1742,3492
+MEgB,0.00016107,0.00018941,0.39516,290790,"restaurant + month FE + log review length, cluster restaurant",politics,long,1742,3492
+MEgBZ,6.3891e-05,0.00012978,0.62253,290790,"restaurant + month FE + log review length, cluster restaurant",politics,long,1742,3492
+EZ,-0.00012027,0.00011101,0.27865,290790,"restaurant + month FE + log review length, cluster restaurant",politics,long,1742,3492
+BZ,-0.00014981,6.9732e-05,0.031729,290790,"restaurant + month FE + log review length, cluster restaurant",politics,long,1742,3492
+lw,0.00046247,6.3123e-05,2.7241e-13,290790,"restaurant + month FE + log review length, cluster restaurant",politics,long,1742,3492
+MEgE,-2.4058e-05,0.00038966,0.95077,290790,"restaurant + month FE, cluster restaurant",discrimination,long,1742,3492
+MEgEZ,2.5651e-05,0.0002285,0.91062,290790,"restaurant + month FE, cluster restaurant",discrimination,long,1742,3492
+MEgB,-4.8967e-06,0.00024667,0.98416,290790,"restaurant + month FE, cluster restaurant",discrimination,long,1742,3492
+MEgBZ,-0.00015913,0.00017212,0.35525,290790,"restaurant + month FE, cluster restaurant",discrimination,long,1742,3492
+EZ,0.00021922,0.00013084,0.093886,290790,"restaurant + month FE, cluster restaurant",discrimination,long,1742,3492
+BZ,0.00012778,9.8169e-05,0.19312,290790,"restaurant + month FE, cluster restaurant",discrimination,long,1742,3492
+MEgE,6.2854e-05,0.00061279,0.91834,290790,"restaurant + county x period FE, cluster county",discrimination,long,1742,3492
+MEgEZ,8.549e-05,0.00035933,0.81204,290790,"restaurant + county x period FE, cluster county",discrimination,long,1742,3492
+MEgB,5.1654e-05,0.0002913,0.85932,290790,"restaurant + county x period FE, cluster county",discrimination,long,1742,3492
+MEgBZ,-3.3924e-05,0.00021465,0.87448,290790,"restaurant + county x period FE, cluster county",discrimination,long,1742,3492
+MEgE,-2.9654e-05,0.00038941,0.9393,290790,"restaurant + month FE + log review length, cluster restaurant",discrimination,long,1742,3492
+MEgEZ,1.8901e-05,0.00022864,0.93412,290790,"restaurant + month FE + log review length, cluster restaurant",discrimination,long,1742,3492
+MEgB,-1.1345e-05,0.00024615,0.96324,290790,"restaurant + month FE + log review length, cluster restaurant",discrimination,long,1742,3492
+MEgBZ,-0.0001613,0.0001718,0.34783,290790,"restaurant + month FE + log review length, cluster restaurant",discrimination,long,1742,3492
+EZ,0.00022104,0.00013095,0.091467,290790,"restaurant + month FE + log review length, cluster restaurant",discrimination,long,1742,3492
+BZ,0.00013479,9.8179e-05,0.16986,290790,"restaurant + month FE + log review length, cluster restaurant",discrimination,long,1742,3492
+lw,0.00062767,7.6998e-05,4.4484e-16,290790,"restaurant + month FE + log review length, cluster restaurant",discrimination,long,1742,3492
+MEgE,-0.0091679,0.0079408,0.24834,290790,"restaurant + month FE, cluster restaurant",service,long,1742,3492
+MEgEZ,-0.0063368,0.0053878,0.23959,290790,"restaurant + month FE, cluster restaurant",service,long,1742,3492
+MEgB,0.003014,0.0054529,0.58046,290790,"restaurant + month FE, cluster restaurant",service,long,1742,3492
+MEgBZ,-0.0019229,0.0034412,0.57632,290790,"restaurant + month FE, cluster restaurant",service,long,1742,3492
+EZ,0.0058008,0.0031507,0.06566,290790,"restaurant + month FE, cluster restaurant",service,long,1742,3492
+BZ,-0.0004921,0.002074,0.81246,290790,"restaurant + month FE, cluster restaurant",service,long,1742,3492
+MEgE,-0.013554,0.0097476,0.16498,290790,"restaurant + county x period FE, cluster county",service,long,1742,3492
+MEgEZ,-0.0072436,0.0060985,0.23546,290790,"restaurant + county x period FE, cluster county",service,long,1742,3492
+MEgB,-0.0012789,0.0067446,0.84968,290790,"restaurant + county x period FE, cluster county",service,long,1742,3492
+MEgBZ,-0.0026994,0.0035556,0.44808,290790,"restaurant + county x period FE, cluster county",service,long,1742,3492
+MEgE,-0.010313,0.0075043,0.1694,290790,"restaurant + month FE + log review length, cluster restaurant",service,long,1742,3492
+MEgEZ,-0.0077183,0.0050315,0.12509,290790,"restaurant + month FE + log review length, cluster restaurant",service,long,1742,3492
+MEgB,0.0016942,0.0051982,0.7445,290790,"restaurant + month FE + log review length, cluster restaurant",service,long,1742,3492
+MEgBZ,-0.0023661,0.0032859,0.4715,290790,"restaurant + month FE + log review length, cluster restaurant",service,long,1742,3492
+EZ,0.0061729,0.0029989,0.0396,290790,"restaurant + month FE + log review length, cluster restaurant",service,long,1742,3492
+BZ,0.00094265,0.0019602,0.63061,290790,"restaurant + month FE + log review length, cluster restaurant",service,long,1742,3492
+lw,0.12846,0.0008962,0,290790,"restaurant + month FE + log review length, cluster restaurant",service,long,1742,3492
+MEgE,0.0016165,0.005827,0.78147,290790,"restaurant + month FE, cluster restaurant",price,long,1742,3492
+MEgEZ,0.008364,0.0040123,0.037155,290790,"restaurant + month FE, cluster restaurant",price,long,1742,3492
+MEgB,-0.0014472,0.0040038,0.71776,290790,"restaurant + month FE, cluster restaurant",price,long,1742,3492
+MEgBZ,0.0016707,0.0026573,0.52955,290790,"restaurant + month FE, cluster restaurant",price,long,1742,3492
+EZ,-0.0057401,0.0022725,0.011571,290790,"restaurant + month FE, cluster restaurant",price,long,1742,3492
+BZ,-0.00099894,0.0015733,0.5255,290790,"restaurant + month FE, cluster restaurant",price,long,1742,3492
+MEgE,9.6995e-06,0.0073211,0.99894,290790,"restaurant + county x period FE, cluster county",price,long,1742,3492
+MEgEZ,0.0064841,0.0043061,0.13272,290790,"restaurant + county x period FE, cluster county",price,long,1742,3492
+MEgB,-0.0010228,0.0049697,0.83702,290790,"restaurant + county x period FE, cluster county",price,long,1742,3492
+MEgBZ,0.0011901,0.0029158,0.68333,290790,"restaurant + county x period FE, cluster county",price,long,1742,3492
+MEgE,0.0010384,0.0057622,0.85699,290790,"restaurant + month FE + log review length, cluster restaurant",price,long,1742,3492
+MEgEZ,0.0076667,0.003992,0.054849,290790,"restaurant + month FE + log review length, cluster restaurant",price,long,1742,3492
+MEgB,-0.0021134,0.003917,0.58954,290790,"restaurant + month FE + log review length, cluster restaurant",price,long,1742,3492
+MEgBZ,0.0014471,0.0026138,0.57986,290790,"restaurant + month FE + log review length, cluster restaurant",price,long,1742,3492
+EZ,-0.0055523,0.0022358,0.013047,290790,"restaurant + month FE + log review length, cluster restaurant",price,long,1742,3492
+BZ,-0.00027481,0.0015436,0.8587,290790,"restaurant + month FE + log review length, cluster restaurant",price,long,1742,3492
+lw,0.064836,0.00073408,0,290790,"restaurant + month FE + log review length, cluster restaurant",price,long,1742,3492
+MEgE,-0.0059861,0.0052516,0.2544,290790,"restaurant + month FE, cluster restaurant",ambiance,long,1742,3492
+MEgEZ,-0.0023977,0.0036559,0.51196,290790,"restaurant + month FE, cluster restaurant",ambiance,long,1742,3492
+MEgB,0.00063615,0.0032994,0.84712,290790,"restaurant + month FE, cluster restaurant",ambiance,long,1742,3492
+MEgBZ,-0.00095702,0.0022448,0.66989,290790,"restaurant + month FE, cluster restaurant",ambiance,long,1742,3492
+EZ,0.0029245,0.0020685,0.15748,290790,"restaurant + month FE, cluster restaurant",ambiance,long,1742,3492
+BZ,0.0011153,0.001373,0.41664,290790,"restaurant + month FE, cluster restaurant",ambiance,long,1742,3492
+MEgE,-0.0029727,0.006681,0.65654,290790,"restaurant + county x period FE, cluster county",ambiance,long,1742,3492
+MEgEZ,-0.0010351,0.004345,0.8118,290790,"restaurant + county x period FE, cluster county",ambiance,long,1742,3492
+MEgB,0.0022211,0.0038423,0.56347,290790,"restaurant + county x period FE, cluster county",ambiance,long,1742,3492
+MEgBZ,-0.00064004,0.0028498,0.82239,290790,"restaurant + county x period FE, cluster county",ambiance,long,1742,3492
+MEgE,-0.0064663,0.0051176,0.20645,290790,"restaurant + month FE + log review length, cluster restaurant",ambiance,long,1742,3492
+MEgEZ,-0.0029768,0.0035871,0.40665,290790,"restaurant + month FE + log review length, cluster restaurant",ambiance,long,1742,3492
+MEgB,8.2818e-05,0.0032466,0.97965,290790,"restaurant + month FE + log review length, cluster restaurant",ambiance,long,1742,3492
+MEgBZ,-0.0011428,0.0022046,0.60421,290790,"restaurant + month FE + log review length, cluster restaurant",ambiance,long,1742,3492
+EZ,0.0030805,0.0020556,0.13404,290790,"restaurant + month FE + log review length, cluster restaurant",ambiance,long,1742,3492
+BZ,0.0017168,0.0013576,0.20607,290790,"restaurant + month FE + log review length, cluster restaurant",ambiance,long,1742,3492
+lw,0.053858,0.00082991,0,290790,"restaurant + month FE + log review length, cluster restaurant",ambiance,long,1742,3492
+MEgE,0.00021268,0.0032975,0.94858,451870,"restaurant + month FE, cluster restaurant",star1,long,1746,3498
+MEgEZ,0.00097885,0.0020462,0.6324,451870,"restaurant + month FE, cluster restaurant",star1,long,1746,3498
+MEgB,-0.0045823,0.002561,0.073633,451870,"restaurant + month FE, cluster restaurant",star1,long,1746,3498
+MEgBZ,0.0020363,0.0015275,0.18257,451870,"restaurant + month FE, cluster restaurant",star1,long,1746,3498
+EZ,-0.0023377,0.0010998,0.033584,451870,"restaurant + month FE, cluster restaurant",star1,long,1746,3498
+BZ,-0.0033963,0.00084554,5.9839e-05,451870,"restaurant + month FE, cluster restaurant",star1,long,1746,3498
+MEgE,-0.0021266,0.0044136,0.63014,451870,"restaurant + county x period FE, cluster county",star1,long,1746,3498
+MEgEZ,0.00053695,0.0020734,0.79576,451870,"restaurant + county x period FE, cluster county",star1,long,1746,3498
+MEgB,-0.003579,0.0030492,0.24103,451870,"restaurant + county x period FE, cluster county",star1,long,1746,3498
+MEgBZ,0.0029277,0.0015293,0.056113,451870,"restaurant + county x period FE, cluster county",star1,long,1746,3498
+MEgE,-0.0091792,0.006681,0.16952,451870,"restaurant + month FE, cluster restaurant",star5,long,1746,3498
+MEgEZ,0.001064,0.0043881,0.80841,451870,"restaurant + month FE, cluster restaurant",star5,long,1746,3498
+MEgB,0.001065,0.0049943,0.83115,451870,"restaurant + month FE, cluster restaurant",star5,long,1746,3498
+MEgBZ,-0.0021309,0.0031989,0.50536,451870,"restaurant + month FE, cluster restaurant",star5,long,1746,3498
+EZ,-0.00019874,0.0026094,0.93929,451870,"restaurant + month FE, cluster restaurant",star5,long,1746,3498
+BZ,-0.0018785,0.0019662,0.33943,451870,"restaurant + month FE, cluster restaurant",star5,long,1746,3498
+MEgE,-0.0054028,0.0072457,0.45621,451870,"restaurant + county x period FE, cluster county",star5,long,1746,3498
+MEgEZ,0.001922,0.0042989,0.655,451870,"restaurant + county x period FE, cluster county",star5,long,1746,3498
+MEgB,0.0045809,0.0051726,0.37623,451870,"restaurant + county x period FE, cluster county",star5,long,1746,3498
+MEgBZ,-0.0003255,0.0037524,0.93091,451870,"restaurant + county x period FE, cluster county",star5,long,1746,3498
+MEgE,-0.013886,0.015355,0.36586,451870,"restaurant + month FE, cluster restaurant",rating,long,1746,3498
+MEgEZ,-0.0041535,0.0097696,0.67075,451870,"restaurant + month FE, cluster restaurant",rating,long,1746,3498
+MEgB,0.018481,0.012176,0.12912,451870,"restaurant + month FE, cluster restaurant",rating,long,1746,3498
+MEgBZ,-0.0068161,0.0073764,0.35551,451870,"restaurant + month FE, cluster restaurant",rating,long,1746,3498
+EZ,0.0099335,0.0055045,0.071192,451870,"restaurant + month FE, cluster restaurant",rating,long,1746,3498
+BZ,0.0082886,0.0043517,0.056878,451870,"restaurant + month FE, cluster restaurant",rating,long,1746,3498
+MEgE,0.00048428,0.017998,0.97854,451870,"restaurant + county x period FE, cluster county",rating,long,1746,3498
+MEgEZ,0.00053473,0.010295,0.9586,451870,"restaurant + county x period FE, cluster county",rating,long,1746,3498
+MEgB,0.021989,0.012934,0.089693,451870,"restaurant + county x period FE, cluster county",rating,long,1746,3498
+MEgBZ,-0.0051537,0.0077487,0.50627,451870,"restaurant + county x period FE, cluster county",rating,long,1746,3498

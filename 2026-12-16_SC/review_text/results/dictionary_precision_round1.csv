@@ -1,0 +1,13 @@
+topic,round,dictionary_version,n_checked,n_correct,note
+me_dish,1,first,30,30,all name an ME dish; most hits are baba ghanoush (which the dictionary counts as distinctive)
+med_dish,1,first,30,29,one hit was a restaurant chain name containing pita
+no_dish,1,first,30,29,one review named hummus with a misspelling the dictionary missed; 7 more named another food (chicken; pizza; a sandwich) so this means no ME or Mediterranean dish named
+owner_staff,1,first,30,30,
+identity,1,first,30,30,includes regional labels (Middle Eastern; Arabic) as well as national ones
+religion,1,first,30,30,includes kosher
+alcohol,1,first,30,28,one cooking-wine sauce; one coupon fine print mentioning happy hour
+authenticity,1,first,30,29,one tastes like homemade; authenticity coding reuses authenticity_2026-12-15/code/measure.py
+politics,1,first,30,11,9 more were accusations of racism or discrimination (now a separate topic); 9 were wrong (liberal or conservative portions; maga for mega; Isis as a name; election for selection)
+service,1,first,30,29,one vegan friendly
+price,1,first,30,22,8 wrong mostly from bare worth or money (worth a visit; spend my money elsewhere) and cheap decor
+ambiance,1,first,30,18,12 were about cleanliness (clean); clean and dirty removed
