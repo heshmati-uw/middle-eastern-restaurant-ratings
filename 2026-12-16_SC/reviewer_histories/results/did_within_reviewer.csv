@@ -1,0 +1,121 @@
+topic,window,sample,model,term,estimate,se,p,n,reviewers
+identity,period,all text reviews,"pooled, Trump terms (paper spec)",MEgE,0.00239313408604261,0.0080169975409727,0.765329396993003,78258,
+identity,period,all text reviews,"pooled, Trump terms (paper spec)",MEgB,-0.0151554939424898,0.0065273107872806,0.0202842507044069,78258,
+identity,period,all text reviews,"pooled, Trump terms (paper spec)",MEgBZ,-0.00171340197937868,0.00410408360757173,0.676341754323172,78258,
+identity,period,all text reviews,pooled,MEgE,-0.00122992965050986,0.00678472516787528,0.856156453785179,78258,
+identity,period,all text reviews,pooled,MEgB,-0.0145343362662197,0.00583848912528002,0.0128311575243221,78258,
+identity,period,incumbents,pooled,MEgE,0.00198852245211425,0.0078197359280641,0.799278960066051,65005,
+identity,period,incumbents,pooled,MEgB,-0.0100801483611181,0.00776288033341177,0.194179671804966,65005,
+identity,period,stayers (pre and post),pooled,MEgE,0.00795424163376447,0.0373868387498143,0.831537446484544,4143,
+identity,period,stayers (pre and post),pooled,MEgB,0.00085396429254944,0.0389656274627098,0.982517056915088,4143,
+identity,period,stayers (pre and post),reviewer + month FE,MEgE,0.0371735910022317,0.030187177692115,0.218289750459591,4143,1516
+identity,period,stayers (pre and post),reviewer + month FE,MEgB,0.0169909029289432,0.0332059642222584,0.608924155221148,4143,1516
+identity,period,stayers (pre and post),reviewer + restaurant + month FE,MEgE,-0.0595281879092319,0.0552495987400747,0.281400002461337,4143,1516
+identity,period,stayers (pre and post),reviewer + restaurant + month FE,MEgB,0.0464900004596084,0.0584948830724512,0.426831810788294,4143,1516
+identity,period,stayers (pre and post),"reviewer + restaurant + month FE, clustered by reviewer",MEgE,-0.0595281879092319,0.0652341502088963,0.361634414198783,4143,1516
+identity,period,stayers (pre and post),"reviewer + restaurant + month FE, clustered by reviewer",MEgB,0.0464900004596084,0.0736134691948619,0.527781446066929,4143,1516
+me_dish,period,all text reviews,"pooled, Trump terms (paper spec)",MEgE,-0.00734804588341668,0.00342497235975184,0.0319708124571259,78258,
+me_dish,period,all text reviews,"pooled, Trump terms (paper spec)",MEgB,-0.00400151004464837,0.0031074437163328,0.197909436713044,78258,
+me_dish,period,all text reviews,"pooled, Trump terms (paper spec)",MEgBZ,0.00102715755934415,0.00214102866519063,0.631428426730769,78258,
+me_dish,period,all text reviews,pooled,MEgE,-0.00597834846329684,0.00308746610708185,0.0528890268263379,78258,
+me_dish,period,all text reviews,pooled,MEgB,-0.00392430812881696,0.00286513899815325,0.17085574909856,78258,
+me_dish,period,incumbents,pooled,MEgE,-0.00665469696593614,0.00366342416769765,0.0693562622889312,65005,
+me_dish,period,incumbents,pooled,MEgB,0.000363715292442415,0.00380556141951737,0.923862616102317,65005,
+me_dish,period,stayers (pre and post),pooled,MEgE,-0.000625443094426607,0.0230669155517541,0.978371005676307,4143,
+me_dish,period,stayers (pre and post),pooled,MEgB,-0.02270602673785,0.0232000904115651,0.327832490382081,4143,
+me_dish,period,stayers (pre and post),reviewer + month FE,MEgE,-0.00883102021743537,0.0160215458238258,0.581554287932762,4143,1516
+me_dish,period,stayers (pre and post),reviewer + month FE,MEgB,0.00183276184760289,0.016951144585166,0.913910056020281,4143,1516
+me_dish,period,stayers (pre and post),reviewer + restaurant + month FE,MEgE,-0.026376947773732,0.0318811643110475,0.408126212383837,4143,1516
+me_dish,period,stayers (pre and post),reviewer + restaurant + month FE,MEgB,-0.0304684891010657,0.0332774448452926,0.359981255378441,4143,1516
+me_dish,period,stayers (pre and post),"reviewer + restaurant + month FE, clustered by reviewer",MEgE,-0.026376947773732,0.0388332060359971,0.497091504536059,4143,1516
+me_dish,period,stayers (pre and post),"reviewer + restaurant + month FE, clustered by reviewer",MEgB,-0.0304684891010657,0.0468476623476531,0.51554945116721,4143,1516
+service,period,all text reviews,"pooled, Trump terms (paper spec)",MEgE,-0.027353465343043,0.010450172533409,0.00888648243079936,78258,
+service,period,all text reviews,"pooled, Trump terms (paper spec)",MEgB,-0.00853232041143004,0.010142068843128,0.40023503994262,78258,
+service,period,all text reviews,"pooled, Trump terms (paper spec)",MEgBZ,-0.00494950490680562,0.00656907336904408,0.451214990422415,78258,
+service,period,all text reviews,pooled,MEgE,-0.0235809138640709,0.00918532521019654,0.0102827460012657,78258,
+service,period,all text reviews,pooled,MEgB,-0.00659241691277489,0.00897204362309149,0.462515327398568,78258,
+service,period,incumbents,pooled,MEgE,-0.0208489897021781,0.0109449855255816,0.0568578105242682,65005,
+service,period,incumbents,pooled,MEgB,0.00173280054657199,0.0115047715105404,0.880285503760816,65005,
+service,period,stayers (pre and post),pooled,MEgE,-0.0701436007439596,0.0458233444173812,0.125975892316137,4143,
+service,period,stayers (pre and post),pooled,MEgB,0.0494044056628485,0.05161004685301,0.338538307233274,4143,
+service,period,stayers (pre and post),reviewer + month FE,MEgE,0.0166169084856056,0.0389445289308455,0.669652616374048,4143,1516
+service,period,stayers (pre and post),reviewer + month FE,MEgB,-0.00193469809693928,0.0405888799209744,0.961986932161354,4143,1516
+service,period,stayers (pre and post),reviewer + restaurant + month FE,MEgE,-0.103190350402442,0.0614483181871045,0.0932333274373597,4143,1516
+service,period,stayers (pre and post),reviewer + restaurant + month FE,MEgB,-0.00142431341725901,0.0689217798882811,0.983514222202455,4143,1516
+service,period,stayers (pre and post),"reviewer + restaurant + month FE, clustered by reviewer",MEgE,-0.103190350402442,0.0756085851726429,0.172519601186757,4143,1516
+service,period,stayers (pre and post),"reviewer + restaurant + month FE, clustered by reviewer",MEgB,-0.00142431341725901,0.0853655753708847,0.986690215426713,4143,1516
+price,period,all text reviews,"pooled, Trump terms (paper spec)",MEgE,-0.000708764633799357,0.00770684072384197,0.926729357681092,78258,
+price,period,all text reviews,"pooled, Trump terms (paper spec)",MEgB,-0.0146670413304929,0.00736979087866308,0.0466330791208348,78258,
+price,period,all text reviews,"pooled, Trump terms (paper spec)",MEgBZ,-0.0034299361191871,0.00488591226074649,0.482711608330909,78258,
+price,period,all text reviews,pooled,MEgE,-0.00708346417397626,0.0070742556247157,0.316733950753622,78258,
+price,period,all text reviews,pooled,MEgB,-0.0117366176388676,0.00677237708053143,0.0831607670768885,78258,
+price,period,incumbents,pooled,MEgE,-0.00829266158243422,0.00840276647613622,0.323746148859228,65005,
+price,period,incumbents,pooled,MEgB,-0.0209258837714056,0.00864485118933395,0.015533290010604,65005,
+price,period,stayers (pre and post),pooled,MEgE,-0.0543124693830749,0.0386082268937452,0.159638467602728,4143,
+price,period,stayers (pre and post),pooled,MEgB,-0.0706727103041203,0.0422609011812667,0.09460662094601,4143,
+price,period,stayers (pre and post),reviewer + month FE,MEgE,-0.0660476842497396,0.0303792223319991,0.0298021247295199,4143,1516
+price,period,stayers (pre and post),reviewer + month FE,MEgB,-0.0190647574617825,0.0360820711272762,0.597293812067736,4143,1516
+price,period,stayers (pre and post),reviewer + restaurant + month FE,MEgE,-0.0225999436697377,0.0553141025635946,0.682891090068264,4143,1516
+price,period,stayers (pre and post),reviewer + restaurant + month FE,MEgB,0.056362661200794,0.0609734553057811,0.355388537450631,4143,1516
+price,period,stayers (pre and post),"reviewer + restaurant + month FE, clustered by reviewer",MEgE,-0.0225999436697377,0.0654530975095465,0.729928389345048,4143,1516
+price,period,stayers (pre and post),"reviewer + restaurant + month FE, clustered by reviewer",MEgB,0.056362661200794,0.0727967861603534,0.438905806272517,4143,1516
+identity,period12,all text reviews,"pooled, Trump terms (paper spec)",MEgE,-0.00872806273867422,0.00534299242432715,0.102412843932187,290786,
+identity,period12,all text reviews,"pooled, Trump terms (paper spec)",MEgB,-0.0126062038005763,0.00368303753247941,0.000624609054082577,290786,
+identity,period12,all text reviews,"pooled, Trump terms (paper spec)",MEgBZ,0.00118779877954314,0.00239096547233192,0.619360658422234,290786,
+identity,period12,all text reviews,pooled,MEgE,-0.00964343047542271,0.00463728637766945,0.0376161589470773,290786,
+identity,period12,all text reviews,pooled,MEgB,-0.0138933342601239,0.00329051843922036,2.45996464845438e-05,290786,
+identity,period12,incumbents,pooled,MEgE,-0.00999518939289958,0.0053671362091179,0.0626179634846524,168183,
+identity,period12,incumbents,pooled,MEgB,-0.00848881415562515,0.00371878066312993,0.0224890011221191,168183,
+identity,period12,stayers (pre and post),pooled,MEgE,-0.00210209862389822,0.0190973007256464,0.912356697578007,19174,
+identity,period12,stayers (pre and post),pooled,MEgB,-0.0103416774800333,0.0128375184061016,0.42052949750844,19174,
+identity,period12,stayers (pre and post),reviewer + month FE,MEgE,-0.0134206585141655,0.0194129207576822,0.489398979430942,19174,6351
+identity,period12,stayers (pre and post),reviewer + month FE,MEgB,-0.00315976453630881,0.0124707674248855,0.799991888437446,19174,6351
+identity,period12,stayers (pre and post),reviewer + restaurant + month FE,MEgE,-0.0165126335171273,0.0230018694564121,0.472869961636184,19174,6351
+identity,period12,stayers (pre and post),reviewer + restaurant + month FE,MEgB,0.00718133995377169,0.0144990844527657,0.620417122893924,19174,6351
+identity,period12,stayers (pre and post),"reviewer + restaurant + month FE, clustered by reviewer",MEgE,-0.0165126335171273,0.0223575452430947,0.460194863249869,19174,6351
+identity,period12,stayers (pre and post),"reviewer + restaurant + month FE, clustered by reviewer",MEgB,0.00718133995377169,0.0145697606754693,0.622104901719912,19174,6351
+me_dish,period12,all text reviews,"pooled, Trump terms (paper spec)",MEgE,-0.00620872789201815,0.00257001121067745,0.0157331212949311,290786,
+me_dish,period12,all text reviews,"pooled, Trump terms (paper spec)",MEgB,-0.00418650110153606,0.00188699124682842,0.0265558944508415,290786,
+me_dish,period12,all text reviews,"pooled, Trump terms (paper spec)",MEgBZ,0.000179367041531744,0.00126471819742593,0.88722470578408,290786,
+me_dish,period12,all text reviews,pooled,MEgE,-0.00611050943676072,0.0023482450249438,0.00928997303616347,290786,
+me_dish,period12,all text reviews,pooled,MEgB,-0.00440511121960066,0.00165267476768102,0.0077122995331463,290786,
+me_dish,period12,incumbents,pooled,MEgE,-0.0060772447289343,0.00289528734627728,0.0358639186099162,168183,
+me_dish,period12,incumbents,pooled,MEgB,-0.00210628301789447,0.00189409962703802,0.266179557482849,168183,
+me_dish,period12,stayers (pre and post),pooled,MEgE,0.00387195928750377,0.00979725677907982,0.692709147708535,19174,
+me_dish,period12,stayers (pre and post),pooled,MEgB,0.00118597645642602,0.00644505554806602,0.854011871395468,19174,
+me_dish,period12,stayers (pre and post),reviewer + month FE,MEgE,0.00380304216550799,0.0108425532031031,0.725792410180845,19174,6351
+me_dish,period12,stayers (pre and post),reviewer + month FE,MEgB,0.00857639112645915,0.00686487549569737,0.211619778346796,19174,6351
+me_dish,period12,stayers (pre and post),reviewer + restaurant + month FE,MEgE,0.00542094941338289,0.0126540974349902,0.668385758368563,19174,6351
+me_dish,period12,stayers (pre and post),reviewer + restaurant + month FE,MEgB,0.00108383785615359,0.00809648422617733,0.893515567353947,19174,6351
+me_dish,period12,stayers (pre and post),"reviewer + restaurant + month FE, clustered by reviewer",MEgE,0.00542094941338289,0.0122418835541706,0.657911105949592,19174,6351
+me_dish,period12,stayers (pre and post),"reviewer + restaurant + month FE, clustered by reviewer",MEgB,0.00108383785615359,0.0082921246059526,0.896011318517776,19174,6351
+service,period12,all text reviews,"pooled, Trump terms (paper spec)",MEgE,-0.00916787863361378,0.00794080961802379,0.248336919493045,290786,
+service,period12,all text reviews,"pooled, Trump terms (paper spec)",MEgB,0.00301402666091469,0.00545285779956437,0.580463304642187,290786,
+service,period12,all text reviews,"pooled, Trump terms (paper spec)",MEgBZ,-0.00192292810151205,0.00344116243866986,0.576320837517073,290786,
+service,period12,all text reviews,pooled,MEgE,-0.00703677799626347,0.00698137087554836,0.313531586702742,290786,
+service,period12,all text reviews,pooled,MEgB,0.00480517773105138,0.00479559890500685,0.316391168271828,290786,
+service,period12,incumbents,pooled,MEgE,-0.0111959895628294,0.00830104342394742,0.177477712762647,168183,
+service,period12,incumbents,pooled,MEgB,0.00540708075160837,0.0055624547355492,0.331062281574976,168183,
+service,period12,stayers (pre and post),pooled,MEgE,0.0279803097166925,0.0227632590159141,0.21907066538913,19174,
+service,period12,stayers (pre and post),pooled,MEgB,0.0317255737383481,0.0164869169584726,0.0543862282072204,19174,
+service,period12,stayers (pre and post),reviewer + month FE,MEgE,0.0329720244797387,0.0244781492244461,0.17805370690012,19174,6351
+service,period12,stayers (pre and post),reviewer + month FE,MEgB,0.00575257959901775,0.015937211780133,0.718153022030322,19174,6351
+service,period12,stayers (pre and post),reviewer + restaurant + month FE,MEgE,0.00468661305576137,0.028257579352471,0.868280401533593,19174,6351
+service,period12,stayers (pre and post),reviewer + restaurant + month FE,MEgB,0.0161952268922867,0.0191735508225411,0.398346189810924,19174,6351
+service,period12,stayers (pre and post),"reviewer + restaurant + month FE, clustered by reviewer",MEgE,0.00468661305576137,0.0281103423591304,0.867594087103129,19174,6351
+service,period12,stayers (pre and post),"reviewer + restaurant + month FE, clustered by reviewer",MEgB,0.0161952268922867,0.0194558835713473,0.405210172771056,19174,6351
+price,period12,all text reviews,"pooled, Trump terms (paper spec)",MEgE,0.00161650665796009,0.00582701263830894,0.781471639718405,290786,
+price,period12,all text reviews,"pooled, Trump terms (paper spec)",MEgB,-0.00144724878928033,0.00400379520847656,0.7177632928625,290786,
+price,period12,all text reviews,"pooled, Trump terms (paper spec)",MEgBZ,0.00167074688965679,0.00265730663253874,0.529548719885371,290786,
+price,period12,all text reviews,pooled,MEgE,-0.00217244139671078,0.00522516254327011,0.677598783486054,290786,
+price,period12,all text reviews,pooled,MEgB,-0.00243557593620421,0.00370493078254328,0.510960569083667,290786,
+price,period12,incumbents,pooled,MEgE,-0.000528960170451888,0.006320098910599,0.933302220623918,168183,
+price,period12,incumbents,pooled,MEgB,-0.00116489634140035,0.0042579537771882,0.784417314101779,168183,
+price,period12,stayers (pre and post),pooled,MEgE,-0.039765083609164,0.017679951487162,0.0245539356547956,19174,
+price,period12,stayers (pre and post),pooled,MEgB,-0.0133852867917873,0.0136403365681929,0.326500647361473,19174,
+price,period12,stayers (pre and post),reviewer + month FE,MEgE,-0.0493694418766066,0.0191227766414317,0.00986493694063625,19174,6351
+price,period12,stayers (pre and post),reviewer + month FE,MEgB,-0.0141981078658882,0.0132911274743487,0.285474073064817,19174,6351
+price,period12,stayers (pre and post),reviewer + restaurant + month FE,MEgE,-0.0370975535985438,0.0220972560707108,0.0932596642801235,19174,6351
+price,period12,stayers (pre and post),reviewer + restaurant + month FE,MEgB,-0.0185767294943397,0.015566498258028,0.232788671885044,19174,6351
+price,period12,stayers (pre and post),"reviewer + restaurant + month FE, clustered by reviewer",MEgE,-0.0370975535985438,0.0224291460280956,0.0981792392948876,19174,6351
+price,period12,stayers (pre and post),"reviewer + restaurant + month FE, clustered by reviewer",MEgB,-0.0185767294943397,0.0161314133504984,0.249534090829895,19174,6351
